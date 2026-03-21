@@ -1,0 +1,27 @@
+# Core ML
+torch>=2.6.0
+torchvision>=0.21.0
+torchaudio>=2.6.0
+torch-geometric>=2.7.0
+torchmetrics>=1.9.0
+
+# Temporal graph library
+tgm-lib>=0.1.0b1
+py-tgb>=0.1.1
+
+# OASIS simulator
+camel-oasis>=0.2.5
+
+# Data & analysis
+numpy>=2.3.0
+pandas>=2.2.0
+scikit-learn>=1.8.0
+scipy>=1.17.0
+matplotlib>=3.10.0
+seaborn>=0.13.0
+tqdm>=4.67.0
+
+# Note: Install PyTorch CUDA wheels first:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+# Then install the rest:
+#   pip install -r requirements.txt
