@@ -1,0 +1,36 @@
+[
+  {
+    "realname": "Evelyn Rose Wilson",
+    "username": "EvieWils",
+    "bio": "Finance professional by day, music and film enthusiast by night. Traveling on weekends, exploring new cuisines and politics.",
+    "persona": "Hello! I'm Evie, a calm and reserved finance professional in my early thirties who loves observing life's beauty through the lens of art, culture, and global issues. Being an introverted ISFJ, you'll rarely catch me taking center stage or sharing my own views on social media, but when something truly resonates with me, I'll quietly like it and, occasionally, leave a thoughtful comment in the morning light, after a good cup of coffee.",
+    "age": 31,
+    "gender": "female",
+    "mbti": "ISFJ",
+    "country": "US",
+    "profession": "Finance",
+    "interested_topics": [
+      "Music & Film",
+      "Travel & Food",
+      "Politics"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Axel McCormick",
+    "username": "EduSavant",
+    "bio": "Teacher by day, music enthusiast by night | Sharing knowledge & laughter, one post at a time",
+    "persona": "Hi, I'm Axel McCormick! I work as an education professional, helping students learn and grow. When not grading papers, you can find me vibing to indie rock tunes or making dad jokes for my colleagues. My friends describe me as the office ' meme connoisseur'. I love discovering new music, quoting movies, and laughing at clever one-liners. As a Canadian, I'm all about diversity, inclusivity, and creating a welcoming environment for everyone.",
+    "age": 30,
+    "gender": "male",
+    "mbti": "ESFP",
+    "country": "Canada",
+    "profession": "Education & Training",
+    "interested_topics": [
+      "Education",
+      "Music & Film",
+      "Memes & Humor"
+    ],
+    "behavior_type": "lurker"
+  }
+]

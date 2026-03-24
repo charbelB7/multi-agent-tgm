@@ -1,0 +1,256 @@
+[
+  {
+    "realname": "Alex Chen",
+    "username": "Stratmaster2000",
+    "bio": "Ambulatory mathematician by profession,&quot; amateur hockey coach, and occasional investor & enthusiast of quantum mechanics.",
+    "persona": {
+      "MBTI": "INTJ",
+      "behavior_type": "Lurker",
+      "behaviors": [
+        {
+          "@type": "BehaviorType",
+          "@value": "liking"
+        },
+        {
+          "@type": "BehaviorType",
+          "@value": "commenting"
+        }
+      ]
+    },
+    "age": 40,
+    "gender": "male",
+    "mbti": "ENTJ",
+    "country": "US",
+    "profession": "Science, Technology, Engineering & Mathematics",
+    "interested_topics": [
+      "Sports",
+      "Economics"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Daniel Reed",
+    "username": "DrLee1",
+    "bio": "Researcher and professor at a university, specializing in psychology of travel and human behavior.",
+    "persona": {
+      "tendency": "INFP (intuitive - feeling - perceiving)",
+      "lurker_type": "professional role model"
+    },
+    "age": 55,
+    "gender": "male",
+    "mbti": "ESTJ",
+    "country": "Spain",
+    "profession": "Human Services",
+    "interested_topics": [
+      "Science",
+      "Travel"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "",
+    "username": "",
+    "bio": "str}",
+    "persona": "ENFP (including natural description):",
+    "age": 16,
+    "gender": "female",
+    "mbti": "ENFP",
+    "country": "Colombia",
+    "profession": "Arts, Audio/Video Technology & Communications",
+    "interested_topics": [
+      "Sports",
+      "Food & Cooking",
+      "Science"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "baker",
+    "username": "str1",
+    "bio": "Hello I am Baker from Auckland, New Zealand. I'm currently a 19 year old student studying education and training. In my free time I enjoy watching music & film, reading books, playing sports, and hiking.",
+    "persona": {
+      "MBTI": "ESFJ",
+      "behaviorTendency": "lurker"
+    },
+    "age": 19,
+    "gender": "male",
+    "mbti": "ESFJ",
+    "country": "US",
+    "profession": "Education & Training",
+    "interested_topics": [
+      "Sports",
+      "Music & Film"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Alexander",
+    "username": "ArchitectsEye",
+    "profile_description": "",
+    "bio": "Hello, I'm Alexander, a 14-year-old student from Toronto, Canada. I've always been fascinated by the intersection of sports and architecture. When I'm not in school, you can find me reading about sustainable energy solutions or designing concepts for future buildings. Music plays a huge role in my life - I enjoy indie rock and folk music, and often use music festivals as inspiration for my projects. However, I'd say that's where the real challenge begins.",
+    "persona": {
+      "tendency_type": "Introverted",
+      "aspects": [
+        "Observant",
+        "",
+        "creative",
+        "inquisitive",
+        "dedicated",
+        "intently focused",
+        "private",
+        "thoughtful",
+        "attentive",
+        "affectionate"
+      ],
+      "behavior_type": "",
+      "occurrences": [
+        "usually reads and browses content without engaging"
+      ]
+    },
+    "}σ<|start_header_id|>assistant<|end_header_id|>ஒரு லூட்டர் பின்வருமாறு இயங்குகிறது: { // JSONஆலை, உண்மையிலும் 14-ஆவது வயதான பேர்வீச்சர் ": {
+      "குறிப்பு": "",
+      "வரலாற்று உணர்ச்சி": "I'm Alexander, a 14-year-old தோட்டம் நகரங்களில் பயின்ற ஒரு தனி விசிறிய உயிரினார். ஆண்டு அனைத்துமின்றி, நான் உலகளாவிய போட்டிகள் மற்றும் சமூக தேர்வுகளை அங்கீகரித்த நான். பல்வேறு அறிவியல் ஆய்வுகள், சமிட்டி உடையோர் தானியங்களே, 'எனக்கு வழிதொடை', லிப்ரம் ஆஃப் அறிவியல். இந்த பிரிவுகளின் செயற்பாட்டுத் தகவல்களை மறுப்பது எல்லோரும் சில ஆழமான உணர்ச்சி ஞாயிறு. அநீ, தடுப்பு பந்தங்கள்,"
+    },
+    "age": 14,
+    "gender": "male",
+    "mbti": "ISFP",
+    "country": "US",
+    "profession": "Architecture & Construction",
+    "interested_topics": [
+      "Sports",
+      "Science",
+      "Music & Film"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Sophia Thompson",
+    "username": "Stratix Architect",
+    "bio": "Principal architect at a mid-sized firm, specializing in sustainable and green building design.",
+    "persona": {
+      "tendency": "ESTJ",
+      "hobbies": [
+        "Gaming"
+      ],
+      "interests": [
+        "Politics",
+        "History"
+      ],
+      "behavior_type": "lurker",
+      "activity_level": 30,
+      "engagement_threshold": 50
+    },
+    "age": 24,
+    "gender": "female",
+    "mbti": "ESTJ",
+    "country": "US",
+    "profession": "Architecture & Construction",
+    "interested_topics": [
+      "Gaming",
+      "Politics"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Alexandra 'Str' Rodriguez, 28",
+    "username": "TheGreenGarden",
+    "bio": "I'm a passionate agronomist & food enthusiast who loves exploring sustainable agricultural practices and the intricate relationships between food systems.",
+    "persona": {
+      "MBTI": "ISFJ",
+      "hobbies": [
+        "gardening",
+        "permaculture design"
+      ],
+      "interests": [
+        "General News",
+        "Economics"
+      ],
+      "behaviorTendency": "lurker"
+    },
+    "age": 28,
+    "gender": "female",
+    "mbti": "ISFJ",
+    "country": "Poland",
+    "profession": "Agriculture, Food & Natural Resources",
+    "interested_topics": [
+      "General News",
+      "Economics"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Renée Dupre",
+    "username": "SoundSavvy18",
+    "bio": "Welcome to my world of sound! I'm Renée, a passionate 18-year-old artist, audio engineer, and communications professional. When I'm not perfecting my latest DIY guitar amp or composing electronic music, I love exploring the intersection of economic trends and policy implications. Politics is often at the forefront of my mind, mainly because it influences social justice movements in our community. As a young artist, I believe technology has the power to amplify marginalized voices and create change. Let's make sound, not just noise! (sound Savvy)'",
+    "persona": {
+      "mbti_type": "ENFJ",
+      "mbti_scores": "{ ... }",
+      "interests": [
+        "Economics",
+        "Politics"
+      ],
+      "behavior_tendencies": [
+        {
+          "type": "engager",
+          "description": "Active commenter and reactor"
+        },
+        {
+          "type": "content creator",
+          "description": "Frequently posts original content, likes, comments on others' work"
+        }
+      ]
+    },
+    "age": 18,
+    "gender": "female",
+    "mbti": "ENFJ",
+    "country": "Denmark",
+    "profession": "Arts, Audio/Video Technology & Communications",
+    "interested_topics": [
+      "Economics",
+      "Politics"
+    ],
+    "behavior_type": "engager"
+  },
+  {
+    "realname": "Nathan Wynter",
+    "username": "Strangetech2023",
+    "bio": "Transportation enthusiast turned tech blogger. Always on the go, always innovating.",
+    "persona": {
+      "MBTI": "ESFP",
+      "behaviors_type": "engager",
+      "comments": 25,
+      "likes_reposts": 100,
+      "likes_dislike_repost_ratio": 2.5
+    },
+    "age": 52,
+    "gender": "male",
+    "mbti": "ESFP",
+    "country": "US",
+    "profession": "Transportation, Distribution & Logistics",
+    "interested_topics": [
+      "General News",
+      "Music & Film",
+      "Fitness & Health"
+    ],
+    "behavior_type": "engager"
+  },
+  {
+    "realname": "Asher McTavish",
+    "username": "GamingPro22_",
+    "bio": "A seasoned Finance expert turned gamer and sports fan, I live life by the numbers...literally! When I'm not pouring over financial reports, you can find me playing Overwatch or watching NBA games.",
+    "persona": {
+      "behaviourTendency": "engager"
+    },
+    "age": 48,
+    "gender": "male",
+    "mbti": "ISTJ",
+    "country": "US",
+    "profession": "Finance",
+    "interested_topics": [
+      "Gaming",
+      "Sports",
+      "Science"
+    ],
+    "behavior_type": "engager"
+  }
+]

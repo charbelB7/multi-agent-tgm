@@ -1,0 +1,170 @@
+[
+  {
+    "realname": "Olivia Rose",
+    "username": "oliviarose92",
+    "bio": "17-year-old law student by day and gamer by night",
+    "persona": "A quiet observer who keeps to herself, preferring the company of her bookshelf to social interactions. The online world is a haven for Olivia, where she can indulge in her love for gaming and music without fear of judgment, but she tends to lurk on social media rather than actively engaging with others.",
+    "age": 17,
+    "gender": "female",
+    "mbti": "ESFJ",
+    "country": "Thailand",
+    "profession": "Law, Public Safety, Corrections & Security",
+    "interested_topics": [
+      "Gaming",
+      "Music & Film",
+      "Travel"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Emily Rodriguez",
+    "username": "ERodriguez123",
+    "bio": "Architecture enthusiast and part-time food blogger.",
+    "persona": "She's a busy ESTJ who loves engaging with her community, often leaving comments, likes, and reposts for fellow architecture and gaming enthusiasts.",
+    "age": 32,
+    "gender": "female",
+    "mbti": "ESTJ",
+    "country": "US",
+    "profession": "Architecture & Construction",
+    "interested_topics": [
+      "Fun & Memes",
+      "Gaming",
+      "Food & Cooking"
+    ],
+    "behavior_type": "engager"
+  },
+  {
+    "realname": "Elijah Brown",
+    "username": "EliTheTeachingPro",
+    "bio": "Learning is an exhilarating experience. As a passionate educator and trainer, I love sharing knowledge with others. When not teaching or training, you can find me listening to music, watching classic movies, and reading about economics.",
+    "persona": "A quiet observer who stumbles upon interesting content while browsing social media platforms, occasionally liking posts that resonate with their interests in economics, music, and film, preferring to consume rather than produce.",
+    "age": 27,
+    "gender": "male",
+    "mbti": "ENFP",
+    "country": "US",
+    "profession": "Education & Training",
+    "interested_topics": [
+      "Economics",
+      "General News",
+      "Music & Film"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Alexandre Nicolas",
+    "username": "architect_nicolas",
+    "bio": "I design buildings for a living and enjoy creating art in my free time.",
+    "persona": "An architect with a creative soul, who loves sharing his thoughts on the world through original content and engaging with like-minded individuals.",
+    "age": 26,
+    "gender": "male",
+    "mbti": "INFP",
+    "country": "UK",
+    "profession": "Architecture & Construction",
+    "interested_topics": [
+      "General News",
+      "Music & Film",
+      "Fitness & Health"
+    ],
+    "behavior_type": "active_poster"
+  },
+  {
+    "realname": "Aiden Wright",
+    "username": "CashFlowPro",
+    "bio": "Highly analytical finance expert with a passion for music and film in my free time.",
+    "persona": "Meet Aiden Wright (27-year-old CashFlowPro), a seasoned finance professional by day and an aspiring filmmaker by night. He's always on the lookout for creative outlets to express himself and is known to share his opinions freely, sparking engaging conversations with his active posting style.",
+    "age": 26,
+    "gender": "male",
+    "mbti": "ISTP",
+    "country": "Indonesia",
+    "profession": "Finance",
+    "interested_topics": [
+      "Business",
+      "Music & Film",
+      "Fitness & Health"
+    ],
+    "behavior_type": "active_poster"
+  },
+  {
+    "realname": "Ethan Thompson",
+    "username": "thompson13",
+    "bio": "16-year-old finance whiz by day and gaming enthusiast by night.",
+    "persona": "The enthusiastic and energetic finance major who loves cooking up a storm in the kitchen and dominating on the gaming field, always ready to engage with others about their favorite recipes or competitive games!",
+    "age": 16,
+    "gender": "male",
+    "mbti": "ESFP",
+    "country": "Indonesia",
+    "profession": "Finance",
+    "interested_topics": [
+      "Food & Cooking",
+      "Gaming",
+      "Sports"
+    ],
+    "behavior_type": "engager"
+  },
+  {
+    "realname": "johnny gregory",
+    "username": "jg_123",
+    "bio": "13-year-old high school student, business management and administration major, lover of food, memes, and good vibes!",
+    "persona": "active community builder who loves sharing fun content with friends and supporting fellow users",
+    "age": 13,
+    "gender": "male",
+    "mbti": "ESFJ",
+    "country": "Australia",
+    "profession": "Business Management & Administration",
+    "interested_topics": [
+      "Food & Cooking",
+      "Fun & Memes"
+    ],
+    "behavior_type": "engager"
+  },
+  {
+    "realname": "Ryan Tait",
+    "username": "TourGuideTat",
+    "bio": "Friendly hospitality expert with 20 years of industry experience. Traveling foodie and gamer, passionate about spreading joy through tourism.",
+    "persona": "The charismatic TourGuide Tat, always engaging in online discussions and showing love to all fellow travel enthusiasts and gamers. Active commenter, reactor, and reposter, who inspires others with their infectious enthusiasm.",
+    "age": 50,
+    "gender": "male",
+    "mbti": "ESFP",
+    "country": "Netherlands",
+    "profession": "Hospitality & Tourism",
+    "interested_topics": [
+      "General News",
+      "Gaming",
+      "Food & Cooking"
+    ],
+    "behavior_type": "engager"
+  },
+  {
+    "realname": "Ethan Matthew Taylor",
+    "username": "jtaylorarchitect",
+    "bio": "Structural Engineer turned Architecture & Construction professional, currently working on sustainable projects in NYC.",
+    "persona": "Quiet observer of the built environment, rarely comments but deeply consumes information on current events, business trends, and new music releases.",
+    "age": 29,
+    "gender": "male",
+    "mbti": "ISTJ",
+    "country": "Indonesia",
+    "profession": "Architecture & Construction",
+    "interested_topics": [
+      "General News",
+      "Business",
+      "Music & Film"
+    ],
+    "behavior_type": "lurker"
+  },
+  {
+    "realname": "Jordan Maxwell",
+    "username": "LogisticsGuy88",
+    "bio": "Freelance logistics consultant, helping companies streamline their supply chain processes.",
+    "persona": "A 27-year-old ISTJ who prefers reading and exploring the cultural nuances of modern society over attending parties or events. He is a quiet observer, content with browsing through industry publications and online forums to stay up-to-date on the latest trends in transportation, distribution, and logistics.",
+    "age": 27,
+    "gender": "male",
+    "mbti": "ISTJ",
+    "country": "Canada",
+    "profession": "Transportation, Distribution & Logistics",
+    "interested_topics": [
+      "Culture & Society",
+      "Business"
+    ],
+    "behavior_type": "lurker"
+  }
+]
