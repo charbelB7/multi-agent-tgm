@@ -35,6 +35,8 @@ import argparse
 import json
 import os
 import random
+import re
+import time
 import sys
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -44,6 +46,10 @@ from pathlib import Path
 from openai import OpenAI
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from generator.username_uniqueness import ensure_unique_usernames, normalize_username
 
 # ============================================================================
 # Demographics — from OASIS generator/twitter/gen.py
@@ -205,6 +211,49 @@ def get_random_behavior():
 # LLM-powered generation
 # ============================================================================
 
+REQUIRED_PROFILE_KEYS = {"realname", "username", "bio", "persona"}
+
+
+def create_chat_completion_with_backoff(
+    client,
+    *,
+    model,
+    messages,
+    temperature,
+    response_format=None,
+    max_retries=8,
+):
+    delay = 1.0
+    for attempt in range(max_retries):
+        try:
+            kwargs = {
+                "model": model,
+                "messages": messages,
+                "temperature": temperature,
+            }
+            if response_format is not None:
+                kwargs["response_format"] = response_format
+            return client.chat.completions.create(**kwargs)
+        except Exception as e:
+            text = str(e)
+            is_rate_limited = ("429" in text) or ("rate limit" in text.lower())
+            if attempt == max_retries - 1:
+                raise
+            if is_rate_limited:
+                wait = delay
+                m = re.search(r"try again in (\d+)s", text.lower())
+                if m:
+                    wait = max(wait, float(m.group(1)))
+                print(
+                    f"  Rate limited (attempt {attempt + 1}/{max_retries}), "
+                    f"sleeping {wait:.1f}s..."
+                )
+                time.sleep(wait)
+                delay = min(delay * 2, 30.0)
+            else:
+                time.sleep(0.5)
+
+
 def get_interested_topics(client, model, mbti, age, gender, country, profession):
     topic_listing = "\n ".join(
         f"{i+1}. {t}" for i, t in enumerate(topics)
@@ -218,17 +267,20 @@ def get_interested_topics(client, model, mbti, age, gender, country, profession)
  Profession: {profession}
  Available Topics:
  {topic_listing}
- Output:
- [list of topic numbers]
- Ensure your output could be parsed to **list**, don't output anything else."""
+ Output a JSON object with this exact structure:
+ {{"topics": [<2 or 3 topic numbers from the list above>]}}
+ Return only valid JSON. Do not include any explanation."""
 
-    response = client.chat.completions.create(
+    response = create_chat_completion_with_backoff(
+        client,
         model=model,
         messages=[{"role": "system", "content": prompt}],
         temperature=0.7,
+        response_format={"type": "json_object"},
     )
-    indices = json.loads(response.choices[0].message.content.strip())
-    return [topics[i - 1] for i in indices if 1 <= i <= len(topics)]
+    data = json.loads(response.choices[0].message.content.strip())
+    indices = data.get("topics", [])
+    return [topics[i - 1] for i in indices if isinstance(i, int) and 1 <= i <= len(topics)]
 
 
 def generate_user_profile(client, model, age, gender, mbti, profession,
@@ -250,20 +302,32 @@ def generate_user_profile(client, model, age, gender, mbti, profession,
  "bio": "str (max 160 chars, Twitter style)",
  "persona": "str (include the behavior tendency naturally in the persona)"
  }}
+Requirements:
+- Return only one JSON object with exactly the four keys above.
+- All values must be plain strings (no nested objects or arrays).
+- Username: letters, digits, underscore only; no spaces; do not include @; max 15 characters.
+- Do not use placeholders like "str", empty strings, or template text.
  Ensure the output can be directly parsed to **JSON**, do not output anything else."""
 
-    response = client.chat.completions.create(
+    response = create_chat_completion_with_backoff(
+        client,
         model=model,
         messages=[{"role": "system", "content": prompt}],
         temperature=0.9,
+        response_format={"type": "json_object"},
     )
-    profile = response.choices[0].message.content.strip()
-    if profile.startswith("```"):
-        profile = profile.split("\n", 1)[1]
-        if profile.endswith("```"):
-            profile = profile[:-3]
-        profile = profile.strip()
-    return json.loads(profile)
+    raw = response.choices[0].message.content.strip()
+    if raw.startswith("```"):
+        raw = raw.split("\n", 1)[1].rsplit("```", 1)[0].strip()
+    parsed = json.loads(raw)
+    missing = REQUIRED_PROFILE_KEYS - parsed.keys()
+    if missing:
+        raise ValueError(f"LLM response missing required keys: {missing}")
+    # Normalize handle early (batch pass still enforces global uniqueness).
+    u = parsed.get("username", "")
+    if isinstance(u, str):
+        parsed["username"] = normalize_username(u, platform="twitter")
+    return parsed
 
 
 # ============================================================================
@@ -306,7 +370,10 @@ def create_user_profile(client, model):
                 behavior_name, _ = get_random_behavior()
                 return {
                     "realname": f"User {random.randint(1000, 9999)}",
-                    "username": f"user_{random.randint(1000, 9999)}",
+                    "username": normalize_username(
+                        f"user_{random.randint(100000, 999999)}",
+                        platform="twitter",
+                    ),
                     "bio": "Twitter user",
                     "persona": f"A {age}-year-old {gender} from {country}.",
                     "age": age, "gender": gender, "mbti": mbti,
@@ -332,6 +399,9 @@ def generate_user_data(client, model, n, max_workers=20):
             if (i + 1) % 10 == 0 or (i + 1) == n:
                 print(f"Generated {i+1}/{n} user profiles. "
                       f"Time elapsed: {elapsed}")
+    adjusted = ensure_unique_usernames(user_data, platform="twitter")
+    if adjusted:
+        print(f"  Usernames normalized / made unique: {adjusted} profile(s) updated")
     return user_data
 
 
@@ -392,18 +462,31 @@ Examples:
 
 
 if __name__ == "__main__":
+    try:
+        from dotenv import load_dotenv
+        load_dotenv(Path(__file__).resolve().parent.parent / ".env")
+    except ImportError:
+        pass
+
     args = parse_args()
 
-    api_key = args.api_key or os.environ.get("OPENAI_API_KEY")
+    api_key = args.api_key or os.environ.get("GROQ_API_KEY") or os.environ.get("OPENAI_API_KEY")
     if not api_key:
-        print("ERROR: Set your API key.")
-        print('  $env:OPENAI_API_KEY="sk-..."')
-        print("  Or pass --api-key <key> --base-url <url> for alternative providers.")
+        print("ERROR: No API key found.")
+        print("  Add  GROQ_API_KEY=gsk_...  to generator/.env")
+        print("  Or set $env:GROQ_API_KEY / $env:OPENAI_API_KEY in your shell.")
         sys.exit(1)
 
+    base_url = args.base_url
+    model = args.model
+    if not base_url and not args.api_key and os.environ.get("GROQ_API_KEY"):
+        base_url = "https://api.groq.com/openai/v1"
+        if model == "gpt-4o-mini":
+            model = "llama-3.3-70b-versatile"
+
     client_kwargs = {"api_key": api_key}
-    if args.base_url:
-        client_kwargs["base_url"] = args.base_url
+    if base_url:
+        client_kwargs["base_url"] = base_url
     client = OpenAI(**client_kwargs)
 
     N = args.num_users
@@ -411,13 +494,13 @@ if __name__ == "__main__":
         PROJECT_ROOT / "data" / "twitter" / f"user_data_{N}.json"
     )
 
-    print(f"Model:     {args.model}")
-    print(f"Endpoint:  {args.base_url or 'https://api.openai.com/v1 (default)'}")
+    print(f"Model:     {model}")
+    print(f"Endpoint:  {base_url or 'https://api.openai.com/v1 (default)'}")
     print(f"Users:     {N}")
     print(f"Workers:   {args.workers}")
     print(f"Output:    {output_path}")
     print()
 
-    user_data = generate_user_data(client, args.model, N, args.workers)
+    user_data = generate_user_data(client, model, N, args.workers)
     save_user_data(user_data, output_path)
     print_summary(user_data, output_path)
