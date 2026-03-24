@@ -13,12 +13,8 @@ build/
 *.egg
 
 # Data and outputs (large / generated)
-data/processed/
-data/reddit/user_data_*.json
-!data/reddit/user_data_36.json
-data/twitter/user_data_*.json
+
 data/*.db
-results/
 
 # IDE
 .vscode/
