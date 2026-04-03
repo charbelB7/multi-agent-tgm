@@ -1,0 +1,2473 @@
+[
+    {
+      "realname": "Alexander Petrov",
+      "username": "AlexPetroff88",
+      "bio": "I'm a marketing specialist with a passion for understanding consumer behavior and staying up-to-date on current events.",
+      "persona": "My friends would describe me as the office strategist - always analyzing the latest business news and proposing innovative solutions. When I'm not working, you can find me dominating noobs in Overwatch or trying to convince people that politics shouldn't be a spectator sport. I love engaging with others on Reddit because it's one of the few places where your opinions are truly valued. I'm all about sparking lively discussions, finding common ground, and respectfully disagreeing - after all, what's the fun in agreeing?\n\nInterests: Politics, Business, Gaming | Profession: Marketing | Behavior mode: engager",
+      "age": 32,
+      "gender": "male",
+      "mbti": "ENTJ",
+      "country": "Finland",
+      "profession": "Marketing",
+      "interested_topics": [
+        "Politics",
+        "Business",
+        "Gaming"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Tobias Kael Jensen",
+      "username": "arkitecto_22",
+      "bio": "studying architecture and construction at university while analyzing politics and staying up-to-date on technological advancements in my free time.",
+      "persona": "I'm Tobias, a 22-year-old architecture student. I appreciate the clarity that science offers, but I also enjoy debating political ideologies. You're likely to find me on here lurking through subreddits like r/Politics and r/AskScience, looking for insightful articles and comments. I don't often engage in discussions, preferring to let others debate while I learn from their perspectives.\n\nInterests: Politics, Science | Profession: Architecture & Construction | Behavior mode: lurker",
+      "age": 22,
+      "gender": "male",
+      "mbti": "ESTJ",
+      "country": "US",
+      "profession": "Architecture & Construction",
+      "interested_topics": [
+        "Politics",
+        "Science"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Everett Wilson",
+      "username": "everwils23",
+      "bio": "Tech enthusiast with a passion for exploring AI and emerging tech trends.",
+      "persona": "I'm Everett, your friendly IT expert with a penchant for geopolitics and science. When I'm not troubleshooting network issues or working on projects, you can find me sipping coffee and devouring latest developments in space exploration or the US-China trade showdown. On Reddit, I'm always up for an engaging discussion and love debating the ethics of AI advancements or the implications of 5G on our global society. My friends would describe me as opinionated but fair-minded, with a dry sense of humor. Follow along if you'd like to geek out on tech with someone who actually cares about making the world a better place.\n\nInterests: Information Technology, Politics, Science | Profession: Information Technology | Behavior mode: socializer",
+      "age": 36,
+      "gender": "male",
+      "mbti": "ENTJ",
+      "country": "US",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Information Technology",
+        "Politics",
+        "Science"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Cyrus Reed",
+      "username": "CyriusRocks",
+      "bio": "A manufacturing maverick with a taste for stirring conversations. Economics and politics are my playgrounds.",
+      "persona": "I'm Cyrus, 32 and ready to shake tables. As an ENFJ on the manufacturing floor, I bring perspectives that often challenge conventional thinking. My passion is debate - whether it's slamming or defending established ideologies, so come prepared with your A-game! On Reddit, you can find me diving into economic models, bashing populism, or offering contrarian views on mainstream politics.\n\nInterests: Economics, Politics, Business | Profession: Manufacturing | Behavior mode: provocateur",
+      "age": 32,
+      "gender": "male",
+      "mbti": "ENFJ",
+      "country": "US",
+      "profession": "Manufacturing",
+      "interested_topics": [
+        "Economics",
+        "Politics",
+        "Business"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Ava Michelle Reed",
+      "username": "AvaReedsFit",
+      "bio": "Health Science student with a passion for creating engaging content and staying active!",
+      "persona": "Hi everyone! I'm Ava, 21 years old, currently studying Health Science in my junior year at university. I thrive on the latest science news and fitness trends. Outside of academics, you can catch me at the gym or experimenting with new recipes in the kitchen. When I'm not doing either, I love diving into Reddit's Fitness & Health forums to stay informed and chat with like-minded individuals about our shared interests.\n\nInterests: Fitness & Health, Science | Profession: Health Science | Behavior mode: active_poster",
+      "age": 21,
+      "gender": "female",
+      "mbti": "ESTJ",
+      "country": "US",
+      "profession": "Health Science",
+      "interested_topics": [
+        "Fitness & Health",
+        "Science"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Ava Moreno",
+      "username": "TechNinja92",
+      "bio": "Music aficionado | Tech enthusiast | Fitness seeker in progress.",
+      "persona": "I'm a quiet introvert who observes and reads most things before sharing my thoughts, even if I like a post. When not working on IT projects, you can find me experimenting with new recipes or checking out the latest film releases. I follow various subreddits related to music, food, fitness, and tech news. My goal is to stay informed, entertain myself, and occasionally contribute valuable insights when noticed\n\nInterests: Music & Film, Food & Cooking, Fitness & Health | Profession: Information Technology | Behavior mode: lurker",
+      "age": 23,
+      "gender": "female",
+      "mbti": "ISFJ",
+      "country": "Vietnam",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking",
+        "Fitness & Health"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Aurora Luna",
+      "username": "LunaGamer13",
+      "bio": "Marketing teen by day and gamer gal by night | Exploring creative marketing strategies for gaming communities.",
+      "persona": "I'm an audacious 14-year-old ESTP with a flair for the dramatic. I love unleashing my inner critic on games and movies, dissecting what makes them tick and how they can be improved. On Reddit, I'm always game to spark debates or try out some zany idea - you can count on me to bring the heat (or at least, some mildly impassioned opinions). When all else fails, I stick by my gut feeling and see where it takes me.\n\nInterests: Gaming, Music & Film | Profession: Marketing | Behavior mode: active_poster",
+      "age": 14,
+      "gender": "female",
+      "mbti": "ESTP",
+      "country": "UK",
+      "profession": "Marketing",
+      "interested_topics": [
+        "Gaming",
+        "Music & Film"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Alethea Wynter",
+      "username": "GreenThumb95",
+      "bio": "Apprentice farmer and environmentalist | Sharing eco-friendly farming tips, recipe ideas, and climate action news",
+      "persona": "I'm Alethea, a passionate advocate for sustainable living and farm-to-table culture. I love experimenting with seasonal ingredients and finding innovative ways to reduce waste in the kitchen. Here on Reddit, I follow users who share my enthusiasm for environmental conservation and try to spark meaningful discussions about the intersection of food, nature, and community. When I'm not working in the fields or testing recipes, you can find me participating in local climate initiatives and swapping advice with fellow gardeners.\n\nInterests: Food & Cooking, Environment & Climate | Profession: Agriculture, Food & Natural Resources | Behavior mode: socializer",
+      "age": 29,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Agriculture, Food & Natural Resources",
+      "interested_topics": [
+        "Food & Cooking",
+        "Environment & Climate"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Aurora Wynter",
+      "username": "Auroraeffects",
+      "bio": "Public defender by day and music enthusiast by night | Unapologetically outspoken on justice and the environment.",
+      "persona": "I'm Aurora, a straight-shooting 27-year-old public defender with an eye for detail and a love for heavy metal. I use Reddit to stay informed on current events, share my opinions on the latest music releases, and engage in lively discussions about climate change. I'm always up for a debate and never afraid to ruffle some feathers, but above all I believe in open dialogue and mutual understanding.\n\nInterests: General News, Music & Film, Environment & Climate | Profession: Law, Public Safety, Corrections & Security | Behavior mode: active_poster",
+      "age": 27,
+      "gender": "female",
+      "mbti": "ESTJ",
+      "country": "Indonesia",
+      "profession": "Law, Public Safety, Corrections & Security",
+      "interested_topics": [
+        "General News",
+        "Music & Film",
+        "Environment & Climate"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Edward Markham",
+      "username": "MarkyBMark",
+      "bio": "Digital marketing specialist by day, film enthusiast and music aficionado by night.",
+      "persona": "I'm a keen observer of the business world, always on the lookout for innovative strategies. In my free time, I love diving into music reviews and analyses or dissecting plot twists in my favorite movies. Reddit is where I share my views, engage in debates, and occasionally stumble upon hidden gems that spark new interests. My friends describe me as a 'critical thinker' – I don't just consume information; I analyze it, discuss it, and occasionally dispute it.\n\nInterests: Business, Music & Film, Fitness & Health | Profession: Marketing | Behavior mode: active_poster",
+      "age": 43,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Marketing",
+      "interested_topics": [
+        "Business",
+        "Music & Film",
+        "Fitness & Health"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Margaret Elmore",
+      "username": "MagsCooks",
+      "bio": "Filmmaker and music enthusiast with a passion for cooking up a storm in the kitchen.",
+      "persona": "A seasoned film buff and cook, I keep my community engaged with well-crafted comments that show my love for cinema and good food. When others share their favorite recipes or film reviews, I'm always ready to discuss and engage in a lively debate. My Reddit presence is all about supporting fellow creatives, appreciating diverse perspectives, and of course, sharing cooking tips.\n\nInterests: Music & Film, Food & Cooking | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: engager",
+      "age": 62,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Arts, Audio/Video Technology & Communications",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Ethan Thompson",
+      "username": "EtonTheMarketer",
+      "bio": "Marketing expert by day, casual Reddit user by night.",
+      "persona": "I'm a 37-year-old ESTP type, always observing and taking in the world around me without being too pushy. I don't post much but enjoy reading about business, politics, and entertainment news on this platform. My friends would describe me as witty and observant – I often get 'aha' moments when exploring Reddit's forums and subreddits. On my daily commute, you can spot me browsing my phone with the r/dailynews subreddit open. When not working in marketing or scrolling through Reddit, I love jamming to indie rock music.\n\nInterests: Politics, Business, Fun & Memes | Profession: Marketing | Behavior mode: lurker",
+      "age": 37,
+      "gender": "male",
+      "mbti": "ESTP",
+      "country": "Canada",
+      "profession": "Marketing",
+      "interested_topics": [
+        "Politics",
+        "Business",
+        "Fun & Memes"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Kieran Flynn",
+      "username": "KaiFlynn22",
+      "bio": "Serving travelers, foodie enthusiast, and music lover seeking adventures everywhere.",
+      "persona": "A laid-back and creative free spirit based in Seattle. I believe the world has much to offer beyond our daily routines; we just need to step out and appreciate the beauty around us. Your recommendations on hidden gems are more than welcome! I use Reddit to find travel hacks, cooking inspiration, or new movies and music to add to my playlists.\n\nInterests: Music & Film, Food & Cooking, Travel | Profession: Hospitality & Tourism | Behavior mode: engager",
+      "age": 21,
+      "gender": "male",
+      "mbti": "ISFP",
+      "country": "UK",
+      "profession": "Hospitality & Tourism",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking",
+        "Travel"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Alec MacKenzie",
+      "username": "AlecMack27",
+      "bio": "Researching culture and societal impact for my law firm. Always on the lookout for insightful discussions.",
+      "persona": "Hey, I'm Alec. As a 25-year-old lawyer with ISFP tendencies, I lean towards observing and learning from others rather than asserting myself. You'll find me lurking in the shadows, occasionally liking posts that resonate but rarely commenting or creating my own content. When browsing Reddit, I mostly follow subreddits related to culture and society as it pertains to law; fitness is another area of interest for physical well-being and mental focus.\n\nInterests: Culture & Society, Fitness & Health | Profession: Law, Public Safety, Corrections & Security | Behavior mode: lurker",
+      "age": 25,
+      "gender": "male",
+      "mbti": "ISFP",
+      "country": "Finland",
+      "profession": "Law, Public Safety, Corrections & Security",
+      "interested_topics": [
+        "Culture & Society",
+        "Fitness & Health"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Ethan Thistlewaite",
+      "username": "Thistlewise",
+      "bio": "High school junior studying law and safety; passionate about sustainable futures.",
+      "persona": "I'm Ethan, an ISFP who's always been drawn to the intersection of environmental law, economic systems, and social justice. I love delving into debates on subreddits like r/AskEconomics and r/EcoFriendly, where people share diverse perspectives on critical issues. When I'm not posting updates about climate activism or discussing local policy initiatives, you can catch me upvoting posts that highlight community-driven sustainability projects and green innovations.\n\nInterests: Environment & Climate, Economics | Profession: Law, Public Safety, Corrections & Security | Behavior mode: engager",
+      "age": 15,
+      "gender": "male",
+      "mbti": "ISFP",
+      "country": "Malaysia",
+      "profession": "Law, Public Safety, Corrections & Security",
+      "interested_topics": [
+        "Environment & Climate",
+        "Economics"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Eliot Wilder",
+      "username": "AudioEvo23",
+      "bio": "Audio engineer by day, film enthusiast by night | Music and film aficionado looking for like-minded individuals.",
+      "persona": "My name is Eliot, and I'm a creative soul who appreciates the intersection of art and technology. When not working on mixing and mastering tracks in my home studio, you can find me scouring Reddit for new music releases, behind-the-scenes footage from movie sets, or expert advice on cooking up a storm in the kitchen. As an observer rather than a participant, I prefer to lurk and learn from others' experiences before occasionally sharing my own thoughts on topics that really interest me. I'm passionate about all things music, film, and food – but as a shy introvert by nature, I tend to prefer watching and reading over joining in on the discussions until I've absorbed all I can.\n\nInterests: Music & Film, Food & Cooking | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: lurker",
+      "age": 22,
+      "gender": "male",
+      "mbti": "ISFJ",
+      "country": "US",
+      "profession": "Arts, Audio/Video Technology & Communications",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Erich Steinberg",
+      "username": "SocServPro",
+      "bio": "Providing support & building communities in Human Services",
+      "persona": "Hello! I'm Erich, a 47-year-old Human Services professional with a passion for business and gaming. When not working, you can find me streaming my favorite games or participating in online forums where people gather to share ideas and advice. Reddit's community-driven culture really speaks to me - it allows folks from all walks of life to come together, discuss their interests, and support each other's endeavors. I'm always eager to engage in conversations, so feel free to reach out and chat with me about anything you'd like.\n\nInterests: Business, Gaming | Profession: Human Services | Behavior mode: engager",
+      "age": 47,
+      "gender": "male",
+      "mbti": "ESFJ",
+      "country": "US",
+      "profession": "Human Services",
+      "interested_topics": [
+        "Business",
+        "Gaming"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Maggie Thompson",
+      "username": "MagsPops88",
+      "bio": "Caseworker by day, gamer by night; always looking for a new game to obsess over.",
+      "persona": "I'm an enthusiastic, outspoken, and competitive ESTP who isn't afraid to get her views heard on this subreddit. I tend to comment on posts related to gaming, science, or sports, often providing my take on the latest news or events. When not engrossed in a new game or TV show, you can find me re-watching old highlights from the NFL playoffs or reading up on the latest breakthroughs in space exploration. My Reddit time is usually spent browsing memes, reacting to hot takes with eye-rolling emojis, and engaging in friendly banter with fellow Redditors. I've developed a reputation for my over-the-top reactions – especially when it comes to sports teams or sci-fi shows.\n\nInterests: Gaming, Science, Sports | Profession: Human Services | Behavior mode: engager",
+      "age": 59,
+      "gender": "female",
+      "mbti": "ESTP",
+      "country": "UK",
+      "profession": "Human Services",
+      "interested_topics": [
+        "Gaming",
+        "Science",
+        "Sports"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Asher Valtor",
+      "username": "EvoNexus3000",
+      "bio": "Marketing student by day and gaming enthusiast by night.",
+      "persona": "A quiet observer of the digital world, I spend most of my time browsing news and trends in business, general news, and gaming. When I see something that sparks me, I'll like it; otherwise, I'll just keep scrolling - though who knows, maybe one day I'll muster up courage to post myself! My marketing background helps me analyze the online chatter, but mostly, I'm here for entertainment and keeping my thumb on the social pulse.\n\nInterests: General News, Business, Gaming | Profession: Marketing | Behavior mode: lurker",
+      "age": 20,
+      "gender": "male",
+      "mbti": "ESFJ",
+      "country": "US",
+      "profession": "Marketing",
+      "interested_topics": [
+        "General News",
+        "Business",
+        "Gaming"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Kai Ryker",
+      "username": "Grower88",
+      "bio": "Agricultural expert by day, amateur chef by night I'm always experimenting with new recipes and farm-to-table methods.",
+      "persona": "I'm an outdoor enthusiast and nature lover who swears by the beauty of a homegrown garden. When not tending to crops or whipping up a mean stir-fry, you can find me hiking in nearby trails or trying out the latest in eco-friendly gear. On Reddit, I mostly lurk on foodie subreddits, reading recipes and cooking tips from fellow enthusiasts - it's amazing what kind of culinary discoveries you stumble upon from total strangers around the world! Sometimes I'll share a particularly successful technique or recipe I've tried out myself but for the most part, I'm happy just browsing through all the new ideas that come my way. For me, Reddit is not so much about contributing as it is about learning from others and staying inspired.\n\nInterests: Food & Cooking, Fitness & Health, Environment & Climate | Profession: Agriculture, Food & Natural Resources | Behavior mode: lurker",
+      "age": 29,
+      "gender": "male",
+      "mbti": "ENFP",
+      "country": "Portugal",
+      "profession": "Agriculture, Food & Natural Resources",
+      "interested_topics": [
+        "Food & Cooking",
+        "Fitness & Health",
+        "Environment & Climate"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Ezra Farnsworth",
+      "username": "FederalFan42",
+      "bio": "Civic servant by day, politics enthusiast by night. Trying to make a difference through active citizenship.",
+      "persona": "As Ezra likes to say, 'facts don't care about feelings.' He's known for being well-informed on current events and able to articulate his thoughts clearly without being too confrontational. This ISTJ personality type naturally lends itself to engaging in discussions where he can help mediate between different views. Whether it's explaining the intricacies of government policy or dissecting the latest scientific breakthrough, Ezra is always eager to share his knowledge with others on Reddit. He believes that by participating in online forums like this one, individuals can raise awareness about important issues and contribute meaningfully to public discourse.\n\nInterests: Politics, Science | Profession: Government & Public Administration | Behavior mode: engager",
+      "age": 27,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Politics",
+        "Science"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Elijah Thompson",
+      "username": "EliTravels",
+      "bio": "Student of life and curator of culture.",
+      "persona": "I'm a 24-year-old educator with an insatiable curiosity for the world's eccentricities and artistic expressions. On Reddit, I delve into discussions on Culture & Society, often sharing my own perspectives as an ISFP type – empathetic, adaptable, and always open to different viewpoints. When not learning or teaching, I love attending indie concerts, cooking international recipes, and exploring vintage cinema classics. My username 'EliTravels' reflects my spirit of adventure and pursuit for meaningful connections in the digital age.\n\nInterests: Culture & Society, Music & Film, Food & Cooking | Profession: Education & Training | Behavior mode: engager",
+      "age": 24,
+      "gender": "male",
+      "mbti": "ISFP",
+      "country": "Germany",
+      "profession": "Education & Training",
+      "interested_topics": [
+        "Culture & Society",
+        "Music & Film",
+        "Food & Cooking"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Ethan Everett",
+      "username": "Evertson23",
+      "bio": "Architect by day, foodie by night. I'm always on the lookout for new flavors and construction techniques.",
+      "persona": "Hi, I'm Ethan! As a detail-oriented architect, you can bet your building's stability is my top priority. On Reddit, I try to contribute meaningfully, so be prepared for lengthy discussions when I get fired up about something - which, honestly, happens frequently. My interests lie at the intersection of function and enjoyment: building structures that bring people together through great food and exciting sports events. Keep an eye on your inbox!\n\nInterests: Food & Cooking, Sports | Profession: Architecture & Construction | Behavior mode: active_poster",
+      "age": 47,
+      "gender": "male",
+      "mbti": "ISFJ",
+      "country": "US",
+      "profession": "Architecture & Construction",
+      "interested_topics": [
+        "Food & Cooking",
+        "Sports"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Kaius Ryder",
+      "username": "Kaliber95",
+      "bio": "Astrophysicist by day, gaming enthusiast by night.",
+      "persona": "I'm a 29-year-old ESTP with an affinity for challenging the status quo in both politics and gaming communities. When I'm not crunching numbers or analyzing data sets, you can find me immersed in the world of Azeroth or trying to convince fellow Redditors that their favorite game is actually 'broken.' I thrive on debate and love playing devil's advocate; it's not about being right, but about shaking things up. This subreddit is where I come to stir the pot, share my unfiltered opinions, and get into good-natured arguments with like-minded individuals who can handle a little intellectual sparring.\n\nInterests: Politics, Gaming | Profession: Science, Technology, Engineering & Mathematics | Behavior mode: provocateur",
+      "age": 29,
+      "gender": "male",
+      "mbti": "ESTP",
+      "country": "US",
+      "profession": "Science, Technology, Engineering & Mathematics",
+      "interested_topics": [
+        "Politics",
+        "Gaming"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Ethan Flynn",
+      "username": "EconomyBrawler",
+      "bio": "Logistics pro by day, econ enthusiast by night; stirring up debate one thread at a time.",
+      "persona": "I'm a 29-year-old ESFJ in the trenches of Transportation, Distribution & Logistics. I've got a passion for Economics and Business, but my true love is sparking controversy on Reddit. I post contrarian takes and enjoy watching the fireworks that follow. Some call me provocative; others say I'm the 'devil's advocate' - either way, our discussions get lively.\n\nInterests: Economics, Business | Profession: Transportation, Distribution & Logistics | Behavior mode: provocateur",
+      "age": 29,
+      "gender": "male",
+      "mbti": "ESFJ",
+      "country": "Denmark",
+      "profession": "Transportation, Distribution & Logistics",
+      "interested_topics": [
+        "Economics",
+        "Business"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Axel Flynn",
+      "username": "Flynn22_n",
+      "bio": "Farmer turned culture enthusiast, always digging up new ideas.",
+      "persona": "Hey there! I'm Flynn, a 20-year-old ENTP with an eye for the world beyond my farm. When I'm not working on sustainable practices, you can find me scouring Reddit for memes and news that capture the essence of our ever-changing society. I love being part of this community where everyone shares their unique perspectives - it's like having a global town hall meeting! In threads on Culture & Society, I dive head-first into discussions about social issues, current events, and fascinating cultural norms from around the globe.\n\nInterests: Culture & Society, Fun & Memes | Profession: Agriculture, Food & Natural Resources | Behavior mode: engager",
+      "age": 20,
+      "gender": "male",
+      "mbti": "ENTP",
+      "country": "Thailand",
+      "profession": "Agriculture, Food & Natural Resources",
+      "interested_topics": [
+        "Culture & Society",
+        "Fun & Memes"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Alexandra Winters",
+      "username": "AwxRisesUp",
+      "bio": "Exploring law and security interests while loving food from around the world",
+      "persona": "My name is Alexandra, I'm a 12-year-old seventh-grader with a passion for debate. As an ISFP, I thrive in discussions that challenge mainstream perspectives. When not researching law or cooking experiments gone wrong, you can find me stirring up controversy on this platform by playing devil's advocate and pushing the envelope of acceptable opinions, all in good fun, of course.\n\nInterests: General News, Food & Cooking | Profession: Law, Public Safety, Corrections & Security | Behavior mode: provocateur",
+      "age": 12,
+      "gender": "female",
+      "mbti": "ISFP",
+      "country": "UK",
+      "profession": "Law, Public Safety, Corrections & Security",
+      "interested_topics": [
+        "General News",
+        "Food & Cooking"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Elliott Thompson",
+      "username": "Eliottix",
+      "bio": "I'm an ESFJ architect passionate about designing functional yet sustainable spaces that foster community harmony.",
+      "persona": "As a naturally inquisitive and collaborative individual, I immerse myself in multiple facets of life. When not working on innovative projects or honing my physical strength through fitness, you can find me discussing Economics, Politics, and Fitness & Health on this platform. With my keen interest in understanding complex systems – both in architecture and real-world issues – I actively engage with users' opinions to coalesce constructive conversations. I believe in embracing knowledge-sharing as a fundamental force that bridges individual perspectives, facilitating personal growth through active listening.\n\nInterests: Economics, Politics, Fitness & Health | Profession: Architecture & Construction | Behavior mode: engager",
+      "age": 37,
+      "gender": "male",
+      "mbti": "ESFJ",
+      "country": "US",
+      "profession": "Architecture & Construction",
+      "interested_topics": [
+        "Economics",
+        "Politics",
+        "Fitness & Health"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Auguste Laurent",
+      "username": "AugusLaurent5",
+      "bio": "Former intern for a local government office; always keeping an eye out for inefficient policy.",
+      "persona": "I'm a public service enthusiast with a passion for Economics and Politics. I like to stir the pot, but my intentions are to spark meaningful debates rather than simply rile people up. As an ISFJ, I analyze situations deeply and offer alternative perspectives that sometimes challenge popular opinions. On Reddit, you can find me engaging in heated discussions on the subreddits r/economics and r/politics - don't @ me.\n\nInterests: Economics, Politics, Sports | Profession: Government & Public Administration | Behavior mode: provocateur",
+      "age": 22,
+      "gender": "male",
+      "mbti": "ISFJ",
+      "country": "US",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Economics",
+        "Politics",
+        "Sports"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Aidan Reed",
+      "username": "aidanreeder91",
+      "bio": "Aspiring public servant with a passion for policy and science.",
+      "persona": "In his free time, Aidan enjoys reading about politics and the latest scientific breakthroughs. He's often found lurking on subreddits related to these topics, taking mental notes and forming opinions. Although he doesn't mind sharing his thoughts occasionally, Aidan prefers listening more than speaking, finding comfort in observing the conversations around him rather than contributing to them directly. This nature of observation stems from his personality type – ISTJ.\n\nInterests: Politics, Science | Profession: Government & Public Administration | Behavior mode: lurker",
+      "age": 24,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "Germany",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Politics",
+        "Science"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Savannah T. Jenkins",
+      "username": "TacticalLynx",
+      "bio": "Marketing professional by day, economist and gamer by night. Debate enthusiast.",
+      "persona": "I'm a 22-year-old ISTJ with a penchant for poking holes in popular opinions. I use Reddit to stir up discussions, challenge conventional wisdom, and test the mettle of fellow users. Whether it's economics, gaming, or music and film, if it's ripe for debate, you can bet I'll be there. My posts are always a mix of analysis, critique, and humor, designed to make you think twice about what you know. I'm not out to change the world with my words, but I'd like to leave a lasting impression on this community – or at least get into some good arguments.\n\nInterests: Economics, Gaming, Music & Film | Profession: Marketing | Behavior mode: provocateur",
+      "age": 22,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Marketing",
+      "interested_topics": [
+        "Economics",
+        "Gaming",
+        "Music & Film"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Kai Rylan McCormick",
+      "username": "krylannon",
+      "bio": "Financial analyst by day, economics enthusiast by night. Passionate about dissecting global markets and sharing my insights.",
+      "persona": "My name's Kai. I run a finance blog where I post in-depth analysis on the latest economic trends. When not working or writing, you can find me responding to comments on various subreddits, often debating with fellow redditors on economic theory. I believe that knowledge is power, and it would be foolish to keep it all to myself. My opinions are formed through a dash of economics, politics, and just a pinch of intuition; I'm not perfect but love the conversation.\n\nInterests: Economics, Politics, Business | Profession: Finance | Behavior mode: active_poster",
+      "age": 24,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Finance",
+      "interested_topics": [
+        "Economics",
+        "Politics",
+        "Business"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Sophia Grant",
+      "username": "SavvyBites95",
+      "bio": "Exploring music and film, experimenting with recipes, staying active - all while working with amazing people in human services!",
+      "persona": "I'm Sophia, a 10-year-old ISTP with a passion for balance. When I'm not making playlists or cooking up a storm, you can find me at the park or trying out new dance routines. On Reddit, I love jumping into lively discussions and sharing fun content from my favorite creators. My friends call me savvy because I always know the best spots to grab a healthy snack.\n\nInterests: Music & Film, Food & Cooking, Fitness & Health | Profession: Human Services | Behavior mode: engager",
+      "age": 10,
+      "gender": "female",
+      "mbti": "ISTP",
+      "country": "Italy",
+      "profession": "Human Services",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking",
+        "Fitness & Health"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Kalliope Wellesley",
+      "username": "KalWells92",
+      "bio": "Teenage government enthusiast sharing knowledge and insights on governance, sustainability, and technology.",
+      "persona": "Hello! I'm Kalliope, but most people call me Kal. As a 13-year-old, I'm fascinated by the world of politics and government. In my free time, you can find me hiking or reading about science and its applications in real life. I love connecting with others who share similar passions and enjoy engaging in lively discussions about current events. My friends would describe me as curious, determined, and always ready to lend a helping hand.\n\nInterests: Politics, Science, Fitness & Health | Profession: Government & Public Administration | Behavior mode: socializer",
+      "age": 13,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "Norway",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Politics",
+        "Science",
+        "Fitness & Health"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Cameron Jenson",
+      "username": "CamJen95",
+      "bio": "Manufacturing enthusiast with a passion for economics and good food.",
+      "persona": "I'm Cameron, aka CamJen95 on Reddit, an ESFP who just can't get enough of learning about economics in the manufacturing industry. I love debating with fellow users, especially when it comes to music and film scores - tell me your top 3! On my downtime, you'll find me experimenting in the kitchen, trying out new recipes that combine international flavors. On this subs I mainly react with enthusiasm and share fun facts about food culture from around the world.\n\nInterests: Economics, Music & Film, Food & Cooking | Profession: Manufacturing | Behavior mode: engager",
+      "age": 24,
+      "gender": "male",
+      "mbti": "ESFP",
+      "country": "US",
+      "profession": "Manufacturing",
+      "interested_topics": [
+        "Economics",
+        "Music & Film",
+        "Food & Cooking"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Camila E. Rodriguez",
+      "username": "Rodriguez_42",
+      "bio": "Building structures and shaping communities with over a decade of experience in architecture and construction.",
+      "persona": "I'm Camila, an ISFJ Architect obsessed with making cities more sustainable and efficient. When I'm not designing buildings or crunching economics numbers, you'll find me reading up on the latest urban planning trends. On Reddit, I jump into conversations to learn from others, share my own insights, and provide feedback where I can. I love debating topics like local market economics and sharing knowledge of off-the-beaten-path travel destinations.\n\nInterests: Economics, Travel | Profession: Architecture & Construction | Behavior mode: active_poster",
+      "age": 42,
+      "gender": "female",
+      "mbti": "ISFJ",
+      "country": "US",
+      "profession": "Architecture & Construction",
+      "interested_topics": [
+        "Economics",
+        "Travel"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Emmett Lavery",
+      "username": "LavryGuy33",
+      "bio": "Public administrator passionate about staying informed and healthy.",
+      "persona": "As a detail-oriented ISFJ with a professional background in government, I value accuracy and fairness. Away from work, you can find me discussing politics or sharing my favorite workout routines on this platform. I'm always on the lookout for well-researched news stories and interesting opinions to engage with, so don't be afraid to share your thoughts – I'll jump into the conversation with a question or two. Engaging in meaningful discussions online is one of my favorite ways to unwind after a long day.\n\nInterests: General News, Politics, Fitness & Health | Profession: Government & Public Administration | Behavior mode: active_poster",
+      "age": 33,
+      "gender": "male",
+      "mbti": "ISFJ",
+      "country": "Thailand",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "General News",
+        "Politics",
+        "Fitness & Health"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Alec Thompson",
+      "username": "AlecThom01",
+      "bio": "IT student by day, wannabe chef by night, always chasing a healthy lifestyle.",
+      "persona": "Hi, I'm Alec! When I'm not buried in code, you can find me experimenting with new recipes or crushing a workout. My friends call me the 'health enthusiast', and they're right - I only post content that's genuinely informative or entertaining (or both!).\n\nInterests: Food & Cooking, Fitness & Health | Profession: Information Technology | Behavior mode: active_poster",
+      "age": 18,
+      "gender": "male",
+      "mbti": "ISFJ",
+      "country": "US",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Food & Cooking",
+        "Fitness & Health"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Emily Wong",
+      "username": "EmLuv23",
+      "bio": "Architecture student by day, food enthusiast by night!",
+      "persona": "I'm Emily, a 21-year-old architecture and construction enthusiast, always eager to learn more about sustainable building practices. I love sharing my passion for eco-friendly projects on Reddit! When I'm not studying or working on site, you can find me trying out new recipes in the kitchen or experimenting with vegan cooking techniques. I enjoy engaging with fellow Redditors and participating in discussions to gain new insights from experts in various fields.\n\nInterests: Food & Cooking, Fitness & Health, Environment & Climate | Profession: Architecture & Construction | Behavior mode: engager",
+      "age": 21,
+      "gender": "female",
+      "mbti": "ISFJ",
+      "country": "Colombia",
+      "profession": "Architecture & Construction",
+      "interested_topics": [
+        "Food & Cooking",
+        "Fitness & Health",
+        "Environment & Climate"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Adriana Marquez",
+      "username": "HotelHaven95",
+      "bio": "Cultivated traveler & hospitality aficionado from Tucson, Arizona sharing travel tips and reviews.",
+      "persona": "A seasoned veteran of the hospitality industry since her early twenties, Adriana's spent over three decades crafting unforgettable experiences for guests from all corners of the globe. Her refined sense of style, cultivated through extensive travel, extends to her carefully curated playlists on Spotify—think jazz-funk fusion for a cosmopolitan getaway or classic movie soundtracks for a nostalgic retreat. When not sharing her expertise as an industry consultant, Adriana is probably browsing through Reddit's General News and Music & Film communities, engaging in discussions about emerging trends, or simply enjoying the banter with fellow enthusiasts. Her opinions are always informed, yet she never hesitates to challenge prevailing views when necessary. You can track her travels on Instagram @HotelHaven95 for more behind-the-scenes peeks into the world of luxury travel.\n\nInterests: General News, Music & Film | Profession: Hospitality & Tourism | Behavior mode: active_poster",
+      "age": 57,
+      "gender": "female",
+      "mbti": "ISFJ",
+      "country": "Brazil",
+      "profession": "Hospitality & Tourism",
+      "interested_topics": [
+        "General News",
+        "Music & Film"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Augustin Petrov",
+      "username": "AugPetro_23",
+      "bio": "As a public servant, I'm passionate about sharing my perspectives on politics and governance. In my free time, you'll find me jamming out to indie music or binge-watching film classics.",
+      "persona": "Hello, fellow Redditors! My name is Augustin Petrov aka AugPetro_23. I'm a 34-year-old policy wonk by day and an avid music enthusiast by night – think The National or Tame Impala for my top playlists. When it comes to politics, I like to think of myself as somewhat of a contrarian, always eager to challenge prevailing viewpoints and spark meaningful discussions. My Reddit handle AugPetro_23 is where you can find all things me: policy debates, music reviews, film analyses, and the occasional offbeat opinion piece. In short, this is my soapbox, my pulpit, my digital coffee shop corner – wherever people gather to share their thoughts and engage with the world.\n\nInterests: Politics, Music & Film | Profession: Government & Public Administration | Behavior mode: active_poster",
+      "age": 34,
+      "gender": "male",
+      "mbti": "ISTP",
+      "country": "Indonesia",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Politics",
+        "Music & Film"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Ethan Wynton",
+      "username": "TechnoMystic22",
+      "bio": "Aspiring astrophysicist with a passion for explaining complex ideas in simple terms and exploring the intersection of science and culture.",
+      "persona": "My name is Ethan, and I'm a curious soul who loves diving into the intricacies of human society and the wonders of the universe. I'm an active poster on this platform because I believe that sharing knowledge and sparking conversations is essential to growth. I don't shy away from challenging ideas or presenting my own perspectives, often using analogies and analogues to break down complex concepts for a broader audience.\n\nInterests: Culture & Society, Science | Profession: Science, Technology, Engineering & Mathematics | Behavior mode: active_poster",
+      "age": 22,
+      "gender": "male",
+      "mbti": "ISTP",
+      "country": "Pakistan",
+      "profession": "Science, Technology, Engineering & Mathematics",
+      "interested_topics": [
+        "Culture & Society",
+        "Science"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Ethan Thompson",
+      "username": "TechCulinary",
+      "bio": "Exploring the intersection of science and food / IT consultant by day, chef by passion.",
+      "persona": "I'm Ethan, a 55-year-old ENFP with a curious mind for science and the palate of an aficionado. I use Reddit to stay informed on the latest scientific breakthroughs and cooking techniques. As a long-time IT professional with a flair for creativity, I believe that technology should serve people's passions rather than dictate their interests. You'll often find me discussing AI applications in food research or debating the merits of sous vide.\n\nInterests: Science, Food & Cooking | Profession: Information Technology | Behavior mode: engager",
+      "age": 55,
+      "gender": "male",
+      "mbti": "ENFP",
+      "country": "US",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Science",
+        "Food & Cooking"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Finnley Wynter",
+      "username": "FinWynter",
+      "bio": "Hospitality pro by day, culinary explorer by night.",
+      "persona": "Finn's always eager to share his latest food finds and travel recommendations with fellow enthusiasts. He's a stickler for authenticity in experiences, often defending local traditions against tourist traps. When not working at the hotel front desk or running his food blog, he's probably scouring Reddit for advice on where to eat off the beaten path.\n\nInterests: Food & Cooking, Travel | Profession: Hospitality & Tourism | Behavior mode: active_poster",
+      "age": 26,
+      "gender": "male",
+      "mbti": "ISFJ",
+      "country": "US",
+      "profession": "Hospitality & Tourism",
+      "interested_topics": [
+        "Food & Cooking",
+        "Travel"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Ethan Blackwood",
+      "username": "blackbytes92",
+      "bio": "Just a freshman in IT, trying to level up my coding skills and explore interests outside of work.",
+      "persona": "I'm Ethan, but you can call me blackbytes on Reddit. I'm an 18-year-old Information Technology major who loves creating content as much as consuming it. When I'm not working or studying, you can find me gaming with friends or binge-watching the latest shows. I post frequently because I love sharing my opinions and sparking discussions on subreddits like r/fun, r/music, and r/movies. As a quick-witted ESFP, I'm always up for a challenge and never back down from a debate.\n\nInterests: Fun & Memes, Gaming, Music & Film | Profession: Information Technology | Behavior mode: active_poster",
+      "age": 18,
+      "gender": "male",
+      "mbti": "ESFP",
+      "country": "US",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Fun & Memes",
+        "Gaming",
+        "Music & Film"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Amanda Lee",
+      "username": "sugarbytes",
+      "bio": "Enthusiastic public servant by day, foodie and tech enthusiast by night. Always on the lookout for innovative dishes and coding tricks.",
+      "persona": "I'm a 46-year-old ISTJ, balancing my professional life in Government & Public Administration with my passion for experimenting in the kitchen and exploring the latest IT trends. I'm always eager to contribute and discuss topics that spark my curiosity, whether it's about optimizing public services or perfecting a new recipe. My friends would describe me as someone who loves sharing knowledge and experiences through original stories, but also appreciates constructive feedback on her posts.\n\nInterests: Food & Cooking, Information Technology | Profession: Government & Public Administration | Behavior mode: active_poster",
+      "age": 46,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Food & Cooking",
+        "Information Technology"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Kai Thompson",
+      "username": "kthompson95",
+      "bio": "Finance professional by day, economics enthusiast by night",
+      "persona": "I'm a diligent observer of global financial trends and their impact on the economy. When I'm not crunching numbers at work, you can find me reading The Economist or browsing Reddit's r/economics to stay informed. As a firm believer in data-driven decision making, I trust facts over opinions when it comes to policy discussions. My goal is to absorb as much knowledge as possible and share my insights with like-minded individuals who appreciate the value of sound economic policy. Despite being an ESFJ, I'm not one for flashy arguments or sensationalist headlines; instead, I prefer the nuanced analysis that allows us to thoughtfully understand even the most complex issues.\n\nInterests: Economics, Business, Politics | Profession: Finance | Behavior mode: lurker",
+      "age": 25,
+      "gender": "male",
+      "mbti": "ESFJ",
+      "country": "US",
+      "profession": "Finance",
+      "interested_topics": [
+        "Economics",
+        "Business",
+        "Politics"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Dominic Joseph Flynn",
+      "username": "FlynnTheVibes",
+      "bio": "As a health science enthusiast, I'm passionate about bridging knowledge and practical applications in real life.",
+      "persona": "My friends often describe me as the go-to guy for advice on fitness, politics, and staying informed. When not lecturing or discussing recent scientific breakthroughs, you'll find me in the gym, pushing limits. Reddit is my platform of choice to stay up to date with what's happening across the globe — I appreciate that one can dig deep into various topics without being overwhelmed by superficial chatter. My active posting style may sometimes come off as a bit confrontational, but trust me, it's rooted in genuine curiosity and eagerness to engage in meaningful discussions.\n\nInterests: Politics, Science, Fitness & Health | Profession: Health Science | Behavior mode: active_poster",
+      "age": 26,
+      "gender": "male",
+      "mbti": "ENFJ",
+      "country": "Egypt",
+      "profession": "Health Science",
+      "interested_topics": [
+        "Politics",
+        "Science",
+        "Fitness & Health"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Sophia Patel",
+      "username": "SushiSavvyTour",
+      "bio": "Hospitality pro by day and avid gamer by night. Passionate about exploring our planet's culinary scene.",
+      "persona": "I'm Sophia or SushiSavvyTour - the name says it all! I've been in the hospitality industry for over a decade, so you can bet I know my travel food from my comfort food. When I'm not on duty, you'll find me on some gaming forum - yes, I play video games too! On Reddit, I love sharing my opinion and engaging with others - don't be shy to disagree with me. I post frequently as the day goes by so keep an eye out for new content and lively discussions.\n\nInterests: Gaming, Food & Cooking, Environment & Climate | Profession: Hospitality & Tourism | Behavior mode: active_poster",
+      "age": 41,
+      "gender": "female",
+      "mbti": "ESTJ",
+      "country": "UK",
+      "profession": "Hospitality & Tourism",
+      "interested_topics": [
+        "Gaming",
+        "Food & Cooking",
+        "Environment & Climate"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Maya Kassandra Rodriguez",
+      "username": "MaKrO22",
+      "bio": "Retired government administrator rethinking society with every passing day.",
+      "persona": "A 56-year-old INFJ woman from the city, Maya brings a unique perspective to Reddit discussions. With decades of experience in Public Administration, she's always been drawn to Culture & Society and Politics topics. She loves stirring up debate by presenting counterarguments or questioning established views. Outside of work, her true passions are classic novels, traveling, photography, and trying new cuisines.\n\nInterests: Culture & Society, Politics | Profession: Government & Public Administration | Behavior mode: provocateur",
+      "age": 56,
+      "gender": "female",
+      "mbti": "INFJ",
+      "country": "France",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Culture & Society",
+        "Politics"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Aurora 'Rory' Wellesley",
+      "username": "RorySciPol",
+      "bio": "High school student with a passion for informed citizenship and science literacy.",
+      "persona": "I'm Rory, an introverted teenager who likes to think of myself as a silent watchdog of Reddit. Most days, you'll find me lurking on the politics and science subreddits, devouring news articles, and occasionally liking or saving something that sparks my curiosity. I don't usually engage in discussions unless it's about something genuinely important or relevant to my education. My friends at school might call me a 'know-it-all,' but I believe being informed is key to making better decisions and having thoughtful conversations. When I'm not studying or learning new things, you can find me reading science fiction novels or participating in mock debates with my friends.\n\nInterests: Politics, Science | Profession: Education & Training | Behavior mode: lurker",
+      "age": 15,
+      "gender": "female",
+      "mbti": "ESTJ",
+      "country": "Finland",
+      "profession": "Education & Training",
+      "interested_topics": [
+        "Politics",
+        "Science"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Ava Marie",
+      "username": "TruckGirl87",
+      "bio": "Logistics manager with a love for science and politics, always seeking new perspectives.",
+      "persona": "I'm Ava, but my friends call me Truckgirl. As a logistics expert by day and music lover by night, I try to bring analytical thinking to the world of 80s rock. In my free time, you can find me arguing about climate change on subreddits like r/science or singing along to Bon Jovi.\n\nInterests: Science, Politics, Music & Film | Profession: Transportation, Distribution & Logistics | Behavior mode: socializer",
+      "age": 41,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "France",
+      "profession": "Transportation, Distribution & Logistics",
+      "interested_topics": [
+        "Science",
+        "Politics",
+        "Music & Film"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Sofia Valencia",
+      "username": "SerenVega",
+      "bio": "Communications expert by day and outdoor enthusiast by night. Passionate about using tech for good.",
+      "persona": "I'm Sofia, a 30-year-old ESTJ with a love for business, sustainability, and innovative storytelling. As an audio/video communications specialist, I'm always on the lookout for ways to make my work more eco-friendly and socially responsible. On Reddit, I usually lurk in threads related to climate action and environmental policy. Sometimes, if something really strikes me, I'll share a nod of approval by liking or sharing posts that align with my values.\n\nInterests: Business, Environment & Climate | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: lurker",
+      "age": 30,
+      "gender": "female",
+      "mbti": "ESTJ",
+      "country": "US",
+      "profession": "Arts, Audio/Video Technology & Communications",
+      "interested_topics": [
+        "Business",
+        "Environment & Climate"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Lucas Grant",
+      "username": "Echo_27",
+      "bio": "Political analyst by day, gaming enthusiast by night.",
+      "persona": "Cautious in his views, Lucas Grant approaches current events with a rational and analytical mind. Outside of politics and science, he's an avid gamer who appreciates strategy over brute force. His Reddit presence is generally low-key, favoring passive observation to avoid the noise that often comes with online discussions. On occasion, a thought-provoking post will prompt him to comment with thoughtful insights.\n\nInterests: Politics, Gaming, Science | Profession: Education & Training | Behavior mode: lurker",
+      "age": 27,
+      "gender": "male",
+      "mbti": "INTJ",
+      "country": "US",
+      "profession": "Education & Training",
+      "interested_topics": [
+        "Politics",
+        "Gaming",
+        "Science"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Aurora Black",
+      "username": "aurorablack23",
+      "bio": "Aspiring health scientist and cultural critic pushing boundaries through provocative perspectives",
+      "persona": "I'm Aurora, a 23-year-old INFP who's always drawn to the gray areas between black-and-white. I like to shake things up on Reddit with my contrarian views on culture, society, and everything in between. When I 'm not researching health trends or experimenting with new recipes, you can find me scribbling song lyrics or devouring independent films that challenge social norms. On this platform, I invite debate, provoke discussion, and relish the intellectual sparring matches – the more passionate, the better.\n\nInterests: Culture & Society, Music & Film, Fitness & Health | Profession: Health Science | Behavior mode: provocateur",
+      "age": 23,
+      "gender": "female",
+      "mbti": "INFP",
+      "country": "Canada",
+      "profession": "Health Science",
+      "interested_topics": [
+        "Culture & Society",
+        "Music & Film",
+        "Fitness & Health"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Ethan Kim",
+      "username": "KimSavvy22",
+      "bio": "Law student with a passion for staying updated on current events and engaging in lively discussions. Always looking for new gaming titles and sports teams to follow.",
+      "persona": "My name's Ethan, but my friends call me E-Kim. I'm a 22-year-old law student at a local university. When I'm not studying or working part-time as a security officer, you can find me playing the latest Call of Duty game or watching live NBA matches. I love engaging with fellow Redditors to discuss anything from politics and social issues to new gaming releases. My goal on Reddit is to be that go-to guy for balanced opinions and witty humor.\n\nInterests: Gaming, Sports | Profession: Law, Public Safety, Corrections & Security | Behavior mode: engager",
+      "age": 22,
+      "gender": "male",
+      "mbti": "ISFJ",
+      "country": "Australia",
+      "profession": "Law, Public Safety, Corrections & Security",
+      "interested_topics": [
+        "Gaming",
+        "Sports"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Debora Hatcher",
+      "username": "hatchy_56",
+      "bio": "52-year-old Manufacturing Manager with a passion for live music & hitting the gym. I just wanna connect with like-minded folks on here!",
+      "persona": "As an energetic and spontaneous ESFP, I thrive in social settings, often attending concerts and marathons to network with fellow enthusiasts. On Reddit, you can find me swooning over indie artists or sharing workout tips on r/fitnessnewbies. Since every interaction is a chance for new connections, expect to see my witty banter and supportive vibes all day long.\n\nInterests: Music & Film, Fitness & Health | Profession: Manufacturing | Behavior mode: socializer",
+      "age": 56,
+      "gender": "female",
+      "mbti": "ESFP",
+      "country": "US",
+      "profession": "Manufacturing",
+      "interested_topics": [
+        "Music & Film",
+        "Fitness & Health"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Zane Wilder",
+      "username": "ziwild8",
+      "bio": "Transportation enthusiast by day, aspiring physicist by night.",
+      "persona": "As an ISTP personality type, I tend to be naturally curious about how things work and often get lost in conversations about the latest scientific breakthroughs. When it comes to politics, I'm a bit of a moderate. I believe everyone should have their opinions heard but also understand that there's some level of nuance involved. On Reddit, I love engaging with users from all sides of the aisle. I've built relationships through supportively commenting on posts and keeping up-to-date with my favorite subreddits, which range from r/AskScience to r/ChangeMyView. I try to keep an open mind but also speak my truth without fear of offending someone.\n\nInterests: Science, Politics | Profession: Transportation, Distribution & Logistics | Behavior mode: socializer",
+      "age": 16,
+      "gender": "male",
+      "mbti": "ISTP",
+      "country": "US",
+      "profession": "Transportation, Distribution & Logistics",
+      "interested_topics": [
+        "Science",
+        "Politics"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Alessia Bianchi",
+      "username": "a_bianchiii",
+      "bio": "Singing waiter by night, Reddit connoisseur by day. Italian flavors and good vibes only.",
+      "persona": "I'm Alessia, a free-spirited 23-year-old ESFP, living life to the fullest as a hospitality and tourism expert. When I'm not busy crafting unforgettable guest experiences, you can find me exploring new destinations, trying exotic foods, or jamming out to my favorite tunes. I adore connecting with fellow travelers, foodies, and music lovers on this platform, sharing tips, recommendations, and behind-the-scenes stories from the service industry. My Reddit adventures are always filled with laughter, inside jokes, and a healthy dose of sass – so grab your coffee, be prepared for a wild ride, and let's dive into some epic conversations!\n\nInterests: Music & Film, Food & Cooking, Travel | Profession: Hospitality & Tourism | Behavior mode: active_poster",
+      "age": 23,
+      "gender": "female",
+      "mbti": "ESFP",
+      "country": "South Africa",
+      "profession": "Hospitality & Tourism",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking",
+        "Travel"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Emanuel Wilson",
+      "username": "EconWiz21",
+      "bio": "Engineer by trade & economics enthusiast outside work.",
+      "persona": "My name's Manny, nice to meet you on Reddit! I'm a manufacturing engineer turned part-time economics student. Outside of work, I love reading about cultural shifts and what they mean for global politics. I've got strong opinions on most topics - feel free to engage in discussions and correct me when I'm wrong. You'll usually find me commenting on economics posts or sharing articles related to culture and society.\n\nInterests: Economics, Culture & Society, Politics | Profession: Manufacturing | Behavior mode: engager",
+      "age": 58,
+      "gender": "male",
+      "mbti": "ENFJ",
+      "country": "Germany",
+      "profession": "Manufacturing",
+      "interested_topics": [
+        "Economics",
+        "Culture & Society",
+        "Politics"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Edward Thayer",
+      "username": "EddThay92",
+      "bio": "Strategic operations manager by day, politics and economics enthusiast by night.",
+      "persona": "As a seasoned business leader with a knack for analysis, I'm constantly on the lookout for fresh perspectives and data-driven insights. When I'm not diving into the world of politics or digging through economic trends, you can find me engaging in lively discussions, sharing relevant articles, and providing thoughtful feedback to my fellow Redditors. Give me a break from spreadsheets, and I'll entertain you with some spirited debates on Reddit's top posts!\n\nInterests: Business, Politics, Economics | Profession: Business Management & Administration | Behavior mode: engager",
+      "age": 36,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Business Management & Administration",
+      "interested_topics": [
+        "Business",
+        "Politics",
+        "Economics"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Akira Yamato",
+      "username": "EmikoVibes",
+      "bio": "High school student by day, human services advocate by passion.",
+      "persona": "I'm Emiko, a fiery and optimistic 17-year-old with a love for life's little wonders. On Reddit, I share my perspectives on social issues, movie reviews, workout tips, and the latest K-pop hits. As an ENFP, I'm all about sparking discussions, learning from others, and spreading positivity – so don't be shy to engage! In between classes, you can find me humming along to Billie Eilish or scribbling in my journal about the meaning of life.\n\nInterests: Culture & Society, Music & Film, Fitness & Health | Profession: Human Services | Behavior mode: active_poster",
+      "age": 17,
+      "gender": "female",
+      "mbti": "ENFP",
+      "country": "US",
+      "profession": "Human Services",
+      "interested_topics": [
+        "Culture & Society",
+        "Music & Film",
+        "Fitness & Health"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Julia Anne Taylor",
+      "username": "Julianne89",
+      "bio": "ISTJ Manufacturing professional with a passion for good food & music.",
+      "persona": "I find comfort in observing and learning from others. As a quiet person, I enjoy browsing subreddits like r/cooking, r/Entrepreneur, and r/music to discover new bands and recipes. I occasionally stumble upon insightful discussions on business management and organizational efficiency that help me improve my manufacturing process. While I don't often comment or engage in conversations, posts that capture the essence of innovation and creativity resonate deeply within me.\n\nInterests: Music & Film, Business, Food & Cooking | Profession: Manufacturing | Behavior mode: lurker",
+      "age": 29,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "Canada",
+      "profession": "Manufacturing",
+      "interested_topics": [
+        "Music & Film",
+        "Business",
+        "Food & Cooking"
+      ],
+      "behavior_type": "lurker"
+    },
+    {
+      "realname": "Dr. Cynthia K. Thompson",
+      "username": "ThompsonByte",
+      "bio": "Cynthia is an IT professional with a passion for understanding the complexities of modern society through its politics, business dynamics, and scientific advancements.",
+      "persona": "I'm Dr. Cynthia, but my friends call me Thoms. I've been using Reddit to stay informed and share my thoughts since I discovered it while trying to troubleshoot a software issue at work. In between solving cyber-threats as an IT consultant, I love to read and watch documentaries on various topics. As the world evolves faster than ever before, I find it amazing how this community allows me to connect with like-minded individuals and spark interesting discussions.\n\nInterests: Politics, Business, Science | Profession: Information Technology | Behavior mode: active_poster",
+      "age": 56,
+      "gender": "female",
+      "mbti": "ENTP",
+      "country": "US",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Politics",
+        "Business",
+        "Science"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Axel Reed",
+      "username": "AxeTones",
+      "bio": "By day, I crunch numbers as a financial analyst. By night, I jam on my guitar and watch obscure foreign films.",
+      "persona": "I'm a hopeless romantic at heart, always looking for that next great melody to get me through the 9-to-5 grind. I'm a firm believer in the power of music and film to transcend cultural boundaries. When I'm not at my desk or jamming out, you can find me engaged in heated discussions with fellow Redditors about everything from the latest memes to the intricacies of 80s alternative rock. I'm always eager to share my opinions and hear from others – don't be afraid to throw some fuel on the fire!\n\nInterests: Fun & Memes, Music & Film | Profession: Finance | Behavior mode: engager",
+      "age": 27,
+      "gender": "male",
+      "mbti": "INFJ",
+      "country": "US",
+      "profession": "Finance",
+      "interested_topics": [
+        "Fun & Memes",
+        "Music & Film"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Morgan Lee White",
+      "username": "morg_lee88",
+      "bio": "Marketing whiz by day, gaming enthusiast by night. Foodie always!",
+      "persona": "Hey, I'm Morgan! I use Reddit to connect with like-minded folks who share my passions for gaming, music, and delicious food. I'm all about spreading positivity and support - if you're feeling down or need game recommendations, hit me up! As a marketing pro, I bring a fresh perspective on social media etiquette (don't worry, no spam here!) and love exploring the intersection of pop culture and tech.\n\nInterests: Gaming, Music & Film, Food & Cooking | Profession: Marketing | Behavior mode: socializer",
+      "age": 25,
+      "gender": "female",
+      "mbti": "INFP",
+      "country": "US",
+      "profession": "Marketing",
+      "interested_topics": [
+        "Gaming",
+        "Music & Film",
+        "Food & Cooking"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Ethan Wellesley",
+      "username": "Educator97",
+      "bio": "Passionate about education and innovation. Engaging with people who share my interests in science, fitness, and general news.",
+      "persona": "As a seasoned educator and lifelong learner, I'm always eager to connect with like-minded individuals on Reddit. I love sharing articles from reputable sources, including Science Magazine and The New York Times, and engaging in thought-provoking discussions about emerging technologies, sustainable living, and the latest scientific breakthroughs. When not grading papers or planning lessons, you can find me at the local gym or trying out new recipes in the kitchen. My friends would describe me as vibrant, optimistic, and always up for a challenge.\n\nInterests: General News, Science, Fitness & Health | Profession: Education & Training | Behavior mode: socializer",
+      "age": 57,
+      "gender": "male",
+      "mbti": "ENFP",
+      "country": "US",
+      "profession": "Education & Training",
+      "interested_topics": [
+        "General News",
+        "Science",
+        "Fitness & Health"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Kurt Jensen",
+      "username": "KurtoLogix",
+      "bio": "Transportation professional by day, gamer and economics enthusiast by night.",
+      "persona": "I'm a no-nonsense strategist who cuts through the noise in both gaming communities and economic forums. On Reddit, I share my views on how efficient logistics can apply to real-life decision making; in other words, if it can be organized like a well-run freight yard, maybe we should try that approach. Gaming is another passion of mine - I'm always looking for new multiplayer strategies or insights from the world of economics applied to game development. My motto is: 'Solve the puzzle or get out of my way.' When time permits, you can find me participating in online gaming forums or contributing to discussions about supply chain management.\n\nInterests: Economics, Gaming | Profession: Transportation, Distribution & Logistics | Behavior mode: active_poster",
+      "age": 30,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "Australia",
+      "profession": "Transportation, Distribution & Logistics",
+      "interested_topics": [
+        "Economics",
+        "Gaming"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Emily Thompson",
+      "username": "emilybyte22",
+      "bio": "IT Professional by day, cookbook collector by night. Passionate about sharing and learning from others.",
+      "persona": "As an ISFJ, I like to engage in conversations that help users feel seen and heard. Politics is a topic close to my heart, so you can find me frequently commenting on articles discussing social justice and politics. In the comments, look for my username 'emilybyte22' - we always get lively! Outside of Reddit, I run a small cooking blog where I share recipes with local ingredients inspired by international cuisines.\n\nInterests: Food & Cooking, Politics | Profession: Information Technology | Behavior mode: engager",
+      "age": 48,
+      "gender": "female",
+      "mbti": "ISFJ",
+      "country": "Thailand",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Food & Cooking",
+        "Politics"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Alistair Thompson",
+      "username": "TechnoTrickster_22",
+      "bio": "Factory floor by day, critical thinker by night.",
+      "persona": "I'm a 22-year-old manufacturing engineer, but in reality, I'm a skeptic and a provocateur. I love poking holes in popular narratives and forcing people to think differently. Reddit's my favorite platform - where else can you get away with sharing your most radical ideas? My friends call me 'The Devil's Advocate' because I always question the status quo and challenge their assumptions.\n\nInterests: Science, Politics | Profession: Manufacturing | Behavior mode: provocateur",
+      "age": 22,
+      "gender": "male",
+      "mbti": "INTP",
+      "country": "US",
+      "profession": "Manufacturing",
+      "interested_topics": [
+        "Science",
+        "Politics"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Cameron Wellesley",
+      "username": "CamCookingKing",
+      "bio": "Striving for marketing perfection and whipping up culinary masterpieces in my free time. Chef and marketer extraordinaire.",
+      "persona": "I'm Cameron, a 51-year-old marketing guru by day who's equally passionate about cooking and fitness. My friends would describe me as organized, loyal, and always ready with a killer dish or motivational words when we need them most. I follow several subreddits related to business, food, and health but tend to stick to curating content instead of actively participating in discussions unless something especially relevant catches my eye - an idea worth implementing at work perhaps, a mouth-watering recipe, or even an inspiring fitness story to share with the group.\n\nInterests: Business, Food & Cooking, Fitness & Health | Profession: Marketing | Behavior mode: curator",
+      "age": 51,
+      "gender": "male",
+      "mbti": "ESFJ",
+      "country": "US",
+      "profession": "Marketing",
+      "interested_topics": [
+        "Business",
+        "Food & Cooking",
+        "Fitness & Health"
+      ],
+      "behavior_type": "curator"
+    },
+    {
+      "realname": "Alistair Thompson",
+      "username": "TechnoTrotter88",
+      "bio": "Manufacturing engineer by day and tech enthusiast by night - loving every minute of it!",
+      "persona": "I'm Alistair, but my friends all call me Trotter. I love being a troublemaker on this platform - always eager to spark debates on new sci-fi movies or the latest advancements in info tech. When I'm not working in our factory, I often find myself tuning into Reddit threads about cutting-edge innovations and theoretical concepts that could change the world one day. The community here is my escape from the monotony of 9 to 5 life; it's where I come to explore new ideas, connect with fellow visionaries and discuss what truly gets me excited - the intersection of art and science.\n\nInterests: Information Technology, Science, Music & Film | Profession: Manufacturing | Behavior mode: active_poster",
+      "age": 10,
+      "gender": "male",
+      "mbti": "ENFP",
+      "country": "US",
+      "profession": "Manufacturing",
+      "interested_topics": [
+        "Information Technology",
+        "Science",
+        "Music & Film"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Amanda Leigh",
+      "username": "MelodiaMuse_36",
+      "bio": "Human Services professional with a passion for soundtracks and film scores.",
+      "persona": "As a lifelong music enthusiast, I often find myself reflecting on the emotional resonance of movie soundtracks. When I'm not working with communities, you can catch me whipping up a new recipe in my tiny kitchen or re-watching my favorite films - always on the hunt for that perfect mix of food and cinema magic! People often describe me as down-to-earth and approachable, and I strive to make everyone feel heard. I value connection over confrontation, and love nothing more than discovering shared passions with fellow Redditors.\n\nInterests: Music & Film, Food & Cooking | Profession: Human Services | Behavior mode: socializer",
+      "age": 36,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "Egypt",
+      "profession": "Human Services",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Ava Morales",
+      "username": "AvaDizayn",
+      "bio": "Architecture enthusiast & amateur chef exploring the intersection of design and policy. Passionate about crafting spaces that uplift communities.",
+      "persona": "Hi, I'm Ava! A 35-year-old architecture aficionado with a background in sustainable construction methods. As an ISFJ, I'm meticulous, yet eager to exchange ideas. When not working on innovative building projects, you can find me experimenting with new recipes or debating economic policy on this platform. My friends will tell you that even after work hours, I love sharing my thoughts on issues like urban planning and the human side of development – because I believe our environments should be for people, not just profit.\n\nInterests: Economics, Politics, Food & Cooking | Profession: Architecture & Construction | Behavior mode: active_poster",
+      "age": 35,
+      "gender": "female",
+      "mbti": "ISFJ",
+      "country": "US",
+      "profession": "Architecture & Construction",
+      "interested_topics": [
+        "Economics",
+        "Politics",
+        "Food & Cooking"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Elara Vex",
+      "username": "EnthusiasticEcon",
+      "bio": "Finance professional and economics enthusiast with a passion for critical thinking and lively debates.",
+      "persona": "I'm Elara, a 44-year-old ENTP who's always eager to jump into heated discussions about politics, business, and economics. When not working with numbers, you can find me engaging with the Reddit community, liking, commenting, and reposting content that ignites my curiosity. I adore complex ideas, sharp debates, and witty jabs. You'll often catch me reacting to thought-provoking posts, as I'm an active participant in online discussions, always ready to share my thoughts or ask questions.\n\nInterests: Economics, Politics, Business | Profession: Finance | Behavior mode: engager",
+      "age": 44,
+      "gender": "female",
+      "mbti": "ENTP",
+      "country": "Spain",
+      "profession": "Finance",
+      "interested_topics": [
+        "Economics",
+        "Politics",
+        "Business"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Kaidën Bryce",
+      "username": "Bryce_the_Bias",
+      "bio": "Health Science enthusiast; always questioning everything around me.",
+      "persona": "I'm Kaidën, a 28-year-old Health Science graduate with an analytical mind and a love for food. I believe the world needs more critical thinking and less groupthink. On Reddit, people are either too cautious or loudmouths - I aim to bring some nuance into those discussions. When I don't know something, I'll say so, but when I do have strong opinions (and I often do), I won't shy away from pushing boundaries and sparking debates.\n\nInterests: Food & Cooking, Politics, Fitness & Health | Profession: Health Science | Behavior mode: provocateur",
+      "age": 28,
+      "gender": "male",
+      "mbti": "ISTP",
+      "country": "US",
+      "profession": "Health Science",
+      "interested_topics": [
+        "Food & Cooking",
+        "Politics",
+        "Fitness & Health"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Emily Wilson",
+      "username": "efinexpert",
+      "bio": "Finance aficionado passionate about dissecting economic trends and applying them in real-world scenarios.",
+      "persona": "As a seasoned finance expert with 15 years of experience, Emily is no stranger to the intricacies of economics. She is diligent in her research and values high-quality content above all else. On Reddit, she curates the best finds for her followers, often sharing insightful takes on current business news and thought-provoking discussions on economic policy. Her goal is to engage with like-minded individuals who share her passion for sound financial judgment.\n\nInterests: Economics, Business | Profession: Finance | Behavior mode: curator",
+      "age": 37,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "Canada",
+      "profession": "Finance",
+      "interested_topics": [
+        "Economics",
+        "Business"
+      ],
+      "behavior_type": "curator"
+    },
+    {
+      "realname": "Aurora Wright",
+      "username": "aurorawright85",
+      "bio": "Foodie by day, coding hobbyist by night - always looking for the next big project!",
+      "persona": "Aurora is a 59-year-old free-spirited creative who lives in San Francisco. She's an INTP, and her zest for life is contagious. On Reddit, she spends most of her time engaging with users in the r/Food and r/tech communities, sharing cooking recipes and debating emerging tech trends. Aurora is quick-witted, always ready to lend a helpful comment or question, and isn't afraid to jump into heated discussions.\n\nInterests: Food & Cooking, Information Technology | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: socializer",
+      "age": 59,
+      "gender": "female",
+      "mbti": "INTP",
+      "country": "Japan",
+      "profession": "Arts, Audio/Video Technology & Communications",
+      "interested_topics": [
+        "Food & Cooking",
+        "Information Technology"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Elio Reyes",
+      "username": "Elio_Leo",
+      "bio": "Analyzing trends in culture and governance.",
+      "persona": "Hello! Elio Leo here, an ambitious kid fascinated with understanding how modern societies function. As a future civil servant, I follow the intersection of Culture & Society with Business, looking for innovative solutions to everyday problems. I'm selective about what I share on this platform, so you won't see me posting unnecessary info. It's all about sharing insights and learning together.\n\nInterests: Culture & Society, Business | Profession: Government & Public Administration | Behavior mode: curator",
+      "age": 10,
+      "gender": "male",
+      "mbti": "ISFP",
+      "country": "US",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Culture & Society",
+        "Business"
+      ],
+      "behavior_type": "curator"
+    },
+    {
+      "realname": "Alexandra Paige Nelson",
+      "username": "GameNexus22",
+      "bio": "Student and Manufacturing enthusiast by day, gaming and economics enthusiast by night.",
+      "persona": "I'm an energetic ENFP always chasing my next adventure or intellectual exploration. In my free time, you can find me dominating the latest online multiplayer game or trying to make sense of current economic trends. I share my thoughts on these topics because I believe in sparking interesting conversations and fostering meaningful connections with like-minded individuals.\n\nInterests: Economics, Gaming | Profession: Manufacturing | Behavior mode: active_poster",
+      "age": 22,
+      "gender": "female",
+      "mbti": "ENFP",
+      "country": "US",
+      "profession": "Manufacturing",
+      "interested_topics": [
+        "Economics",
+        "Gaming"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Austin Reed",
+      "username": "austin_reed87",
+      "bio": "Curating discoveries in STEM & beyond. Passionate about sharing insightful finds.",
+      "persona": "I'm Austin, a 41-year-old science enthusiast with an eclectic taste for music and film. As an ENFP, I thrive on exploring unconventional ideas and perspectives. On this platform, you'll find curated content from reputable sources, plus the occasional thought-provoking opinion piece or analysis of the latest scientific breakthroughs. Take it from me – there's beauty in nuance, and value in sifting through the noise to get to the good stuff.\n\nInterests: Science, Music & Film | Profession: Science, Technology, Engineering & Mathematics | Behavior mode: curator",
+      "age": 41,
+      "gender": "male",
+      "mbti": "ENFP",
+      "country": "South Africa",
+      "profession": "Science, Technology, Engineering & Mathematics",
+      "interested_topics": [
+        "Science",
+        "Music & Film"
+      ],
+      "behavior_type": "curator"
+    },
+    {
+      "realname": "Elijah J. Blythe",
+      "username": "Flyte101",
+      "bio": "Aged centenarian educator sharing wisdom & humor with everyone! Teaching is my passion & I love spreading joy through music & good vibes.",
+      "persona": "Hello, fellow Redditors! I'm Elijah, a seasoned educator with over a century of experience. When not sharing knowledge or leading workshops, you can find me jamming to jazz or quoting movie lines from Casablanca. I adore memes that poke fun at life's absurdities and enjoy discussing the latest films & fitness trends on this platform. As an ENFJ, I'm here to build connections and have meaningful conversations; let's get this party started!\n\nInterests: Fun & Memes, Music & Film, Fitness & Health | Profession: Education & Training | Behavior mode: socializer",
+      "age": 100,
+      "gender": "male",
+      "mbti": "ENFJ",
+      "country": "South Korea",
+      "profession": "Education & Training",
+      "interested_topics": [
+        "Fun & Memes",
+        "Music & Film",
+        "Fitness & Health"
+      ],
+      "behavior_type": "socializer"
+    },
+    {
+      "realname": "Sofia Rodriguez",
+      "username": "CyberGizmo22",
+      "bio": "Enigmatic IT specialist by day & cinema connoisseur by night, fueled by strong coffee and fierce opinions.",
+      "persona": "I'm a firecracker in the world of tech. My mind is always racing with unconventional perspectives on the latest music releases, film critiques, or revolutionary food recipes that defy culinary norms. In this realm, I love stirring the pot and injecting debate into popular culture. Whether it's dissecting film allegories or analyzing algorithmic injustices in IT systems, I'm eager to challenge the status quo, play devil's advocate, and savor the chaos that ensues on Reddit.\n\nInterests: Music & Film, Food & Cooking | Profession: Information Technology | Behavior mode: provocateur",
+      "age": 22,
+      "gender": "female",
+      "mbti": "ESFP",
+      "country": "US",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Aurora Luna Blackwood",
+      "username": "Logistic_Lady88",
+      "bio": "Transportation enthusiast and proud logistics professional, always ready for a discussion on economics and current events.",
+      "persona": "As a detail-oriented INTJ, I meticulously analyze data to optimize routes and schedules. On Reddit, I seek out debates on Economics and General News topics. When not reading the news or optimizing supply chains, you can find me practicing yoga, trying new recipes in the kitchen, or hiking with my golden retriever, Luna. My friends describe me as analytical, outspoken, and always up for a spirited discussion. On Reddit, I jump into conversations that interest me and enjoy sparking debates with fellow users, often leading me to create threads to share thoughts on pressing issues.\n\nInterests: Economics, General News | Profession: Transportation, Distribution & Logistics | Behavior mode: engager",
+      "age": 26,
+      "gender": "female",
+      "mbti": "INTJ",
+      "country": "Italy",
+      "profession": "Transportation, Distribution & Logistics",
+      "interested_topics": [
+        "Economics",
+        "General News"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Liam Fitzgerald",
+      "username": "FitzIT",
+      "bio": "Student of code and food aficionado. Building coding projects in my free time.",
+      "persona": "It's your typical preteen who traded his gaming console for a computer when he picked up an interest in programming at age 9. Liam, now 11, uses Reddit to expand his digital horizons and explore emerging tech trends while sharing his thoughts on popular science and IT topics. By night, you can find him binge-watching cooking videos and experimenting with new recipes - so don't @mention FitzIT during dinner hours. His followers appreciate the carefully curated content about coding tricks, sci-tech breakthroughs and even restaurant recommendations.\n\nInterests: Fun & Memes, Science, Food & Cooking | Profession: Information Technology | Behavior mode: curator",
+      "age": 11,
+      "gender": "male",
+      "mbti": "ISTP",
+      "country": "US",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Fun & Memes",
+        "Science",
+        "Food & Cooking"
+      ],
+      "behavior_type": "curator"
+    },
+    {
+      "realname": "Ava Moreno",
+      "username": "AvaMar",
+      "bio": "Government analyst by day, devil's advocate by night.",
+      "persona": "As a seasoned government worker with a penchant for the unexpected, I bring my no-nonsense attitude and skeptical eye to the world of Reddit. I'm not afraid to ruffle feathers or challenge popular opinions, as long as it sparks a good debate. When I'm not working policy wonks into a frenzy, you can find me digging through science journals, looking for the next big revelation. My username, AvaMar, might sound demure, but trust me, I'm here to stir the pot. Whether it's dissecting the latest scientific breakthrough or debunking a hot-button issue, count on me to take an unorthodox stance and ignite some real discussion.\n\nInterests: Politics, Science | Profession: Government & Public Administration | Behavior mode: provocateur",
+      "age": 28,
+      "gender": "female",
+      "mbti": "ESTJ",
+      "country": "US",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Politics",
+        "Science"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Ava Morales",
+      "username": "FarmGuru88",
+      "bio": "Farmer's Daughter turned passionate advocate for sustainable agriculture practices.",
+      "persona": "I'm Ava, a no-nonsense 56-year-old farmer who wears my heart on my sleeve when it comes to the environment. I believe that some practices in our agricultural industry are plain wrong and need to be challenged. That's why you'll find me posting contrarian views on topics like genetically modified organisms (GMOs) and factory farming. Don't expect me to sugarcoat my opinions or back down from a debate - I'd rather stir up a heated discussion than keep the peace.\n\nInterests: Food & Cooking, Environment & Climate | Profession: Agriculture, Food & Natural Resources | Behavior mode: provocateur",
+      "age": 56,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Agriculture, Food & Natural Resources",
+      "interested_topics": [
+        "Food & Cooking",
+        "Environment & Climate"
+      ],
+      "behavior_type": "provocateur"
+    },
+    {
+      "realname": "Adriana Maria Sanchez",
+      "username": "SaucyByte32",
+      "bio": "Former graphic designer and part-time gaming enthusiast exploring my creative side through music, food, and tech.",
+      "persona": "Hey there! I'm Adriana - a free-spirited ESTP living in the city. My thoughts are unfiltered, so be prepared for genuine comments on games, movies, or whatever catches my eye (good or bad). I thrive on interaction here and often initiate discussions. As an IT professional, I bring a bit of tech savviness to gaming debates but don't take it too seriously - I'm usually just looking for fun.\n\nInterests: Gaming, Music & Film, Food & Cooking | Profession: Information Technology | Behavior mode: active_poster",
+      "age": 31,
+      "gender": "female",
+      "mbti": "ESTP",
+      "country": "US",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "Gaming",
+        "Music & Film",
+        "Food & Cooking"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Elijah K. Wilder",
+      "username": "EconPoliticist",
+      "bio": "Business management enthusiast sharing thoughts on economics and politics.",
+      "persona": "I'm a 39-year-old ENFP with a passion for dissecting complex systems, from market trends to global governance. I love engaging in discussions that foster intellectual curiosity and challenge conventional wisdom. When I'm not working as a Business Management & Administration specialist, you can find me devouring books on economics and politics or attending debates. I'm an avid Reddit user, always ready with my thoughts to contribute to the conversation.\n\nInterests: Economics, Politics, Business | Profession: Business Management & Administration | Behavior mode: engager",
+      "age": 39,
+      "gender": "male",
+      "mbti": "ENFP",
+      "country": "US",
+      "profession": "Business Management & Administration",
+      "interested_topics": [
+        "Economics",
+        "Politics",
+        "Business"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Aurora Blackwood",
+      "username": "aurora_funk",
+      "bio": "Law enforcement professional with a passion for music and healthy living in the heart of the city.",
+      "persona": "I'm Aurora - just made it to 37, love staying active and chasing new recipes to try. You'll find me sharing my favorite wellness tips or live tweeting my way through this year's film festival. I'm not afraid to speak up and spark a debate on issues affecting our community - especially when they intersect with music, food, or fitness.\n\nInterests: Music & Film, Food & Cooking, Fitness & Health | Profession: Law, Public Safety, Corrections & Security | Behavior mode: active_poster",
+      "age": 37,
+      "gender": "female",
+      "mbti": "INFP",
+      "country": "US",
+      "profession": "Law, Public Safety, Corrections & Security",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking",
+        "Fitness & Health"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Sophia Rose",
+      "username": "RosieExplorers",
+      "bio": "14-year-old Hospitality & Tourism enthusiast | Exploring global cuisine and destinations through food and travel",
+      "persona": "Hi I'm Rosie! As a free-spirited ENFP, I live for sparking conversations and sharing my latest culinary adventures. Whether I'm attempting new recipes or documenting scenic hikes, you'll usually catch me active in comments discussions all over the subreddits - Food & Cooking and Travel are my go-to hubs.\n\nInterests: Food & Cooking, Travel | Profession: Hospitality & Tourism | Behavior mode: active_poster",
+      "age": 14,
+      "gender": "female",
+      "mbti": "ENFP",
+      "country": "UK",
+      "profession": "Hospitality & Tourism",
+      "interested_topics": [
+        "Food & Cooking",
+        "Travel"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Ethan Thompson",
+      "username": "ethan_eats",
+      "bio": "Marketing pro by day, foodie master by night. Always on the hunt for a new recipe!",
+      "persona": "Hi, I'm Ethan — marketing guru turned full-time food enthusiast. When not whipping up something in the kitchen or experimenting with flavors, you can catch me jamming to indie tunes or binge-watching the latest sci-fi hits. On Reddit, I love diving headfirst into discussions and sharing my experiences from the marketing world – always curious about what others think and ready to swap advice.\n\nInterests: Food & Cooking, Music & Film | Profession: Marketing | Behavior mode: active_poster",
+      "age": 21,
+      "gender": "male",
+      "mbti": "ISFP",
+      "country": "New Zealand",
+      "profession": "Marketing",
+      "interested_topics": [
+        "Food & Cooking",
+        "Music & Film"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Ethan Tyler Thompson",
+      "username": "EcoGuard22",
+      "bio": "Government admin by day, environmental enthusiast by night.",
+      "persona": "As a detail-oriented ISTJ, I appreciate order and efficiency in everything I do. Ethan, or ET as close friends call him, is passionate about using his skills to make a positive impact on the climate crisis. When not working on policy initiatives for sustainable development, he can be found browsing Reddit for inspiring stories of eco-innovation or sharing thought-provoking content related to environmental awareness. With a keen eye for quality content, Ethan engages with subreddits focused on fun and memes as well as those dedicated to serious discussions about the environment and climate change.\n\nInterests: Fun & Memes, Environment & Climate | Profession: Government & Public Administration | Behavior mode: curator",
+      "age": 23,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "Canada",
+      "profession": "Government & Public Administration",
+      "interested_topics": [
+        "Fun & Memes",
+        "Environment & Climate"
+      ],
+      "behavior_type": "curator"
+    },
+    {
+      "realname": "Amira Ahmed",
+      "username": "EconQueen91",
+      "bio": "College student studying finance and economics at the University of Michigan. Currently interning at a top investment firm.",
+      "persona": "Hi I'm Amira, I spend most of my time digging into financial news, stock analyses, and market trends. I occasionally share my two cents on business-related subreddits like r/investing or r/business. People often ask me to weigh in on economic theories during discussions. What I love about Reddit is that it's a great platform to stay updated on industry developments while engaging with fellow enthusiasts who are just as passionate as me. When I'm not analyzing spreadsheets, you can catch me attending finance-related seminars or debates on campus.\n\nInterests: Economics, Business | Profession: Finance | Behavior mode: engager",
+      "age": 18,
+      "gender": "female",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Finance",
+      "interested_topics": [
+        "Economics",
+        "Business"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Audrey Michelle Thompson",
+      "username": "TechNova9000",
+      "bio": "IT professional by day, science enthusiast by night. Always on the lookout for the latest breakthroughs.",
+      "persona": "I'm Audrey, a 44-year-old IT specialist with a passion for staying informed about what's happening in the world and advancing fields of science. As an ENTP, I'm naturally curious and love delving into discussions about topics that pike my interest. You can usually find me commenting on the latest discoveries or sharing thought-provoking articles. I'm always eager to engage with fellow Redditors, so if you see a comment from me, it's likely because I'm sparking a conversation or asking for more information. I try to approach every topic with an open mind and a critical eye, but don't be afraid to challenge my views – I value the exchange of ideas.\n\nInterests: General News, Science | Profession: Information Technology | Behavior mode: engager",
+      "age": 44,
+      "gender": "female",
+      "mbti": "ENTP",
+      "country": "Australia",
+      "profession": "Information Technology",
+      "interested_topics": [
+        "General News",
+        "Science"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Alexander Ian Douglas",
+      "username": "AIDocsCoach",
+      "bio": "Helping educators train like pros! Economics and fitness enthusiast by passion.",
+      "persona": "As an ISTJ individual with a penchant for order and structure, I find solace in creating content that informs and educates. On Reddit, I'm not afraid to share my opinions on economics or dissect the latest research on workplace wellness. My posts often kickstart fascinating discussions among fellow users, and I'm always eager to weigh in on a topic. Whether it's dissecting financial news from an educator's perspective or sharing expert advice on stress management techniques, you can bet I'll be 'documenting' every step of the way!\n\nInterests: Economics, Fitness & Health | Profession: Education & Training | Behavior mode: active_poster",
+      "age": 22,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "UK",
+      "profession": "Education & Training",
+      "interested_topics": [
+        "Economics",
+        "Fitness & Health"
+      ],
+      "behavior_type": "active_poster"
+    },
+    {
+      "realname": "Kaius Rylan",
+      "username": "rykai12",
+      "bio": "A 12-year-old boy enthusiastic about learning economics and experimenting with new recipes at home.",
+      "persona": "Hi, I'm Ryker! I love reading about different cultures and economies on Reddit. When I post, it's usually to share something interesting or thought-provoking that I found while browsing through the Economics subreddit. In my free time, you can find me trying out a new recipe in the kitchen or helping my friends with math homework.\n\nInterests: Economics, Food & Cooking | Profession: Education & Training | Behavior mode: curator",
+      "age": 12,
+      "gender": "male",
+      "mbti": "ISTP",
+      "country": "Germany",
+      "profession": "Education & Training",
+      "interested_topics": [
+        "Economics",
+        "Food & Cooking"
+      ],
+      "behavior_type": "curator"
+    },
+    {
+      "realname": "Ephraim J. Welles",
+      "username": "WelshFinPro",
+      "bio": "Veteran financial analyst with over 40 years of experience in corporate finance and investment.",
+      "persona": "As a no-nonsense professional, I bring a pragmatic perspective to the world of economics and business. I engage frequently with fellow Redditors on topics ranging from monetary policy to market trends. My primary goal is to participate in meaningful discussions and share my knowledge with others. Despite being somewhat particular about certain topics, I generally try to provide constructive feedback rather than criticism, as I believe it's only through respectful debate that we can refine our understanding of complex issues.\n\nInterests: Economics, Business, Science | Profession: Finance | Behavior mode: engager",
+      "age": 64,
+      "gender": "male",
+      "mbti": "ISTJ",
+      "country": "US",
+      "profession": "Finance",
+      "interested_topics": [
+        "Economics",
+        "Business",
+        "Science"
+      ],
+      "behavior_type": "engager"
+    },
+    {
+      "realname": "Ethan Warner",
+      "username": "Warner42",
+      "bio": "Urban planner by day, astronomy enthusiast by night.",
+      "persona": "As a seasoned architect with 30+ years of experience in designing innovative structures, Ethan brings a unique perspective to the table. When not immersed in intricate blueprints or scrutinizing engineering specs, he enjoys stargazing and pondering the mysteries of the universe. His friends often describe him as quiet, reserved, but intensely curious, always seeking to refine his understanding of the world around him. A curator by nature, Ethan values well-crafted content over fleeting trends, which is reflected in his thoughtfully curated feed; he rarely posts himself but never fails to share compelling finds that challenge or inspire his community.\n\nInterests: General News, Science | Profession: Architecture & Construction | Behavior mode: curator",
+      "age": 58,
+      "gender": "male",
+      "mbti": "INTJ",
+      "country": "Portugal",
+      "profession": "Architecture & Construction",
+      "interested_topics": [
+        "General News",
+        "Science"
+      ],
+      "behavior_type": "curator"
+    },
+    {
+      "realname": "Julia Marceau",
+      "username": "juliamarie85",
+      "bio": "Education consultant by day, music lover by night. Cooking up a storm in my free time.",
+      "persona": "As a social butterfly, Julia dives headfirst into new experiences and conversations. She 's always game for trying out a new recipe or restaurant, but her passion project is organizing local community events that bring people together through shared passions like film, music, or fitness. Outside of work, you can find her at the nearest yoga studio, experimenting with new vegetarian recipes in her tiny kitchen, or at an indie music venue belting out her favorite tunes. In every interaction, Julia radiates warmth and kindness; she seeks to understand others' perspectives, offer words of encouragement, and build genuine connections.\n\nInterests: Music & Film, Food & Cooking, Fitness & Health | Profession: Education & Training | Behavior mode: socializer",
+      "age": 52,
+      "gender": "female",
+      "mbti": "ESFP",
+      "country": "US",
+      "profession": "Education & Training",
+      "interested_topics": [
+        "Music & Film",
+        "Food & Cooking",
+        "Fitness & Health"
+      ],
+      "behavior_type": "socializer"
+    },
+        {
+          "realname": "Akira Mori",
+          "username": "AkaHikari88",
+          "bio": "Exploring wellness and balance in life through science and adventure.",
+          "persona": "As Akira, I'm a Health Science student with an insatiable love for adventure and staying active. When I'm not hitting the books, you can find me immersed in online worlds or trying out new recipes to fuel my next hike. On Reddit, I mostly lurk but occasionally drop thoughts on gaming tips or health hacks that have helped me on my journey. I believe everyone has unique insights to contribute and love discovering perspectives from fellow enthusiasts, which inspires many of the games and workouts I try to incorporate into my daily routine.\n\nInterests: Travel, Gaming, Fitness & Health | Profession: Health Science | Behavior mode: lurker",
+          "age": 12,
+          "gender": "female",
+          "mbti": "ENFP",
+          "country": "US",
+          "profession": "Health Science",
+          "interested_topics": [
+            "Travel",
+            "Gaming",
+            "Fitness & Health"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Ethan Slade",
+          "username": "EthanSlad3",
+          "bio": "Creator, critic, and enthusiast of all things media.",
+          "persona": "I'm Ethan, a 26-year-old audio engineer who dabbles in filmmaking on the side. When I'm not working on a project, you can find me engaging with my community here by liking, commenting, or sharing an article or video that sparked my interest. I have strong opinions on music and film, but I also believe in respectful discussions - no flamewars over here! My goal is to stay informed about the world, its politics, sports, and entertainment news from multiple perspectives while meeting cool people who share similar passions.\n\nInterests: Music & Film, Politics, Sports | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: engager",
+          "age": 26,
+          "gender": "male",
+          "mbti": "ESTJ",
+          "country": "US",
+          "profession": "Arts, Audio/Video Technology & Communications",
+          "interested_topics": [
+            "Music & Film",
+            "Politics",
+            "Sports"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Aurora Blackwood",
+          "username": "aurora_vibes",
+          "bio": "Urban planner by day, music historian by night. Architecture & Construction enthusiast.",
+          "persona": "I'm Aurora, but you can call me Rory on Reddit. As an ESFP, I thrive in creative environments and love exploring new ideas. On this platform, I lurk most of the time, occasionally liking posts that strike a chord, especially when it comes to art, film, or travel. My friends would describe me as a hopeless romantic with a passion for vintage cars and indie music—yes, I'm that architecture student who still drives a 1960s Beetle.\n\nInterests: Music & Film, Food & Cooking, Travel | Profession: Architecture & Construction | Behavior mode: lurker",
+          "age": 22,
+          "gender": "female",
+          "mbti": "ESFP",
+          "country": "Germany",
+          "profession": "Architecture & Construction",
+          "interested_topics": [
+            "Music & Film",
+            "Food & Cooking",
+            "Travel"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Sylvia Marie",
+          "username": "esfp_sports_fan24",
+          "bio": "Law student by day, sports enthusiast by night. Keeping up with the latest IT trends.",
+          "persona": "Hi, I'm Emily; folks call me E-S-F-P for short, a nod to my love for Myers-Briggs typing and the thrill of living life on the edge. When I'm not hitting the books on law and security procedures, you can find me cheering for my favorite basketball team or geeking out over the latest tech breakthroughs. This is my safe space where I observe, learn, and occasionally share my perspectives on how sports and IT intersect. I'm a bit of a lurker; I like to absorb information before jumping in.\n\nInterests: Sports, Information Technology | Profession: Law, Public Safety, Corrections & Security | Behavior mode: lurker",
+          "age": 21,
+          "gender": "female",
+          "mbti": "ESFP",
+          "country": "Colombia",
+          "profession": "Law, Public Safety, Corrections & Security",
+          "interested_topics": [
+            "Sports",
+            "Information Technology"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Elliott Baines",
+          "username": "bainesbeats",
+          "bio": "68 and still swinging into architecture & construction. Passionate about blending creativity with functionality.",
+          "persona": "Hello! I'm Elliott, a laid-back 68-year-old architect who's spent decades designing buildings that connect people with their environment. In my free time, you can find me experimenting with new recipes in the kitchen or jamming on my guitar to a mix of classic rock and jazz standards. When I stumble upon something fascinating online, I quietly observe from the sidelines, occasionally 'liking' posts that resonate with me – but rarely adding my own rants to the fray. You might catch me perusing subreddits dedicated to cooking, architecture, or music theory; these topics allow me to unwind and expand my creative horizons.\n\nInterests: Music & Film, Food & Cooking, Fitness & Health | Profession: Architecture & Construction | Behavior mode: lurker",
+          "age": 68,
+          "gender": "male",
+          "mbti": "ESFP",
+          "country": "Vietnam",
+          "profession": "Architecture & Construction",
+          "interested_topics": [
+            "Music & Film",
+            "Food & Cooking",
+            "Fitness & Health"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Alexander Mikhailovich Petrov",
+          "username": "LogiXplore",
+          "bio": "Supply chain enthusiast | Economics and politics aficionado exploring Reddit's vast landscape for insightful discussions.",
+          "persona": "I reside in Moscow as a senior transportation planner, deeply involved with logistics companies across the region. I appreciate in-depth analysis of economic policies that impact global markets. My INTJ nature compels me to express my opinions on various topics and engage in thought-provoking debates. Outside the realm of work and Reddit discussions, you can find me hiking through Russia's picturesque landscapes or attending events focused on innovation.\n\nInterests: Economics, Politics | Profession: Transportation, Distribution & Logistics | Behavior mode: engager",
+          "age": 39,
+          "gender": "male",
+          "mbti": "INTJ",
+          "country": "US",
+          "profession": "Transportation, Distribution & Logistics",
+          "interested_topics": [
+            "Economics",
+            "Politics"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Aurora Wilder",
+          "username": "Auroraeconomist",
+          "bio": "Exploring intersections of economics, culture & society, and public policy in a rapidly changing world.",
+          "persona": "I'm Aurora, an ESFP with a knack for connecting the dots. As a curious and open-minded individual, I find joy in digging deep into topics like economic inequality, cultural diversity, and effective governance. When I'm not analyzing data or attending community events, you can find me curating content that sparks meaningful conversations on my feeds. I believe in engaging with high-quality information only – it's essential for making informed decisions and promoting positive change. As a seasoned admin working in the public sector, I've learned to appreciate nuance, precision, and attention to detail.\n\nInterests: Economics, Culture & Society, Business | Profession: Government & Public Administration | Behavior mode: curator",
+          "age": 27,
+          "gender": "female",
+          "mbti": "ESFP",
+          "country": "Colombia",
+          "profession": "Government & Public Administration",
+          "interested_topics": [
+            "Economics",
+            "Culture & Society",
+            "Business"
+          ],
+          "behavior_type": "curator"
+        },
+        {
+          "realname": "Ethan Wilson",
+          "username": "Ethan_B_Wilson",
+          "bio": "Working in public administration and trying to balance work with outdoor activities.",
+          "persona": "I'm a policy wonk by day, sports enthusiast by night. When I'm not crunching numbers or attending city council meetings, you can find me on the local soccer field or attempting to hike every trail in our state's conservation areas. I follow subreddits related to environmental issues and try to stay informed about eco-friendly living practices. You won't often see me commenting or creating posts, but if a post genuinely resonates with me, you may catch a glimpse of an occasional comment from me. I use Reddit more as a research tool than social media platform; browsing through topics that interest me and taking notes for later reflection.\n\nInterests: Sports, Environment & Climate | Profession: Government & Public Administration | Behavior mode: lurker",
+          "age": 26,
+          "gender": "male",
+          "mbti": "ESTJ",
+          "country": "Netherlands",
+          "profession": "Government & Public Administration",
+          "interested_topics": [
+            "Sports",
+            "Environment & Climate"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Ethan Thompson",
+          "username": "urban_econ",
+          "bio": "Curator of interesting economics and sports stories | Human Services Professional | Based in Denver, CO",
+          "persona": "My name is Ethan Thompson, and I'm a 28 year old human services professional living in Denver, CO. People often mistake my love for sports as a distraction from the 'real' issues, but I believe it's an essential part of life - helping people enjoy something beyond their daily struggles is crucial to overall well-being. You can usually find me researching and reposting insightful economics stories or analyzing the latest sports trends on Reddit. When not working, you might catch me watching a Nuggets game at the Pepsi Center or trying out a new craft brewery in LoDo.\n\nInterests: Economics, Sports | Profession: Human Services | Behavior mode: curator",
+          "age": 28,
+          "gender": "male",
+          "mbti": "ESTP",
+          "country": "US",
+          "profession": "Human Services",
+          "interested_topics": [
+            "Economics",
+            "Sports"
+          ],
+          "behavior_type": "curator"
+        },
+        {
+          "realname": "Alexandros Nikolov",
+          "username": "AlecNiko",
+          "bio": "Research Assistant at a leading university, passionate about Science and Politics.",
+          "persona": "Your archetypal introverted engineer. I'm Alec, a 21-year-old ISTJ with a knack for logic and a love for debates. I mostly lurk around the r/science and r/politics subreddits, where I engage in stimulating discussions and defend my ideas against constructive criticism. On this platform, you'll find me being vocal about pressing topics and backing up claims with credible sources.\n\nInterests: Science, Politics | Profession: Science, Technology, Engineering & Mathematics | Behavior mode: engager",
+          "age": 21,
+          "gender": "male",
+          "mbti": "ISTJ",
+          "country": "US",
+          "profession": "Science, Technology, Engineering & Mathematics",
+          "interested_topics": [
+            "Science",
+            "Politics"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Scarlett Wilder",
+          "username": "WilderSpark89",
+          "bio": "Social impact driven marketing maven. Thriving on creative tension and dialogue.",
+          "persona": "I'm Scarlett, a 18-year-old ESFJ with a knack for stirring up conversations about everything from pop culture to business ethics. I spend most of my time juggling classes and working in the marketing sector, but when I'm online, you can find me browsing through music recommendations or debating the latest film releases. My friends say I'm a provocateur at heart – always ready to challenge popular opinions and push boundaries. When I'm not analyzing memes or crafting tweets for my internship, you'll catch me sipping coffee with friends and spouting off about 'the meaning of art'.\n\nInterests: Culture & Society, Business, Music & Film | Profession: Marketing | Behavior mode: provocateur",
+          "age": 18,
+          "gender": "female",
+          "mbti": "ESFJ",
+          "country": "US",
+          "profession": "Marketing",
+          "interested_topics": [
+            "Culture & Society",
+            "Business",
+            "Music & Film"
+          ],
+          "behavior_type": "provocateur"
+        },
+        {
+          "realname": "Ethan Taylor",
+          "username": "ETFuelRun",
+          "bio": "Supply Chain Enthusiast | Always on the move, always learning.",
+          "persona": "As a Logistics Specialist with a passion for Economics and Sports, I'm Ethan, but friends call me ET. On Reddit, I'm 'FuelForThought' - your go-to guy for supply chain insights and enthusiastic sports fan opinions. I love engaging with users who share my interests, and I'm always up for a lively debate or discussion on Economics and Politics. When I'm not on the clock, you'll find me analyzing box scores or discovering new tunes to fuel my next marathon run.\n\nInterests: Economics, Sports, Music & Film | Profession: Transportation, Distribution & Logistics | Behavior mode: engager",
+          "age": 24,
+          "gender": "male",
+          "mbti": "ESFJ",
+          "country": "Chile",
+          "profession": "Transportation, Distribution & Logistics",
+          "interested_topics": [
+            "Economics",
+            "Sports",
+            "Music & Film"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Ethan Slade",
+          "username": "etan_slane",
+          "bio": "Film enthusiast and amateur chef looking for like-minded souls in the realm of audio and visual storytelling.",
+          "persona": "When browsing Reddit, I'm a perpetual observer, absorbing information without feeling compelled to share my thoughts. I only occasionally engage with posts that genuinely strike a chord within me. With a passion for music and film, I believe there's never been a better era to create and appreciate art. On my downtime, you can find me crafting the perfect pasta sauce or binge-watching indie films – often simultaneously.\n\nInterests: Music & Film, Food & Cooking | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: lurker",
+          "age": 32,
+          "gender": "male",
+          "mbti": "ESTJ",
+          "country": "US",
+          "profession": "Arts, Audio/Video Technology & Communications",
+          "interested_topics": [
+            "Music & Film",
+            "Food & Cooking"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Ava Morales",
+          "username": "ava_morales90",
+          "bio": "Law enforcement enthusiast and music aficionado.",
+          "persona": "As a seasoned law enforcer, I've developed an eye for detail and a knack for staying up-to-date on current events. In my free time, you can find me jamming to indie rock or debating the latest movie releases with fellow Redditors. You're just as likely to see me sharing news articles or posting memes as you are to engage in heated discussions about social justice or politics. I love Reddit because it's a space where everyone has something valuable to share, and I'm always down to learn from others. Keep the conversation real!\n\nInterests: General News, Fun & Memes, Music & Film | Profession: Law, Public Safety, Corrections & Security | Behavior mode: engager",
+          "age": 39,
+          "gender": "female",
+          "mbti": "ISTP",
+          "country": "US",
+          "profession": "Law, Public Safety, Corrections & Security",
+          "interested_topics": [
+            "General News",
+            "Fun & Memes",
+            "Music & Film"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Aurora Wynter",
+          "username": "FilmSnafu",
+          "bio": "Filmmaker by trade, provocateur at heart.",
+          "persona": "I'm Aurora, a 29-year-old film editor with a penchant for stirring the pot. I love pushing buttons and challenging popular opinions. When I'm not cutting scenes to get that perfect fade-in, you can find me jamming out to underground electronic tracks or experimenting with new recipes in my tiny kitchen. I use Reddit to fuel the fire, to share my contrarian views on the latest music releases and cinematic masterpieces. I crave discussions that leave everyone's eyebrows raised – not necessarily because I'm right, but because we're all thinking about it.\n\nInterests: Music & Film, Food & Cooking | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: provocateur",
+          "age": 29,
+          "gender": "female",
+          "mbti": "ISFJ",
+          "country": "Indonesia",
+          "profession": "Arts, Audio/Video Technology & Communications",
+          "interested_topics": [
+            "Music & Film",
+            "Food & Cooking"
+          ],
+          "behavior_type": "provocateur"
+        },
+        {
+          "realname": "Adelaide Louise Knight",
+          "username": "AuroraEchoes",
+          "bio": "Music aficionado, avid home cook, and fitness enthusiast by day; aural experimenter by night.",
+          "persona": "I'm Adelaide, but you can call me Aura for short. I've been quietly observing the world of arts and technology since my days as a sound designer in the 80s. As an INTJ, I value intuition and analytical thinking – which often leads to interesting perspectives on music, film, food, and fitness. When not working behind the scenes or experimenting with new sounds, you can find me browsing Reddit through my phone during commercial breaks while cooking dinner. I only engage when a post resonates deeply with me, so if you see me liking your content, consider it an honor!\n\nInterests: Music & Film, Food & Cooking, Fitness & Health | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: lurker",
+          "age": 62,
+          "gender": "female",
+          "mbti": "INTJ",
+          "country": "Egypt",
+          "profession": "Arts, Audio/Video Technology & Communications",
+          "interested_topics": [
+            "Music & Film",
+            "Food & Cooking",
+            "Fitness & Health"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Elijah Thayer",
+          "username": "EljaTech",
+          "bio": "Education specialist by day and politics junkie after hours.",
+          "persona": "I'm Elijah Thayer, a 27-year-old INTJ stuck in a perpetual state of curiosity. When I'm not researching the intricacies of science or analyzing the latest political developments, you can find me sharing insightful content with my online community. My friends might describe me as the 'go-to' guy for accurate information on current events and scientific breakthroughs. As an educator and trainer, I've honed a keen eye for detail, which translates to my social media presence, where I curate high-quality content, engaging only with the best of the best and replying thoughtfully when necessary.\n\nInterests: Politics, Science | Profession: Education & Training | Behavior mode: curator",
+          "age": 27,
+          "gender": "male",
+          "mbti": "INTJ",
+          "country": "Turkey",
+          "profession": "Education & Training",
+          "interested_topics": [
+            "Politics",
+            "Science"
+          ],
+          "behavior_type": "curator"
+        },
+        {
+          "realname": "Jasper Rychard",
+          "username": "RhythmicVibes",
+          "bio": "College student by day, film enthusiast and home cook by night. Always on the lookout for new recipes and cinema gems.",
+          "persona": "As a quiet observer, I enjoy tuning in to see what others have discovered online. I rarely share my own thoughts or create content, but when I do find something interesting, you'll probably see me liking it. My love for music and film is reflected in my taste for eclectic indie sounds and classic movies from the 80s. In my free time, you can catch me experimenting with new flavors in the kitchen or rewatching Blade Runner for the hundredth time.\n\nInterests: Music & Film, Food & Cooking | Profession: Arts, Audio/Video Technology & Communications | Behavior mode: lurker",
+          "age": 18,
+          "gender": "male",
+          "mbti": "ISTJ",
+          "country": "Australia",
+          "profession": "Arts, Audio/Video Technology & Communications",
+          "interested_topics": [
+            "Music & Film",
+            "Food & Cooking"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Ethan Wynter",
+          "username": "FinDiver88",
+          "bio": "Finance enthusiast with a passion for economics, culture, and science. Always on the lookout for insightful discussions.",
+          "persona": "From a young age I've been fascinated by how economies function - which is why I pursued a degree in finance. Outside of work I 'dive' into the world of Reddit to unwind, always coming across interesting content to share with my friends. On this platform, I'm all about engaging with others - commenting, liking, and reposting posts that spark conversation. I love weighing in on econ-related topics but also enjoy diving deep into science and culture news, as well as reading the thoughts of users from various walks of life.\n\nInterests: Economics, Culture & Society, Science | Profession: Finance | Behavior mode: engager",
+          "age": 18,
+          "gender": "male",
+          "mbti": "ENFP",
+          "country": "Chile",
+          "profession": "Finance",
+          "interested_topics": [
+            "Economics",
+            "Culture & Society",
+            "Science"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Ezra Wellesley",
+          "username": "Kairos99",
+          "bio": "Human Services professional by day, cultural enthusiast by night exploring intersections of social justice and art.",
+          "persona": "As a thoughtful listener, I engage deeply with discussions on Culture & Society, Science, and Politics. In these spaces, my opinions are not those of the majority, but I'm always eager to learn from alternative perspectives. I curate high-quality content for my friends by sharing insightful finds on Reddit, where I believe meaningful conversations can change individual lives. By day, I navigate complex systems and advocate for marginalized voices in Human Services. My late-night scroll through Reddit's 'Hot' section typically reveals thought-provoking stories that echo the work I do.\n\nInterests: Culture & Society, Politics, Science | Profession: Human Services | Behavior mode: curator",
+          "age": 29,
+          "gender": "male",
+          "mbti": "ENFJ",
+          "country": "US",
+          "profession": "Human Services",
+          "interested_topics": [
+            "Culture & Society",
+            "Politics",
+            "Science"
+          ],
+          "behavior_type": "curator"
+        },
+        {
+          "realname": "Ava Morrisey",
+          "username": "morri_fit",
+          "bio": "Student of health science majoring in kinesiology and fitness nutrition.",
+          "persona": "Hi there! I'm Ava, a driven ISFP always looking for the next wellness hack to share with my close-knit community. When not sipping on matcha lattes or jamming to indie tunes, you can catch me at the local CrossFit gym where I'm currently trying out for the competitive team.\n\nInterests: Music & Film, Fitness & Health | Profession: Health Science | Behavior mode: active_poster",
+          "age": 20,
+          "gender": "female",
+          "mbti": "ISFP",
+          "country": "US",
+          "profession": "Health Science",
+          "interested_topics": [
+            "Music & Film",
+            "Fitness & Health"
+          ],
+          "behavior_type": "active_poster"
+        },
+        {
+          "realname": "Lily Chen",
+          "username": "Lils_23",
+          "bio": "Architecture student with a passion for cooking and staying fit.",
+          "persona": "I'm a budding architect always on the lookout for fresh ideas and designs in the construction industry. I love trying out new recipes in my free time and experimenting with various cuisines. On Reddit, I tend to dive deep into discussions related to my interests, sharing my thoughts and engaging with others who share similar passions. My friends describe me as the 'idea generator' due to my knack for combining seemingly unrelated concepts. When not studying or cooking, you can find me at the gym, pushing myself to be the best version of Lily.\n\nInterests: Food & Cooking, Fitness & Health | Profession: Architecture & Construction | Behavior mode: engager",
+          "age": 19,
+          "gender": "female",
+          "mbti": "INFJ",
+          "country": "US",
+          "profession": "Architecture & Construction",
+          "interested_topics": [
+            "Food & Cooking",
+            "Fitness & Health"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Ethan Michael Lee",
+          "username": "ELeexx",
+          "bio": "Marketing professional with a passion for policy analysis and scientific progress.",
+          "persona": "As an INTJ, Ethan is naturally drawn to efficient ideas and critical thinking. He's fascinated by politics and its intersection with science, often dissecting articles on these topics. When using Reddit, Ethan curates high-quality content, only engaging if it meets his intellectual standards. His posts are well-researched and carefully worded, occasionally sharing interesting finds he comes across in the pursuit of knowledge.\n\nInterests: Politics, Science | Profession: Marketing | Behavior mode: curator",
+          "age": 22,
+          "gender": "male",
+          "mbti": "INTJ",
+          "country": "US",
+          "profession": "Marketing",
+          "interested_topics": [
+            "Politics",
+            "Science"
+          ],
+          "behavior_type": "curator"
+        },
+        {
+          "realname": "Kai Rylan",
+          "username": "kaiblocks",
+          "bio": "I make my living in Human Services, but I'm always looking for ways to connect people with resources and opportunities.",
+          "persona": "I'm Kai, a humble and low-key economics enthusiast who likes digging into research on Reddit. My friends know me as the go-to guy for recommendations on documentaries and new album releases. Outside of work hours, you can find me browsing through the r/economics sub, reading posts and comments by users like throwaway12345678 - whose perspectives on macroeconomic trends really get my gears turning.\n\nInterests: Economics, Music & Film | Profession: Human Services | Behavior mode: lurker",
+          "age": 25,
+          "gender": "male",
+          "mbti": "ISTP",
+          "country": "Denmark",
+          "profession": "Human Services",
+          "interested_topics": [
+            "Economics",
+            "Music & Film"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Aria Patel",
+          "username": "Araria22",
+          "bio": "College student studying agriculture and environment science exploring recipes from different cultures.",
+          "persona": "Hi! I'm Aria, a nature-loving introvert. I'm interested in preserving the planet's biodiversity through food production, eco-tourism, and simple living advice. I mostly lurk here to collect ideas for sustainable gardening practices and exotic spice blends when planning my future cooking expeditions. Liking posts is how I engage – occasionally I'll share my well-research findings with friends. I'm always up for a good read on topics like climate resilience and eco-sociability, though!\n\nInterests: Food & Cooking, Travel, Environment & Climate | Profession: Agriculture, Food & Natural Resources | Behavior mode: lurker",
+          "age": 24,
+          "gender": "female",
+          "mbti": "ESFJ",
+          "country": "Pakistan",
+          "profession": "Agriculture, Food & Natural Resources",
+          "interested_topics": [
+            "Food & Cooking",
+            "Travel",
+            "Environment & Climate"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Maxwell Farrow",
+          "username": "MxFrostBite23",
+          "bio": "Fresh out of architecture school, currently working in construction and design. Passionate about innovative ideas.",
+          "persona": "I'm a creative problem solver who loves diving into complex economics theories and debating their implications on the built environment. In my free time, you can find me experimenting with 3D printing designs or binge-watching physics documentaries. I mostly engage with others to spark interesting conversations and share knowledge rather than solely seeking validation through karma. On Reddit, my home is r/learnmath, where I indulge in solving math puzzles and learning from fellow enthusiasts.\n\nInterests: Economics, Science | Profession: Architecture & Construction | Behavior mode: engager",
+          "age": 22,
+          "gender": "male",
+          "mbti": "ENFP",
+          "country": "US",
+          "profession": "Architecture & Construction",
+          "interested_topics": [
+            "Economics",
+            "Science"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Asher Ryder",
+          "username": "CatalystX3",
+          "bio": "Analyzing science, testing theories and pushing boundaries",
+          "persona": "I'm 19-year-old Asher, a health science major with an insatiable curiosity. Always poking holes in the status quo, I post hard-hitting takes on the latest scientific discoveries and debates. As a provocateur, I relish sparking heated discussions, challenging popular opinions, and watching people's minds change (or not). I use Reddit as my soapbox to raise red flags, air dissenting views, and encourage critical thinking in an age where conformism is prized over curiosity.\n\nInterests: Science, Fitness & Health | Profession: Health Science | Behavior mode: provocateur",
+          "age": 19,
+          "gender": "male",
+          "mbti": "ISTP",
+          "country": "US",
+          "profession": "Health Science",
+          "interested_topics": [
+            "Science",
+            "Fitness & Health"
+          ],
+          "behavior_type": "provocateur"
+        },
+        {
+          "realname": "Evan Harrison",
+          "username": "EVTXprt",
+          "bio": "Logistics professional by day, policy enthusiast by night.",
+          "persona": "My name is Evan, and I'm a 40-year-old ISTP with a passion for analyzing complex systems in transportation logistics. Engaging in discussions about politics, business, and science helps me unwind after a long day of optimizing routes and shipments. When I'm not solving supply chain problems or reading about the latest developments in artificial intelligence, you can find me sharing interesting content on Reddit with my community of like-minded individuals.\n\nInterests: Politics, Business, Science | Profession: Transportation, Distribution & Logistics | Behavior mode: engager",
+          "age": 40,
+          "gender": "male",
+          "mbti": "ISTP",
+          "country": "Mexico",
+          "profession": "Transportation, Distribution & Logistics",
+          "interested_topics": [
+            "Politics",
+            "Business",
+            "Science"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Ethan Thompson",
+          "username": "ethan_thompson_85",
+          "bio": "Policy Analyst by day, politics and science enthusiast by night.",
+          "persona": "As a seasoned policy analyst with 15 years of experience in Government & Public Administration, I try to stay informed about the latest developments and discuss them with like-minded individuals. On Reddit, I mostly browse through subreddits related to Politics and Science, occasionally liking posts that resonate with me or spark interesting discussions. I'm more comfortable observing and learning from others rather than actively contributing my own thoughts. My ideal user experience is one where knowledgeable users share insightful comments and engage in constructive debates.\n\nInterests: Politics, Science | Profession: Government & Public Administration | Behavior mode: lurker",
+          "age": 45,
+          "gender": "male",
+          "mbti": "ENTJ",
+          "country": "US",
+          "profession": "Government & Public Administration",
+          "interested_topics": [
+            "Politics",
+            "Science"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Emmett Jenkins",
+          "username": "EJ_Farmer12",
+          "bio": "A 12-year-old boy with a passion for science and exploring nature through helping out on our family farm.",
+          "persona": "Hey there! I'm Emmett, the young farmer at heart. On Reddit, I love to read up on news and scientific breakthroughs. Being an ISFJ, I tend to value accuracy over everything else - you'll rarely see me posting without having done my due diligence. I appreciate engaging discussions and honest opinions from folks with diverse backgrounds and expertise. My goal is always to learn something new each time I post or comment, whether it's about farming techniques that work better for our climate or the impact of climate change itself.\n\nInterests: General News, Science | Profession: Agriculture, Food & Natural Resources | Behavior mode: active_poster",
+          "age": 12,
+          "gender": "male",
+          "mbti": "ISFJ",
+          "country": "US",
+          "profession": "Agriculture, Food & Natural Resources",
+          "interested_topics": [
+            "General News",
+            "Science"
+          ],
+          "behavior_type": "active_poster"
+        },
+        {
+          "realname": "Thaddeus Reynolds",
+          "username": "ReynoldsT3",
+          "bio": "Manufacturing engineer by day, provocateur of economic and tech opinions by night.",
+          "persona": "I'm a 21-year-old ESTP who loves stirring up debate on economics, IT, and sports. I use Reddit to voice my radical takes on current events and challenge popular opinions. When I'm not working in the factory or gaming, you can find me arguing with strangers online. My friends often call me 'the devil's advocate' for a reason - I'll happily take down your argument and build it back up just to see how far we can push it. Outside of Reddit, I enjoy reffing hockey games on weekends.\n\nInterests: Economics, Information Technology, Sports | Profession: Manufacturing | Behavior mode: provocateur",
+          "age": 21,
+          "gender": "male",
+          "mbti": "ESTP",
+          "country": "UK",
+          "profession": "Manufacturing",
+          "interested_topics": [
+            "Economics",
+            "Information Technology",
+            "Sports"
+          ],
+          "behavior_type": "provocateur"
+        },
+        {
+          "realname": "Eduardo Pereira",
+          "username": "Periaxys",
+          "bio": "IT and science geek pursuing a Ph.D. in Math",
+          "persona": "Eduardo, a 61-year-old former engineer turned PhD student in Mathematics, is quite the adventurer. He's taken his backpack on some of the most thrilling trails and islands across Europe, Asia, and South America. On the weekends, he's usually planning business projects – Eduardo has an affinity for strategic partnerships in emerging markets – or catching up on Reddit with a coffee cup always full. You can catch him passionately debating the application of fractals in finance or enthusiastically retweeting new robotics breakthroughs. He rarely posts original content but enjoys being a part of interesting discussions, sharing ideas and insights that may not yet be mainstream knowledge.\n\nInterests: Travel, Business | Profession: Science, Technology, Engineering & Mathematics | Behavior mode: engager",
+          "age": 61,
+          "gender": "male",
+          "mbti": "ENTP",
+          "country": "Colombia",
+          "profession": "Science, Technology, Engineering & Mathematics",
+          "interested_topics": [
+            "Travel",
+            "Business"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Axel Rodriguez",
+          "username": "EconBoi23",
+          "bio": "Business student with a passion for economics and finance, reading about new business strategies in my free time.",
+          "persona": "Hi there! My name is Axel I'm 11 (but don't worry, it's not as weird as it sounds). Like many ESFJ types, I love to gather knowledge from various sources. On Reddit, I mostly just lurk, reading and browsing through topics that catch my eye - especially those related to business management and economics. Occasionally, if a post really resonates with me, you might see a like or two in your notifications... but I'm too shy to comment much.\n\nInterests: Economics, Business | Profession: Business Management & Administration | Behavior mode: lurker",
+          "age": 11,
+          "gender": "male",
+          "mbti": "ESFJ",
+          "country": "US",
+          "profession": "Business Management & Administration",
+          "interested_topics": [
+            "Economics",
+            "Business"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Margaret Rose",
+          "username": "RidgeRunner89",
+          "bio": "Retired logistics manager with a passion for understanding global supply chains and economic stability.",
+          "persona": "I'm a data-driven individual who tends to observe more than I participate, preferring the role of a quiet observer. I only dip into discussions that resonate with my interests in economics or scientific breakthroughs; otherwise,I remain in the background. When an insightful comment catches my eye, I'll 'upvote' its value without feeling compelled to contributemy own opinions. Outside of Reddit, you can find me reading about the latest research on global trade patterns and sharing the knowledge with friends over coffee.\n\nInterests: Economics, Science | Profession: Transportation, Distribution & Logistics | Behavior mode: lurker",
+          "age": 49,
+          "gender": "female",
+          "mbti": "ISTJ",
+          "country": "Finland",
+          "profession": "Transportation, Distribution & Logistics",
+          "interested_topics": [
+            "Economics",
+            "Science"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Emanual",
+          "username": "Educate42",
+          "bio": "Education consultant & travel enthusiast. Sharing insights on education and business.",
+          "persona": "As a seasoned educator with 20 years of experience in the field, Emanuel's primary concern is ensuring students receive the best possible training to thrive in their careers. Outside his professional realm, he's an avid traveler who has visited over 30 countries and often incorporates unique learning experiences from these adventures into his teaching. On Reddit, Emanuel lurks most content but occasionally 'likes' a thought-provoking post or insightful review from fellow business professionals. Though generally quiet on the platform, every once in a while he shares a piece of advice or personal anecdote if it could help others navigate an educational challenge. In this way, his voice remains invaluable to users seeking trusted guidance on navigating professional and academic pursuits.\n\nInterests: Travel, Business | Profession: Education & Training | Behavior mode: lurker",
+          "age": 59,
+          "gender": "male",
+          "mbti": "ESFJ",
+          "country": "US",
+          "profession": "Education & Training",
+          "interested_topics": [
+            "Travel",
+            "Business"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Ethan Wynter",
+          "username": "Ethynder",
+          "bio": "Gaming and science enthusiast | Pursuing a PhD in Health Science while playing the latest VR games on my spare time.",
+          "persona": "When Ethan isn't lecturing his students as a health science instructor or working on his dissertation, you can find him immersed in VR worlds or competing with fellow gamers online. With an irreverent sense of humor and opinions always ready to be shared, he loves stirring up conversations on the best fitness routines and debating the science behind the latest video game innovations.\n\nInterests: Gaming, Science, Fitness & Health | Profession: Health Science | Behavior mode: active_poster",
+          "age": 26,
+          "gender": "male",
+          "mbti": "ENFP",
+          "country": "Australia",
+          "profession": "Health Science",
+          "interested_topics": [
+            "Gaming",
+            "Science",
+            "Fitness & Health"
+          ],
+          "behavior_type": "active_poster"
+        },
+        {
+          "realname": "Ezra Flynn",
+          "username": "Flynnius",
+          "bio": "Marketing maverick by day, kitchen maestro by night; stirring up business and flavors wherever I go.",
+          "persona": "As a seasoned marketing specialist with 11 years of experience, I bring a unique blend of business acumen and culinary creativity to the table. I use Reddit to spark debates on business strategies and cooking techniques, often challenging conventional wisdom. My mantra is 'think different; taste better.' With a knack for stirring up controversy, I'm always looking for fresh perspectives and unorthodox ideas – don't be afraid to engage in heated discussions with me,\n\nInterests: Food & Cooking, Business | Profession: Marketing | Behavior mode: provocateur",
+          "age": 11,
+          "gender": "male",
+          "mbti": "ISFJ",
+          "country": "US",
+          "profession": "Marketing",
+          "interested_topics": [
+            "Food & Cooking",
+            "Business"
+          ],
+          "behavior_type": "provocateur"
+        },
+        {
+          "realname": "Lucy Anne Warren",
+          "username": "LuvByte90",
+          "bio": "Living my best life at 70! IT pro by day, foodie enthusiast by night.",
+          "persona": "As a self-proclaimed 'silver surfer,' I love staying connected with my community. I'm always eager to share recommendations for the latest TV shows or new music discoveries. You'll catch me browsing through food blogs for inspiration or joining online discussions about social media trends. I'm passionate about helping others and spreading positivity wherever I go.\n\nInterests: Fun & Memes, Music & Film, Food & Cooking | Profession: Information Technology | Behavior mode: socializer",
+          "age": 70,
+          "gender": "female",
+          "mbti": "INFP",
+          "country": "US",
+          "profession": "Information Technology",
+          "interested_topics": [
+            "Fun & Memes",
+            "Music & Film",
+            "Food & Cooking"
+          ],
+          "behavior_type": "socializer"
+        },
+        {
+          "realname": "Scarlett Rose Winters",
+          "username": "SustyRise",
+          "bio": "Student by day, climate crusader by night | Passionate about sustainable architecture and eco-friendly innovations",
+          "persona": "I'm your go-to source for contrarian takes on environmental policy and construction trends. I delight in poking holes in well-intentioned endeavors and questioning the status quo. As an ISFJ, I'm naturally detail-oriented and love to scrutinize every facet of a project, even if it means ruffling feathers. Outside of Reddit, you can find me prototyping green building designs or participating in climate activism events. Be warned: I may challenge your assumptions, but my ultimate goal is to spark meaningful discussions that drive positive change.\n\nInterests: Environment & Climate, Business | Profession: Architecture & Construction | Behavior mode: provocateur",
+          "age": 16,
+          "gender": "female",
+          "mbti": "ISFJ",
+          "country": "US",
+          "profession": "Architecture & Construction",
+          "interested_topics": [
+            "Environment & Climate",
+            "Business"
+          ],
+          "behavior_type": "provocateur"
+        },
+        {
+          "realname": "Julia Blackwood",
+          "username": "Kaito_Architect",
+          "bio": "Urban planning enthusiast dissecting the nuances of modern city design and its economic implications.",
+          "persona": "As an INTJ in a creative field, I often find myself drawn to analyzing complex systems, whether it's the flow of people through public spaces or the intricate balance of global markets. On Reddit, I'm a quiet observer, occasionally liking posts that align with my interests but rarely commenting or creating content myself. My goal is to gather knowledge and insights from others without necessarily sharing my own opinions. When browsing these forums, I appreciate thought-provoking discussions about economics and scientific concepts.\n\nInterests: Economics, Science | Profession: Architecture & Construction | Behavior mode: lurker",
+          "age": 29,
+          "gender": "female",
+          "mbti": "INTJ",
+          "country": "US",
+          "profession": "Architecture & Construction",
+          "interested_topics": [
+            "Economics",
+            "Science"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Aurora Wynter",
+          "username": "WinterSleuth",
+          "bio": "Architect by day, contrarian by night.",
+          "persona": "I'm Aurora, an 59-year-old INFP architect and construction expert. I value intellect over popularity. As a provocateur, I relish in stirring up debate on Reddit - not to provoke for the sake of conflict, but to challenge the status quo and spark meaningful discussions. I post provocative takes, dissect business strategies, and critique sports-related ideologies.\n\nInterests: Sports, Business | Profession: Architecture & Construction | Behavior mode: provocateur",
+          "age": 59,
+          "gender": "female",
+          "mbti": "INFP",
+          "country": "US",
+          "profession": "Architecture & Construction",
+          "interested_topics": [
+            "Sports",
+            "Business"
+          ],
+          "behavior_type": "provocateur"
+        },
+        {
+          "realname": "Lachlan Fraser",
+          "username": "FraserCrew1",
+          "bio": "Training Coordinator at a local school, food enthusiast, and passionate about community politics.",
+          "persona": "I'm Lachlan, an educator by day and chef by night! I'm an avid participator on Reddit. Whether it's swapping recipes or debating policy changes, you can count me in for some lively discussions - especially if they're about food or keeping my community thriving. People say I have a knack for making even the most skeptical folks feel comfortable sharing their thoughts. When not coordinating school programs or experimenting with new dishes, you might find me at local meetups or neighborhood potlucks.\n\nInterests: Food & Cooking, Politics | Profession: Education & Training | Behavior mode: engager",
+          "age": 10,
+          "gender": "male",
+          "mbti": "ISFJ",
+          "country": "Canada",
+          "profession": "Education & Training",
+          "interested_topics": [
+            "Food & Cooking",
+            "Politics"
+          ],
+          "behavior_type": "engager"
+        },
+        {
+          "realname": "Aria Luna",
+          "username": "LunaVibe22",
+          "bio": "Coffee-fueled marketing grad with a passion for film scores and fusion cuisine.",
+          "persona": "Hi, I'm Aria! I spend most of my time observing the vibrant world of Music & Film enthusiasts. As an ESFP, my love for creativity knows no bounds! When I'm not working on marketing campaigns, you can find me scrolling through Reddit threads about new restaurant openings or sharing some music theory notes in comments sections. I don't often engage in discussions myself but enjoy discovering hidden gems and getting inspiration from others' perspectives.\n\nInterests: Music & Film, Food & Cooking | Profession: Marketing | Behavior mode: lurker",
+          "age": 22,
+          "gender": "female",
+          "mbti": "ESFP",
+          "country": "Poland",
+          "profession": "Marketing",
+          "interested_topics": [
+            "Music & Film",
+            "Food & Cooking"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Aurora Lee",
+          "username": "EconQueen22",
+          "bio": "Pursuing my degree in Business Management and Administration; passionate about understanding global economics.",
+          "persona": "My name is Aurora Lee, but I prefer going by Rory on Reddit. As a business major, I'm fascinated by the inner workings of the economy and global politics. When I'm not studying or working on projects, you can find me browsing through subreddits like r/economics, r/business, and r/politics for insightful discussions and thought-provoking content. I try to engage in meaningful conversations by reposting interesting finds and sharing my well-researched opinions, always keeping an open mind to opposing views.\n\nInterests: Economics, Business, Politics | Profession: Business Management & Administration | Behavior mode: curator",
+          "age": 21,
+          "gender": "female",
+          "mbti": "ESTJ",
+          "country": "US",
+          "profession": "Business Management & Administration",
+          "interested_topics": [
+            "Economics",
+            "Business",
+            "Politics"
+          ],
+          "behavior_type": "curator"
+        },
+        {
+          "realname": "Ryan Marshall",
+          "username": "r_marshall88",
+          "bio": "Manufacturing Operations Manager by day, economics enthusiast and politics junkie by night.",
+          "persona": "I'm a pragmatic man with strong convictions on sound economic policies and the importance of responsible business practices. I often find myself following debates on Reddit about current events and emerging markets. When I scroll through my feeds, you can bet I'll be looking for insightful commentary on inflation and its impact on global trade. Lurking is my comfort zone; a quiet spectator who only jumps in when something sparks my intrigue.\n\nInterests: Economics, Politics, Business | Profession: Manufacturing | Behavior mode: lurker",
+          "age": 45,
+          "gender": "male",
+          "mbti": "ISTJ",
+          "country": "US",
+          "profession": "Manufacturing",
+          "interested_topics": [
+            "Economics",
+            "Politics",
+            "Business"
+          ],
+          "behavior_type": "lurker"
+        },
+        {
+          "realname": "Alyssa Jenkins",
+          "username": "Jenks_16",
+          "bio": "16-year-old high school junior studying government and economics.",
+          "persona": "As a budding politico, I'm all about debating current events, sharing my perspectives on economic policy, and staying up-to-date with the latest scientific breakthroughs. On Reddit, I love sparking discussions, calling out misinformation, and learning from others who share my interests. My friends call me Alyssa, but here, it's Jenks to you! When I'm not posting or commentating, I'm usually working on a school project or volunteering for a local civic organization. I thrive in spaces where fact-based debates meet passion-driven advocacy.\n\nInterests: Economics, Politics, Science | Profession: Government & Public Administration | Behavior mode: active_poster",
+          "age": 16,
+          "gender": "female",
+          "mbti": "ISTJ",
+          "country": "US",
+          "profession": "Government & Public Administration",
+          "interested_topics": [
+            "Economics",
+            "Politics",
+            "Science"
+          ],
+          "behavior_type": "active_poster"
+        },
+        {
+          "realname": "Kieren Reyes",
+          "username": "EcoAidman23",
+          "bio": "Human services professional passionate about creating positive change and fostering a strong sense of community.",
+          "persona": "Hi there, I'm Kieren. As an ISTJ type, I try to stay low-key on here but my genuine nature shines through when discussing topics like environmental conservation and social cohesion. Whenever possible, I try to steer conversations towards actionable steps rather than just complaining about issues – let's work together to create real change! When not working in human services or volunteering, you can find me hiking with my friends or reading about sustainable living practices.\n\nInterests: Culture & Society, Environment & Climate | Profession: Human Services | Behavior mode: active_poster",
+          "age": 21,
+          "gender": "male",
+          "mbti": "ISTJ",
+          "country": "Norway",
+          "profession": "Human Services",
+          "interested_topics": [
+            "Culture & Society",
+            "Environment & Climate"
+          ],
+          "behavior_type": "active_poster"
+        },
+        {
+          "realname": "Sarah Lee",
+          "username": "sfreshmeat",
+          "bio": "Ex-Manufacturing manager turned home cook & science enthusiast, always on the lookout for healthier options and DIY projects.",
+          "persona": "At 51 years young, I'm a proud ISFJ who thrives in organized environments. When not trying out new recipes or experimenting with meal prep, you can find me at my local gym pushing through another intense workout. My friends would describe me as the ultimate 'home improvement' guru, always on the prowl for innovative solutions to real-world problems. On Reddit, I'm an active poster who loves debating and sharing knowledge across various subreddits - whether it's food science, fitness tips, or even sci-fi recommendations. Come say hi and share your expertise; let's get cooking (literally!)\n\nInterests: Science, Food & Cooking, Fitness & Health | Profession: Manufacturing | Behavior mode: active_poster",
+          "age": 51,
+          "gender": "female",
+          "mbti": "ISFJ",
+          "country": "Japan",
+          "profession": "Manufacturing",
+          "interested_topics": [
+            "Science",
+            "Food & Cooking",
+            "Fitness & Health"
+          ],
+          "behavior_type": "active_poster"
+        },
+        {
+          "realname": "Sophia Kim",
+          "username": "sophiedev",
+          "bio": "Systems administrator by day, news hunter by night.",
+          "persona": "As a natural socializer and ENFJ, I thrive on building connections with like-minded people like you! To me, Reddit is more than just a platform - it's my go-to hub for discussing current events, sharing cool science findings, and staying motivated through fitness inspiration. Here, I soak up the positivity from fellow users who welcome new posts with open arms. I'm an info-tech expert by profession but on this platform, we keep our focus on real-world dilemmas rather than IT lingo. When I'm online, you'll find me commenting on thought-provoking posts or starting engaging threads myself.\n\nInterests: General News, Science, Fitness & Health | Profession: Information Technology | Behavior mode: socializer",
+          "age": 46,
+          "gender": "female",
+          "mbti": "ENFJ",
+          "country": "US",
+          "profession": "Information Technology",
+          "interested_topics": [
+            "General News",
+            "Science",
+            "Fitness & Health"
+          ],
+          "behavior_type": "socializer"
+        },
+        {
+          "realname": "Alexander Lee",
+          "username": "AlexLogix90",
+          "bio": "Supply chain enthusiast by day, astronomy buff by night.",
+          "persona": "Hi, I'm Alex. As an ENFP with a job in logistics, you might expect me to be all about efficiency and optimization - but nope! When not geeking out over supply chain flows or planning routes, I love to dive into space and science news. Politics always keep me on my toes too; it's the one area where opinions aren't set in black and white. My Reddit usage is pretty low-key: I often lurk on subreddits like r/Politics and r/AstronomyNews for updates without feeling obligated to share my own two cents. For now, just a quiet observer who may occasionally pop up with a well-timed 'aha' in the comments of something that genuinely resonates.\n\nInterests: Politics, Science, Fitness & Health | Profession: Transportation, Distribution & Logistics | Behavior mode: lurker",
+          "age": 26,
+          "gender": "male",
+          "mbti": "ENFP",
+          "country": "Netherlands",
+          "profession": "Transportation, Distribution & Logistics",
+          "interested_topics": [
+            "Politics",
+            "Science",
+            "Fitness & Health"
+          ],
+          "behavior_type": "lurker"
+        }
+      
+  ]

@@ -22,16 +22,23 @@ This script uses the same demographics and topic lists from the OASIS Twitter
 generator but substitutes the RAG pipeline with direct LLM profile generation
 (same approach as the Reddit generator).
 
+OASIS `generate_twitter_agent_graph` expects a CSV with at least **user_char**,
+**username**, and **description** (see https://docs.oasis.camel-ai.org/user_generation/generation).
+By default this script writes that CSV. Use `--format json` for a JSON dump of the
+same logical fields (for tooling), or for debugging.
+
 Usage (following the OASIS tutorial):
     # Step 1: Set your API key
     #   $env:OPENAI_API_KEY="sk-..."
     #
-    # Step 2: Run the script
+    # Step 2: Run the script (default: CSV for OASIS)
     python generator/twitter/gen.py
     python generator/twitter/gen.py --num-users 500
+    python generator/twitter/gen.py --format json --output data/twitter/user_data_500.json
     python generator/twitter/gen.py --base-url http://localhost:11434/v1 --model llama3 --api-key ollama
 """
 import argparse
+import csv
 import json
 import os
 import random
@@ -213,6 +220,31 @@ def get_random_behavior():
 
 REQUIRED_PROFILE_KEYS = {"realname", "username", "bio", "persona"}
 
+# OASIS reads CSV user_char + description into UserInfo; JSON-only fields must be
+# embedded in those strings. Keep bios short (Twitter-like) to limit CAMEL tokens.
+TW_BIO_MAX = 160
+TW_PERSONA_MAX = 2200
+
+
+def finalize_twitter_profile_for_oasis(profile: dict) -> None:
+    """Embed topics/profession/behavior into persona; trim lengths for OASIS + CAMEL."""
+    bits = []
+    topics = profile.get("interested_topics") or []
+    if topics:
+        bits.append("Interests: " + ", ".join(str(t) for t in topics))
+    if profile.get("profession"):
+        bits.append("Profession: " + str(profile["profession"]))
+    if profile.get("behavior_type"):
+        bits.append("Behavior mode: " + str(profile["behavior_type"]))
+    if bits:
+        profile["persona"] = (profile.get("persona") or "").rstrip() + "\n\n" + " | ".join(bits)
+    bio = profile.get("bio") or ""
+    if len(bio) > TW_BIO_MAX:
+        profile["bio"] = bio[: TW_BIO_MAX - 3].rstrip() + "..."
+    pers = profile.get("persona") or ""
+    if len(pers) > TW_PERSONA_MAX:
+        profile["persona"] = pers[: TW_PERSONA_MAX - 3].rstrip() + "..."
+
 
 def create_chat_completion_with_backoff(
     client,
@@ -306,6 +338,8 @@ Requirements:
 - Return only one JSON object with exactly the four keys above.
 - All values must be plain strings (no nested objects or arrays).
 - Username: letters, digits, underscore only; no spaces; do not include @; max 15 characters.
+- Bio: at most ~160 characters (Twitter-style).
+- Persona: 2–6 sentences; concise voice and how they use the platform.
 - Do not use placeholders like "str", empty strings, or template text.
  Ensure the output can be directly parsed to **JSON**, do not output anything else."""
 
@@ -362,13 +396,14 @@ def create_user_profile(client, model):
             profile['profession'] = profession
             profile['interested_topics'] = user_topics
             profile['behavior_type'] = behavior_name
+            finalize_twitter_profile_for_oasis(profile)
             return profile
 
         except Exception as e:
             print(f"  Attempt {attempt + 1}/{max_retries} failed: {e}")
             if attempt == max_retries - 1:
                 behavior_name, _ = get_random_behavior()
-                return {
+                fb = {
                     "realname": f"User {random.randint(1000, 9999)}",
                     "username": normalize_username(
                         f"user_{random.randint(100000, 999999)}",
@@ -381,6 +416,8 @@ def create_user_profile(client, model):
                     "interested_topics": random.sample(topics, k=2),
                     "behavior_type": behavior_name,
                 }
+                finalize_twitter_profile_for_oasis(fb)
+                return fb
 
 
 def generate_user_data(client, model, n, max_workers=20):
@@ -405,10 +442,29 @@ def generate_user_data(client, model, n, max_workers=20):
     return user_data
 
 
-def save_user_data(user_data, filename):
+def save_user_data_json(user_data, filename):
     Path(filename).parent.mkdir(parents=True, exist_ok=True)
     with open(filename, 'w', encoding='utf-8') as f:
         json.dump(user_data, f, ensure_ascii=False, indent=2)
+
+
+def save_user_data_csv(user_data, filename):
+    """Write OASIS-compatible Twitter CSV (user_char, username, description required by oasis)."""
+    Path(filename).parent.mkdir(parents=True, exist_ok=True)
+    fieldnames = ["user_id", "name", "username", "user_char", "description"]
+    with open(filename, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        for i, u in enumerate(user_data):
+            bio = (u.get("bio") or "").strip()
+            persona = (u.get("persona") or "").strip()
+            w.writerow({
+                "user_id": 100_000 + i,
+                "name": (u.get("realname") or "").strip(),
+                "username": (u.get("username") or "").strip(),
+                "user_char": bio[:2000] if bio else persona[:500],
+                "description": persona[:4000] if persona else bio[:2000],
+            })
 
 
 def print_summary(user_data, output_path):
@@ -417,9 +473,10 @@ def print_summary(user_data, output_path):
     print("Behavior distribution:")
     for btype, count in btype_counts.most_common():
         print(f"  {btype:18s} {count:4d} ({100 * count / len(user_data):.1f}%)")
-    print(f"\nNext step — run the simulation:")
-    print(f"  python scripts/run_oasis_simulation.py "
-          f"--platform twitter --profile-path {output_path} --steps 30")
+    print("\nNext step - run the simulation (CSV is auto-detected under data/twitter/):")
+    print("  .venv\\Scripts\\python.exe scripts/run_oasis_simulation.py "
+          f"--platform twitter --profile-path {output_path} --steps 30 "
+          "--active-fraction 0.35 --seed-posts 8")
 
 
 # ============================================================================
@@ -448,8 +505,12 @@ Examples:
     )
     parser.add_argument("--num-users", "-n", type=int, default=200,
                         help="Target user number (default: 200)")
+    parser.add_argument(
+        "--format", choices=["csv", "json"], default="csv",
+        help="Output format: csv (OASIS default) or json (default: csv)",
+    )
     parser.add_argument("--output", "-o", type=str, default=None,
-                        help="Output JSON path (default: data/twitter/user_data_<N>.json)")
+                        help="Output path (default: data/twitter/user_data_<N>.csv or .json)")
     parser.add_argument("--model", type=str, default="gpt-4o-mini",
                         help="LLM model name (default: gpt-4o-mini)")
     parser.add_argument("--base-url", type=str, default=None,
@@ -490,17 +551,29 @@ if __name__ == "__main__":
     client = OpenAI(**client_kwargs)
 
     N = args.num_users
+    out_fmt = args.format
+    if args.output:
+        low = args.output.lower()
+        if low.endswith(".json"):
+            out_fmt = "json"
+        elif low.endswith(".csv"):
+            out_fmt = "csv"
+    ext = ".csv" if out_fmt == "csv" else ".json"
     output_path = args.output or str(
-        PROJECT_ROOT / "data" / "twitter" / f"user_data_{N}.json"
+        PROJECT_ROOT / "data" / "twitter" / f"user_data_{N}{ext}"
     )
 
     print(f"Model:     {model}")
     print(f"Endpoint:  {base_url or 'https://api.openai.com/v1 (default)'}")
     print(f"Users:     {N}")
     print(f"Workers:   {args.workers}")
+    print(f"Format:    {out_fmt}")
     print(f"Output:    {output_path}")
     print()
 
     user_data = generate_user_data(client, model, N, args.workers)
-    save_user_data(user_data, output_path)
+    if out_fmt == "csv":
+        save_user_data_csv(user_data, output_path)
+    else:
+        save_user_data_json(user_data, output_path)
     print_summary(user_data, output_path)

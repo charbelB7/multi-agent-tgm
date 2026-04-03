@@ -47,7 +47,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from generator.username_uniqueness import ensure_unique_usernames
+from generator.username_uniqueness import ensure_unique_usernames, normalize_username
 
 # ============================================================================
 # Demographics — from OASIS generator/reddit/user_generate.py
@@ -173,9 +173,39 @@ BEHAVIOR_TYPES = [
     },
 ]
 
-_behavior_names = [b["name"] for b in BEHAVIOR_TYPES]
-_behavior_weights = [b["weight"] for b in BEHAVIOR_TYPES]
-_behavior_map = {b["name"]: b["description"] for b in BEHAVIOR_TYPES}
+# Same archetypes, reweighted for simulations where you want more posts/comments/likes.
+BEHAVIOR_TYPES_HIGH_ENGAGEMENT = [
+    {**b, "weight": w}
+    for b, w in zip(
+        BEHAVIOR_TYPES,
+        [0.20, 0.18, 0.30, 0.10, 0.11, 0.11],
+    )
+]
+
+ACTIVE_BEHAVIOR_TYPES = BEHAVIOR_TYPES
+_behavior_names: list[str] = []
+_behavior_weights: list[float] = []
+_behavior_map: dict[str, str] = {}
+
+
+def _sync_behavior_sampling() -> None:
+    global _behavior_names, _behavior_weights, _behavior_map
+    _behavior_names = [b["name"] for b in ACTIVE_BEHAVIOR_TYPES]
+    _behavior_weights = [b["weight"] for b in ACTIVE_BEHAVIOR_TYPES]
+    _behavior_map = {b["name"]: b["description"] for b in ACTIVE_BEHAVIOR_TYPES}
+
+
+def set_behavior_profile(name: str) -> None:
+    """Switch archetype weights (default vs denser interaction graphs)."""
+    global ACTIVE_BEHAVIOR_TYPES
+    if name == "high_engagement":
+        ACTIVE_BEHAVIOR_TYPES = BEHAVIOR_TYPES_HIGH_ENGAGEMENT
+    else:
+        ACTIVE_BEHAVIOR_TYPES = BEHAVIOR_TYPES
+    _sync_behavior_sampling()
+
+
+_sync_behavior_sampling()
 
 
 # ============================================================================
@@ -225,6 +255,39 @@ def get_random_behavior():
 # ============================================================================
 
 REQUIRED_PROFILE_KEYS = {"realname", "username", "bio", "persona"}
+
+# OASIS `generate_reddit_agent_graph` only forwards persona, bio, username, and a few
+# demographics — not interested_topics / profession / behavior_type. Those must live
+# inside persona (or bio) or they never reach the LLM. Keep lengths bounded for CAMEL.
+PERSONA_MAX_CHARS = 2800
+BIO_MAX_CHARS = 500
+
+
+def finalize_profile_for_oasis(profile: dict) -> None:
+    """Embed structured fields into text OASIS reads; trim overly long strings."""
+    topics = profile.get("interested_topics") or []
+    prof = profile.get("profession")
+    beh = profile.get("behavior_type")
+    bits = []
+    if topics:
+        bits.append("Interests: " + ", ".join(str(t) for t in topics))
+    if prof:
+        bits.append("Profession: " + str(prof))
+    if beh:
+        bits.append("Behavior mode: " + str(beh))
+    if bits:
+        suffix = "\n\n" + " | ".join(bits)
+        profile["persona"] = (profile.get("persona") or "").rstrip() + suffix
+
+    bio = profile.get("bio") or ""
+    if len(bio) > BIO_MAX_CHARS:
+        profile["bio"] = bio[: BIO_MAX_CHARS - 3].rstrip() + "..."
+
+    pers = profile.get("persona") or ""
+    if len(pers) > PERSONA_MAX_CHARS:
+        profile["persona"] = pers[: PERSONA_MAX_CHARS - 3].rstrip() + "..."
+
+
 FALLBACK_FIRST_NAMES = [
     "Alex", "Jordan", "Taylor", "Morgan", "Casey", "Riley", "Avery", "Cameron",
     "Jamie", "Sam", "Drew", "Skyler", "Quinn", "Devon", "Reese",
@@ -408,6 +471,8 @@ Requirements:
 - Return only one JSON object with exactly the four keys above.
 - All values must be plain strings (no nested objects or arrays).
 - Username: letters, digits, underscore only; no spaces; max 20 characters (Reddit-style).
+- Bio: one or two short sentences (profile blurb).
+- Persona: 2–5 sentences on voice, opinions, and how they use Reddit (concise; avoid huge paragraphs).
 - Do not use placeholders like "str", empty strings, or template text.
 - Do not include markdown, code fences, XML tags, or system tokens.
 Ensure the output can be directly parsed to JSON, do not output anything else."""
@@ -472,6 +537,7 @@ def create_user_profile(client, model):
             profile['profession'] = profession
             profile['interested_topics'] = topics
             profile['behavior_type'] = behavior_name
+            finalize_profile_for_oasis(profile)
             return profile
 
         except Exception as e:
@@ -480,16 +546,18 @@ def create_user_profile(client, model):
                 behavior_name, _ = get_random_behavior()
                 realname, username = build_fallback_identity()
                 username = normalize_username(username, platform="reddit")
-                return {
+                fb = {
                     "realname": realname,
                     "username": username,
-                    "bio": f"Reddit user interested in various topics",
+                    "bio": "Reddit user interested in various topics",
                     "persona": f"A {age}-year-old {gender} from {country}.",
                     "age": age, "gender": gender, "mbti": mbti,
                     "country": country, "profession": profession,
                     "interested_topics": random.sample(list(topic_dict.values()), k=2),
                     "behavior_type": behavior_name,
                 }
+                finalize_profile_for_oasis(fb)
+                return fb
 
 
 def generate_user_data(client, model, n, max_workers=20):
@@ -525,9 +593,10 @@ def print_summary(user_data, output_path):
     print("Behavior distribution:")
     for btype, count in btype_counts.most_common():
         print(f"  {btype:18s} {count:4d} ({100 * count / len(user_data):.1f}%)")
-    print(f"\nNext step — run the simulation:")
-    print(f"  python scripts/run_oasis_simulation.py "
-          f"--platform reddit --profile-path {output_path} --steps 30")
+    print("\nNext step - OASIS uses get_default_reddit_actions(); throttle LLM load with:")
+    print("  .venv\\Scripts\\python.exe scripts/run_oasis_simulation.py "
+          f"--platform reddit --profile-path {output_path} --steps 30 "
+          "--active-fraction 0.35 --seed-posts 8 --step-delay 0.5")
 
 
 # ============================================================================
@@ -565,6 +634,12 @@ Examples:
                         help="API key (default: OPENAI_API_KEY env var)")
     parser.add_argument("--workers", type=int, default=20,
                         help="Parallel workers (default: 20, use 1 for local models)")
+    parser.add_argument(
+        "--interaction-profile",
+        choices=["default", "high_engagement"],
+        default="default",
+        help="Archetype mix: default (realistic) or high_engagement (more posters/commenters)",
+    )
     return parser.parse_args()
 
 
@@ -576,6 +651,10 @@ if __name__ == "__main__":
         pass
 
     args = parse_args()
+
+    set_behavior_profile(
+        "high_engagement" if args.interaction_profile == "high_engagement" else "default"
+    )
 
     api_key = args.api_key or os.environ.get("GROQ_API_KEY") or os.environ.get("OPENAI_API_KEY")
     if not api_key:
@@ -605,6 +684,7 @@ if __name__ == "__main__":
     print(f"Endpoint:  {base_url or 'https://api.openai.com/v1 (default)'}")
     print(f"Users:     {N}")
     print(f"Workers:   {args.workers}")
+    print(f"Profile:   {args.interaction_profile}")
     print(f"Output:    {output_path}")
     print()
 
