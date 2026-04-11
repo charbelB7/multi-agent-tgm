@@ -19,11 +19,11 @@ Usage
   python scripts/evaluate.py link-pred --source tgb --dataset tgbl-subreddit
 
   # Node prediction (behavior archetype — unique to OASIS)
-  python scripts/evaluate.py node-pred --data data/processed/oasis_tgm.pt --label-type behavior_type
+  python scripts/evaluate.py node-pred --source oasis --data data/processed/oasis_tgm.pt --label-type behavior_type
 
   # Multiple runs for mean±std
   python scripts/evaluate.py link-pred --source oasis --methods edgebank gcn --runs 3
-  python scripts/evaluate.py node-pred --label-type behavior_type --runs 3 --verbose
+  python scripts/evaluate.py node-pred --source oasis --label-type behavior_type --runs 3 --verbose
 """
 
 from __future__ import annotations
@@ -250,11 +250,13 @@ def _train_link_epoch(loader, encoder, decoder, opt, use_neighbor_sampling=True)
             neg_idx = torch.randint(0, node_x.shape[0], batch.edge_src.shape, device=z.device)
             z_neg = z[neg_idx]
 
+        pos_logits = decoder(z_src, z_dst)
+        neg_logits = decoder(z_src, z_neg)
         loss = F.binary_cross_entropy_with_logits(
-            decoder(z_src, z_dst), torch.ones(z_src.shape[0], 1, device=z.device)
+            pos_logits, torch.ones_like(pos_logits)
         )
         loss += F.binary_cross_entropy_with_logits(
-            decoder(z_src, z_neg), torch.zeros(z_src.shape[0], 1, device=z.device)
+            neg_logits, torch.zeros_like(neg_logits)
         )
         loss.backward()
         opt.step()
@@ -794,7 +796,8 @@ NODE_PRED_METHODS = list(NODE_MODEL_REGISTRY.keys())
 def _build_snapshot(edge_time, edge_src, edge_dst, t_max, num_nodes, device):
     mask = edge_time <= t_max
     src, dst = edge_src[mask], edge_dst[mask]
-    edge_index = torch.stack([torch.cat([src, dst]), torch.cat([dst, src])], dim=0).to(device)
+    # PyG scatter (e.g. SAGEConv) requires int64 edge indices; DGData may use int32.
+    edge_index = torch.stack([torch.cat([src, dst]), torch.cat([dst, src])], dim=0).long().to(device)
     node_mask = torch.zeros(num_nodes, dtype=torch.bool, device=device)
     node_mask[src] = True
     node_mask[dst] = True
@@ -849,10 +852,10 @@ def run_node_method(method_name, node_x, labels, snapshots, num_classes, args):
     with torch.no_grad():
         test_m = _node_metrics(model(node_x, test_ei), labels, test_mask)
 
-    print(f"  Best val  → acc={best_val_m.get('accuracy',0):.4f}  "
+    print(f"  Best val  -> acc={best_val_m.get('accuracy',0):.4f}  "
           f"F1-mac={best_val_m.get('f1_macro',0):.4f}  "
           f"F1-w={best_val_m.get('f1_weighted',0):.4f}")
-    print(f"  Test      → acc={test_m['accuracy']:.4f}  "
+    print(f"  Test      -> acc={test_m['accuracy']:.4f}  "
           f"F1-mac={test_m['f1_macro']:.4f}  "
           f"F1-w={test_m['f1_weighted']:.4f}")
     return {**{f"val_{k}": v for k, v in best_val_m.items()},
@@ -1036,6 +1039,13 @@ def build_parser() -> argparse.ArgumentParser:
     # ---- node-pred ----
     np_ = sub.add_parser("node-pred",
                          help="Node classification on OASIS ground-truth labels")
+    np_.add_argument(
+        "--source",
+        type=str,
+        default="oasis",
+        choices=["oasis"],
+        help="Data source (node-pred is OASIS-only; matches link-pred CLI)",
+    )
     np_.add_argument("--data", type=str, default="data/processed/oasis_tgm.pt")
     np_.add_argument("--label-type", type=str, default="behavior_type",
                      choices=["behavior_type", "mbti", "primary_topic", "activity"],
