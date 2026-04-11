@@ -6,9 +6,14 @@ real-world TGB benchmarks from a single entry point.
 
 Subcommands
 -----------
-  link-pred   Link prediction (MRR, Hits@K) on OASIS or TGB datasets.
-  node-pred   Node classification (accuracy, F1) on OASIS using ground-truth
-              agent labels (behavior_type, mbti, primary_topic, activity).
+  link-pred   Link prediction (MRR, Hits@K) on OASIS or TGB (tgbl-*) datasets.
+              This is the primary cross-dataset comparison in the paper.
+
+  node-pred   Node classification on OASIS using ground-truth agent labels.
+              Predicts fixed agent properties (behavior_type, MBTI, topic,
+              activity) with accuracy + macro-F1.
+              This is an OASIS-unique contribution — real datasets do not have
+              ground-truth agent archetypes. It is not compared against TGB.
 
 Usage
 -----
@@ -18,12 +23,14 @@ Usage
   # TGB link prediction (defaults to tgbl-subreddit)
   python scripts/evaluate.py link-pred --source tgb --dataset tgbl-subreddit
 
-  # Node prediction (behavior archetype — unique to OASIS)
-  python scripts/evaluate.py node-pred --source oasis --data data/processed/oasis_tgm.pt --label-type behavior_type
+  # Node prediction: recover behavior archetype from interaction patterns
+  python scripts/evaluate.py node-pred --data data/processed/oasis_tgm.pt
+  python scripts/evaluate.py node-pred --label-type mbti
+  python scripts/evaluate.py node-pred --label-type activity
 
   # Multiple runs for mean±std
   python scripts/evaluate.py link-pred --source oasis --methods edgebank gcn --runs 3
-  python scripts/evaluate.py node-pred --source oasis --label-type behavior_type --runs 3 --verbose
+  python scripts/evaluate.py node-pred --runs 3 --verbose
 """
 
 from __future__ import annotations
@@ -742,74 +749,67 @@ def cmd_link_pred_tgb(args):
 
 
 # ============================================================
-# Node prediction (OASIS only)
+# Node prediction — OASIS only (accuracy + F1)
+#
+# Predicts fixed agent properties from accumulated interaction
+# patterns. Ground-truth labels come from the simulation so
+# this is impossible on real datasets. Framed in the paper as
+# a unique capability of OASIS, not compared against TGB.
 # ============================================================
 
-class GCNNodeClassifier(nn.Module):
-    def __init__(self, in_channels, hidden, num_classes, dropout=0.3):
-        super().__init__()
-        from torch_geometric.nn import GCNConv
-        self.conv1 = GCNConv(in_channels, hidden)
-        self.conv2 = GCNConv(hidden, hidden)
-        self.head = nn.Linear(hidden, num_classes)
-        self.bn = nn.BatchNorm1d(hidden)
-        self.dropout = dropout
-
-    def forward(self, x, edge_index):
-        x = F.dropout(F.relu(self.bn(self.conv1(x, edge_index))), p=self.dropout, training=self.training)
-        return self.head(F.relu(self.conv2(x, edge_index)))
-
-
-class SAGENodeClassifier(nn.Module):
-    def __init__(self, in_channels, hidden, num_classes, dropout=0.3):
-        super().__init__()
-        from torch_geometric.nn import SAGEConv
-        self.conv1 = SAGEConv(in_channels, hidden)
-        self.conv2 = SAGEConv(hidden, hidden)
-        self.head = nn.Linear(hidden, num_classes)
-        self.bn = nn.BatchNorm1d(hidden)
-        self.dropout = dropout
-
-    def forward(self, x, edge_index):
-        x = F.dropout(F.relu(self.bn(self.conv1(x, edge_index))), p=self.dropout, training=self.training)
-        return self.head(F.relu(self.conv2(x, edge_index)))
-
-
-class MLPNodeClassifier(nn.Module):
-    def __init__(self, in_channels, hidden, num_classes, dropout=0.3):
-        super().__init__()
-        self.net = nn.Sequential(
-            nn.Linear(in_channels, hidden), nn.BatchNorm1d(hidden), nn.ReLU(),
-            nn.Dropout(dropout),
-            nn.Linear(hidden, hidden), nn.ReLU(),
-            nn.Linear(hidden, num_classes),
-        )
-
-    def forward(self, x, edge_index):
-        return self.net(x)
-
-
-NODE_MODEL_REGISTRY = {"gcn": GCNNodeClassifier, "sage": SAGENodeClassifier, "mlp": MLPNodeClassifier}
-NODE_PRED_METHODS = list(NODE_MODEL_REGISTRY.keys())
+NODE_PRED_METHODS = ["gcn", "sage", "mlp"]
 
 
 def _build_snapshot(edge_time, edge_src, edge_dst, t_max, num_nodes, device):
     mask = edge_time <= t_max
     src, dst = edge_src[mask], edge_dst[mask]
-    # PyG scatter (e.g. SAGEConv) requires int64 edge indices; DGData may use int32.
-    edge_index = torch.stack([torch.cat([src, dst]), torch.cat([dst, src])], dim=0).long().to(device)
+    edge_index = torch.stack(
+        [torch.cat([src, dst]), torch.cat([dst, src])], dim=0
+    ).long().to(device)
     node_mask = torch.zeros(num_nodes, dtype=torch.bool, device=device)
     node_mask[src] = True
     node_mask[dst] = True
     return edge_index, node_mask
 
 
+class _GNNEncoder(nn.Module):
+    def __init__(self, arch: str, in_channels: int, hidden: int, dropout: float = 0.3):
+        super().__init__()
+        self.dropout = dropout
+        if arch == "gcn":
+            from torch_geometric.nn import GCNConv
+            self.conv1 = GCNConv(in_channels, hidden)
+            self.conv2 = GCNConv(hidden, hidden)
+        else:
+            from torch_geometric.nn import SAGEConv
+            self.conv1 = SAGEConv(in_channels, hidden)
+            self.conv2 = SAGEConv(hidden, hidden)
+        self.bn = nn.BatchNorm1d(hidden)
+
+    def forward(self, x, edge_index):
+        x = F.dropout(F.relu(self.bn(self.conv1(x, edge_index))),
+                      p=self.dropout, training=self.training)
+        return F.relu(self.conv2(x, edge_index))
+
+
+class _MLPEncoder(nn.Module):
+    def __init__(self, in_channels: int, hidden: int, dropout: float = 0.3):
+        super().__init__()
+        self.net = nn.Sequential(
+            nn.Linear(in_channels, hidden), nn.BatchNorm1d(hidden), nn.ReLU(),
+            nn.Dropout(dropout), nn.Linear(hidden, hidden), nn.ReLU(),
+        )
+
+    def forward(self, x, edge_index):
+        return self.net(x)
+
+
 def _node_metrics(logits, labels, mask):
     preds = logits[mask].argmax(-1).cpu().numpy()
     true  = labels[mask].cpu().numpy()
     return {
-        "accuracy": float(accuracy_score(true, preds)),
-        "f1_macro": float(f1_score(true, preds, average="macro", zero_division=0)),
+        "accuracy":    float(accuracy_score(true, preds)),
+        "f1_macro":    float(f1_score(true, preds, average="macro",    zero_division=0)),
         "f1_weighted": float(f1_score(true, preds, average="weighted", zero_division=0)),
     }
 
@@ -821,41 +821,46 @@ def run_node_method(method_name, node_x, labels, snapshots, num_classes, args):
     val_ei,   val_mask   = snapshots["val"]
     test_ei,  test_mask  = snapshots["test"]
 
-    Model = NODE_MODEL_REGISTRY[method_name]
-    model = Model(node_x.shape[1], args.hidden, num_classes, args.dropout).to(device)
-    opt = torch.optim.Adam(model.parameters(), lr=args.lr, weight_decay=args.wd)
+    encoder = (_MLPEncoder(node_x.shape[1], args.hidden, args.dropout)
+               if method_name == "mlp"
+               else _GNNEncoder(method_name, node_x.shape[1], args.hidden, args.dropout)
+               ).to(device)
+    head = nn.Linear(args.hidden, num_classes).to(device)
+    opt  = torch.optim.Adam(
+        list(encoder.parameters()) + list(head.parameters()), lr=args.lr, weight_decay=args.wd
+    )
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=args.epochs)
 
-    best_val_f1, best_val_m, best_state = 0.0, {}, {}
+    best_val_f1, best_val_m = 0.0, {}
+    best_enc_st, best_head_st = {}, {}
     for epoch in range(1, args.epochs + 1):
-        model.train()
+        encoder.train(); head.train()
         opt.zero_grad()
-        loss = F.cross_entropy(model(node_x, train_ei)[train_mask], labels[train_mask])
-        loss.backward()
-        opt.step()
-        sched.step()
+        loss = F.cross_entropy(head(encoder(node_x, train_ei))[train_mask], labels[train_mask])
+        loss.backward(); opt.step(); sched.step()
 
         if epoch % max(1, args.epochs // 10) == 0 or epoch == args.epochs:
-            model.eval()
+            encoder.eval(); head.eval()
             with torch.no_grad():
-                val_m = _node_metrics(model(node_x, val_ei), labels, val_mask)
+                val_m = _node_metrics(head(encoder(node_x, val_ei)), labels, val_mask)
             if val_m["f1_macro"] >= best_val_f1:
                 best_val_f1 = val_m["f1_macro"]
-                best_val_m = val_m
-                best_state = {k: v.clone() for k, v in model.state_dict().items()}
+                best_val_m  = val_m
+                best_enc_st  = {k: v.clone() for k, v in encoder.state_dict().items()}
+                best_head_st = {k: v.clone() for k, v in head.state_dict().items()}
             if args.verbose:
                 print(f"  Epoch {epoch:3d}: loss={loss.item():.4f}  "
                       f"val_acc={val_m['accuracy']:.4f}  val_f1={val_m['f1_macro']:.4f}")
 
-    model.load_state_dict(best_state)
-    model.eval()
+    encoder.load_state_dict(best_enc_st); head.load_state_dict(best_head_st)
+    encoder.eval(); head.eval()
     with torch.no_grad():
-        test_m = _node_metrics(model(node_x, test_ei), labels, test_mask)
+        test_m = _node_metrics(head(encoder(node_x, test_ei)), labels, test_mask)
 
-    print(f"  Best val  -> acc={best_val_m.get('accuracy',0):.4f}  "
+    print(f"  Best val  acc={best_val_m.get('accuracy',0):.4f}  "
           f"F1-mac={best_val_m.get('f1_macro',0):.4f}  "
           f"F1-w={best_val_m.get('f1_weighted',0):.4f}")
-    print(f"  Test      -> acc={test_m['accuracy']:.4f}  "
+    print(f"  Test      acc={test_m['accuracy']:.4f}  "
           f"F1-mac={test_m['f1_macro']:.4f}  "
           f"F1-w={test_m['f1_weighted']:.4f}")
     return {**{f"val_{k}": v for k, v in best_val_m.items()},
@@ -868,61 +873,51 @@ def cmd_node_pred(args):
         print(f"ERROR: data not found at {data_path}")
         sys.exit(1)
 
-    print(f"Loading data from: {data_path}")
-    saved = torch.load(str(data_path), weights_only=False)
+    saved  = torch.load(str(data_path), weights_only=False)
     dgdata = saved["dgdata"]
-    node_labels_dict = saved.get("node_labels")
-
-    if node_labels_dict is None:
+    nldict = saved.get("node_labels")
+    if nldict is None:
         print("ERROR: node_labels not found. Re-run: python scripts/oasis_to_tgm.py")
         sys.exit(1)
 
-    valid = ["behavior_type", "mbti", "primary_topic", "activity"]
-    if args.label_type not in valid:
-        print(f"ERROR: --label-type must be one of {valid}")
-        sys.exit(1)
-
     device = args.device
-    labels = node_labels_dict[args.label_type].to(device)
-    class_names = node_labels_dict.get(f"_{args.label_type}_names", [])
-    num_classes = int(labels.max().item()) + 1
+    ltype  = args.label_type
+    labels = nldict[ltype].to(device)
+    cnames = nldict.get(f"_{ltype}_names", [])
+    n_cls  = int(labels.max().item()) + 1
 
     node_x = (dgdata.static_node_x if dgdata.static_node_x is not None
                else torch.zeros(dgdata.num_nodes, 8)).to(device)
 
-    edge_mask = dgdata.edge_mask
-    times  = dgdata.time[edge_mask].float().to(device)
-    src    = dgdata.edge_index[:, 0].to(device)
-    dst    = dgdata.edge_index[:, 1].to(device)
-    t_min, t_max = times.min().item(), times.max().item()
-    t_span = t_max - t_min
+    mask  = dgdata.edge_mask
+    times = dgdata.time[mask].float().to(device)
+    srcs  = dgdata.edge_index[:, 0].to(device)
+    dsts  = dgdata.edge_index[:, 1].to(device)
+    t_min, t_max_ = times.min().item(), times.max().item()
+    t_span = t_max_ - t_min
 
     snapshots = {
-        split: _build_snapshot(times, src, dst, t_min + frac * t_span,
-                               dgdata.num_nodes, device)
-        for split, frac in [("train", 0.70), ("val", 0.85), ("test", 1.0)]
+        sp: _build_snapshot(times, srcs, dsts, t_min + fr * t_span, dgdata.num_nodes, device)
+        for sp, fr in [("train", 0.70), ("val", 0.85), ("test", 1.0)]
     }
 
-    print(f"\nLabel type    : {args.label_type}")
-    print(f"Num classes   : {num_classes}")
-    if class_names:
-        counts = torch.bincount(labels.cpu(), minlength=num_classes)
-        for name, c in zip(class_names, counts.tolist()):
+    print(f"\nLabel type : {ltype}   Classes: {n_cls}")
+    if cnames:
+        cnts = torch.bincount(labels.cpu(), minlength=n_cls)
+        for name, c in zip(cnames, cnts.tolist()):
             print(f"  '{name}': {c} nodes")
-    for split, (_, mask) in snapshots.items():
-        print(f"  {split} snapshot: {mask.sum().item()} nodes visible")
+    for sp, (_, mask_) in snapshots.items():
+        print(f"  {sp} snapshot: {mask_.sum().item()} nodes visible")
 
-    methods = args.methods or NODE_PRED_METHODS
+    methods     = args.methods or NODE_PRED_METHODS
     run_results: dict[str, list[dict]] = defaultdict(list)
-
     for run in range(1, args.runs + 1):
         if args.runs > 1:
             print(f"\n====== Run {run}/{args.runs} (seed={args.seed + run - 1}) ======")
             set_seed(args.seed + run - 1)
-
         for method in methods:
-            t0 = time.time()
-            res = run_node_method(method, node_x, labels, snapshots, num_classes, args)
+            t0  = time.time()
+            res = run_node_method(method, node_x, labels, snapshots, n_cls, args)
             res["time_seconds"] = round(time.time() - t0, 2)
             run_results[method].append(res)
 
@@ -930,18 +925,17 @@ def cmd_node_pred(args):
 
     results_dir = PROJECT_ROOT / "results" / "metrics"
     results_dir.mkdir(parents=True, exist_ok=True)
-    slug = args.label_type.replace("_", "-")
+    slug = ltype.replace("_", "-")
     out_path = results_dir / f"oasis_node_pred_{slug}_results.json"
     with open(str(out_path), "w") as f:
-        json.dump({"label_type": args.label_type, "class_names": class_names,
-                   "num_classes": num_classes, "results": all_results}, f, indent=2)
+        json.dump({"label_type": ltype, "class_names": cnames,
+                   "num_classes": n_cls, "results": all_results}, f, indent=2)
     print(f"\nResults saved to: {out_path}")
 
-    print(f"\n=== Summary: node prediction ({args.label_type}) ===")
+    print(f"\n=== Summary: node prediction ({ltype}) ===")
     header = (f"  {'Method':8s}  {'Val Acc':>8}  {'Val F1-mac':>10}  "
               f"{'Test Acc':>8}  {'Test F1-mac':>10}  {'Time':>7}")
-    print(header)
-    print("  " + "-" * (len(header) - 2))
+    print(header); print("  " + "-" * (len(header) - 2))
     for method, res in all_results.items():
         std = f"±{res.get('test_f1_macro_std',0):.3f}" if "test_f1_macro_std" in res else ""
         print(f"  {method:8s}  {res.get('val_accuracy',0):8.4f}  "
@@ -1037,22 +1031,19 @@ def build_parser() -> argparse.ArgumentParser:
     add_shared(lp)
 
     # ---- node-pred ----
-    np_ = sub.add_parser("node-pred",
-                         help="Node classification on OASIS ground-truth labels")
-    np_.add_argument(
-        "--source",
-        type=str,
-        default="oasis",
-        choices=["oasis"],
-        help="Data source (node-pred is OASIS-only; matches link-pred CLI)",
+    np_ = sub.add_parser(
+        "node-pred",
+        help="Node classification on OASIS using ground-truth agent labels "
+             "(behavior_type, MBTI, topic, activity). Accuracy + F1. "
+             "OASIS-unique; not compared against TGB.",
     )
-    np_.add_argument("--data", type=str, default="data/processed/oasis_tgm.pt")
+    np_.add_argument("--data", type=str, default="data/processed/oasis_tgm.pt",
+                     help="Path to OASIS .pt file")
     np_.add_argument("--label-type", type=str, default="behavior_type",
                      choices=["behavior_type", "mbti", "primary_topic", "activity"],
-                     help=(
-                         "behavior_type (6-class agent archetype), "
-                         "mbti (16-class), primary_topic (15-class), activity (3-class)"
-                     ))
+                     help="Which agent property to predict: "
+                          "behavior_type (6-class), mbti (16-class), "
+                          "primary_topic (15-class), activity (3-class)")
     np_.add_argument("--methods", nargs="+", default=None, choices=NODE_PRED_METHODS,
                      help=f"Models to run (default: all). Choices: {NODE_PRED_METHODS}")
     np_.add_argument("--hidden", type=int, default=64)
