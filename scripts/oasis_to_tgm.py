@@ -25,6 +25,21 @@ sys.path.insert(0, str(PROJECT_ROOT))
 
 EDGE_TYPE_MAP = {"follow": 0, "like": 1, "comment": 2, "repost": 3}
 
+BEHAVIOR_TYPE_MAP = {
+    "lurker": 0,
+    "engager": 1,
+    "active_poster": 2,
+    "curator": 3,
+    "socializer": 4,
+    "provocateur": 5,
+}
+
+MBTI_TYPES = [
+    "ISTJ", "ISFJ", "INFJ", "INTJ", "ISTP", "ISFP", "INFP", "INTP",
+    "ESTP", "ESFP", "ENFP", "ENTP", "ESTJ", "ESFJ", "ENFJ", "ENTJ",
+]
+MBTI_TO_IDX = {m: i for i, m in enumerate(MBTI_TYPES)}
+
 
 def load_oasis_db(db_path: str) -> dict:
     """Extract all relevant tables from the OASIS SQLite database."""
@@ -157,11 +172,7 @@ def load_static_features(profile_path: str, node_map: dict) -> torch.Tensor | No
     feat_dim = 8
     features = torch.zeros(num_nodes, feat_dim)
 
-    mbti_types = [
-        "ISTJ", "ISFJ", "INFJ", "INTJ", "ISTP", "ISFP", "INFP", "INTP",
-        "ESTP", "ESFP", "ENFP", "ENTP", "ESTJ", "ESFJ", "ENFJ", "ENTJ",
-    ]
-    mbti_to_idx = {m: i for i, m in enumerate(mbti_types)}
+    mbti_to_idx = MBTI_TO_IDX
 
     for i, profile in enumerate(profiles):
         oasis_id = i + 1  # OASIS user IDs are 1-indexed
@@ -187,6 +198,94 @@ def load_static_features(profile_path: str, node_map: dict) -> torch.Tensor | No
         )
 
     return features
+
+
+def extract_node_labels(
+    profile_path: str,
+    node_map: dict,
+    edge_df: pd.DataFrame,
+) -> dict[str, torch.Tensor]:
+    """
+    Build integer node-label tensors for node-level prediction tasks.
+
+    Returns a dict with keys:
+      - "behavior_type"  : LongTensor[N]  0-5 agent archetype class
+      - "mbti"           : LongTensor[N]  0-15 MBTI class
+      - "primary_topic"  : LongTensor[N]  0-(T-1) index of first interested topic
+      - "activity"       : LongTensor[N]  0=low / 1=mid / 2=high (tertile of degree)
+
+    Nodes with no profile entry default to class 0 for profile-derived labels.
+    Activity is always computable from edge_df.
+
+    Label metadata (class-name lists) is also returned so evaluation scripts
+    can display human-readable names.
+    """
+    num_nodes = len(node_map)
+
+    behavior_labels = torch.zeros(num_nodes, dtype=torch.long)
+    mbti_labels = torch.zeros(num_nodes, dtype=torch.long)
+    topic_labels = torch.zeros(num_nodes, dtype=torch.long)
+
+    all_topics: list[str] = []  # filled from profiles; order = first-seen
+
+    if Path(profile_path).exists():
+        with open(profile_path, "r", encoding="utf-8") as f:
+            profiles = json.load(f)
+
+        topic_to_idx: dict[str, int] = {}
+
+        for i, profile in enumerate(profiles):
+            oasis_id = i + 1  # OASIS user IDs are 1-indexed
+            if oasis_id not in node_map:
+                continue
+            node_idx = node_map[oasis_id]
+
+            # Behavior type
+            bt = profile.get("behavior_type", "lurker")
+            behavior_labels[node_idx] = BEHAVIOR_TYPE_MAP.get(bt, 0)
+
+            # MBTI
+            mbti = profile.get("mbti", "ISTJ")
+            mbti_labels[node_idx] = MBTI_TO_IDX.get(mbti, 0)
+
+            # Primary topic (first entry in interested_topics list)
+            topics = profile.get("interested_topics", [])
+            if topics:
+                t = topics[0]
+                if t not in topic_to_idx:
+                    topic_to_idx[t] = len(topic_to_idx)
+                    all_topics.append(t)
+                topic_labels[node_idx] = topic_to_idx[t]
+    else:
+        print(f"  WARNING: profile path {profile_path} not found; using zero labels.")
+
+    # Activity label: tertile split of node degree (in-degree + out-degree)
+    degree = torch.zeros(num_nodes, dtype=torch.long)
+    for node_id in edge_df["src"].tolist():
+        degree[node_id] += 1
+    for node_id in edge_df["dst"].tolist():
+        degree[node_id] += 1
+
+    sorted_deg = degree.sort().values
+    t1 = sorted_deg[num_nodes // 3].item()
+    t2 = sorted_deg[2 * num_nodes // 3].item()
+    activity_labels = torch.where(
+        degree <= t1,
+        torch.zeros_like(degree),
+        torch.where(degree <= t2, torch.ones_like(degree), torch.full_like(degree, 2)),
+    )
+
+    return {
+        "behavior_type": behavior_labels,
+        "mbti": mbti_labels,
+        "primary_topic": topic_labels,
+        "activity": activity_labels,
+        # Metadata for display
+        "_behavior_type_names": list(BEHAVIOR_TYPE_MAP.keys()),
+        "_mbti_names": MBTI_TYPES,
+        "_primary_topic_names": all_topics,
+        "_activity_names": ["low", "mid", "high"],
+    }
 
 
 def build_dgdata(edge_df: pd.DataFrame, static_node_x: torch.Tensor | None):
@@ -256,10 +355,20 @@ def main(args):
     print(f"  Num events: {data.time.shape[0]}")
     print(f"  Num nodes: {data.num_nodes}")
 
+    print("\nExtracting node labels...")
+    node_labels = extract_node_labels(profile_path, node_map, edge_df)
+    bt_counts = torch.bincount(node_labels["behavior_type"], minlength=len(BEHAVIOR_TYPE_MAP))
+    for name, count in zip(BEHAVIOR_TYPE_MAP.keys(), bt_counts.tolist()):
+        print(f"  behavior_type '{name}': {count} nodes")
+    act_counts = torch.bincount(node_labels["activity"], minlength=3)
+    for name, count in zip(["low", "mid", "high"], act_counts.tolist()):
+        print(f"  activity '{name}': {count} nodes")
+
     torch.save({
         "dgdata": data,
         "node_map": node_map,
         "edge_type_map": EDGE_TYPE_MAP,
+        "node_labels": node_labels,
     }, str(output_path))
     print(f"\nSaved to: {output_path}")
 
