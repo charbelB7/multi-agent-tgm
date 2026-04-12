@@ -44,6 +44,124 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_ROOT))
 
 # ---------------------------------------------------------------------------
+# TGB / py-tgb compatibility (aligned with scripts/evaluate.py)
+# tgm + DGData.from_tgb assume class names / paths that differ across py-tgb versions.
+# ---------------------------------------------------------------------------
+
+TGB_LINK_CANONICAL_TO_PYTGB: dict[str, str] = {
+    "tgbl-wiki": "wikipedia",
+    "tgbl-subreddit": "subreddits",
+    "tgbl-lastfm": "lastfmgenre",
+    "tgbl-review": "amazonreview",
+    "tgbl-coin": "stablecoin",
+    "tgbl-flight": "opensky",
+    "tgbl-comment": "redditcomments",
+}
+
+
+def _patch_tgb_data_version_dict() -> None:
+    """Older tgm imports DATA_VERSION_DICT from py-tgb; some py-tgb builds omit it."""
+    try:
+        import tgb.utils.info as tgbi  # noqa: PLC0415
+    except ImportError:
+        return
+    if not hasattr(tgbi, "DATA_VERSION_DICT"):
+        tgbi.DATA_VERSION_DICT = {}  # type: ignore[attr-defined]
+
+
+def _patch_linkprop_dataset_canonical_names() -> None:
+    """Map tgbl-* paper names to py-tgb internal names so download URLs and file paths resolve."""
+    try:
+        from tgb.linkproppred.dataset import LinkPropPredDataset  # noqa: PLC0415
+    except ImportError:
+        return
+
+    _orig = LinkPropPredDataset.__init__
+
+    def _wrapped(
+        self,
+        name: str,
+        root: str = "datasets",
+        meta_dict=None,
+        preprocess: bool = True,
+    ) -> None:
+        internal = TGB_LINK_CANONICAL_TO_PYTGB.get(name, name)
+        _orig(self, internal, root, meta_dict, preprocess)
+
+    LinkPropPredDataset.__init__ = _wrapped  # type: ignore[method-assign]
+
+
+def _patch_linkprop_subreddits_generate_processed_files() -> None:
+    """Some py-tgb wheels omit the ``subreddits`` branch in ``generate_processed_files`` (UnboundLocalError).
+
+    The correct loader already exists as ``load_edgelist_sr`` in ``tgb.utils.pre_process``.
+    """
+    try:
+        from tgb.linkproppred.dataset import LinkPropPredDataset  # noqa: PLC0415
+        from tgb.utils.pre_process import load_edgelist_sr, process_node_feat  # noqa: PLC0415
+        from tgb.utils.utils import save_pkl  # noqa: PLC0415
+    except ImportError:
+        return
+
+    import os.path as osp
+
+    _orig = LinkPropPredDataset.generate_processed_files
+
+    def _wrapped(self):
+        node_feat = None
+        if not osp.exists(self.meta_dict["fname"]):
+            raise FileNotFoundError(f"File not found at {self.meta_dict['fname']}")
+        if self.meta_dict["nodefile"] is not None and not osp.exists(self.meta_dict["nodefile"]):
+            raise FileNotFoundError(
+                f"File not found at {self.meta_dict['nodefile']}"
+            )
+
+        out_df = self.root + "/" + "ml_{}.pkl".format(self.name)
+        out_edge = self.root + "/" + "ml_{}.pkl".format(self.name + "_edge")
+        out_node = (
+            self.root + "/" + "ml_{}.pkl".format(self.name + "_node")
+            if self.meta_dict["nodefile"] is not None
+            else None
+        )
+
+        if osp.exists(out_df):
+            return _orig(self)
+
+        if self.name == "subreddits":
+            print("file not processed, generating processed file (subreddits via load_edgelist_sr)")
+            df, edge_feat, node_ids, _rd_dict = load_edgelist_sr(self.meta_dict["fname"])
+            save_pkl(edge_feat, out_edge)
+            df.to_pickle(out_df)
+            if self.meta_dict["nodefile"] is not None and out_node is not None:
+                node_feat = process_node_feat(self.meta_dict["nodefile"], node_ids)
+                save_pkl(node_feat, out_node)
+            return df, edge_feat, node_feat
+
+        return _orig(self)
+
+    LinkPropPredDataset.generate_processed_files = _wrapped  # type: ignore[method-assign]
+
+
+def _patch_tgb_node_dataset_alias() -> None:
+    """tgm expects ``NodePropPredDataset``; newer py-tgb renamed it to ``NodePropertyDataset``.
+
+    DGData.from_tgb imports link + node dataset classes in one try-block, so a missing
+    node class breaks *all* TGB loads (including tgbl-* link prediction only).
+    """
+    try:
+        import tgb.nodeproppred.dataset as _npp  # noqa: PLC0415
+    except ImportError:
+        return
+    if not hasattr(_npp, "NodePropPredDataset") and hasattr(_npp, "NodePropertyDataset"):
+        _npp.NodePropPredDataset = _npp.NodePropertyDataset  # type: ignore[attr-defined]
+
+
+_patch_tgb_data_version_dict()
+_patch_tgb_node_dataset_alias()
+_patch_linkprop_dataset_canonical_names()
+_patch_linkprop_subreddits_generate_processed_files()
+
+# ---------------------------------------------------------------------------
 # Publication style
 # ---------------------------------------------------------------------------
 

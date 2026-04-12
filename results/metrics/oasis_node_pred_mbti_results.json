@@ -1,0 +1,72 @@
+{
+  "label_type": "mbti",
+  "class_names": [
+    "ISTJ",
+    "ISFJ",
+    "INFJ",
+    "INTJ",
+    "ISTP",
+    "ISFP",
+    "INFP",
+    "INTP",
+    "ESTP",
+    "ESFP",
+    "ENFP",
+    "ENTP",
+    "ESTJ",
+    "ESFJ",
+    "ENFJ",
+    "ENTJ"
+  ],
+  "num_classes": 16,
+  "results": {
+    "gcn": {
+      "val_accuracy": 0.006666666666666666,
+      "val_accuracy_std": 8.673617379884035e-19,
+      "val_f1_macro": 0.0014062096843553797,
+      "val_f1_macro_std": 0.0009202717811989337,
+      "val_f1_weighted": 0.0001918522978125627,
+      "val_f1_weighted_std": 0.00020710415412402168,
+      "test_accuracy": 0.006666666666666666,
+      "test_accuracy_std": 8.673617379884035e-19,
+      "test_f1_macro": 0.0014062096843553797,
+      "test_f1_macro_std": 0.0009202717811989337,
+      "test_f1_weighted": 0.0001918522978125627,
+      "test_f1_weighted_std": 0.00020710415412402168,
+      "time_seconds": 0.23200000000000004,
+      "time_seconds_std": 0.13948476619330155
+    },
+    "sage": {
+      "val_accuracy": 0.02533333333333333,
+      "val_accuracy_std": 0.021249836600678966,
+      "val_f1_macro": 0.00688365065794533,
+      "val_f1_macro_std": 0.004502293431090728,
+      "val_f1_weighted": 0.025285466698632842,
+      "val_f1_weighted_std": 0.043190206097366506,
+      "test_accuracy": 0.02533333333333333,
+      "test_accuracy_std": 0.021249836600678966,
+      "test_f1_macro": 0.00688365065794533,
+      "test_f1_macro_std": 0.004502293431090728,
+      "test_f1_weighted": 0.025285466698632842,
+      "test_f1_weighted_std": 0.043190206097366506,
+      "time_seconds": 0.14800000000000002,
+      "time_seconds_std": 0.0116619037896906
+    },
+    "mlp": {
+      "val_accuracy": 0.15866666666666668,
+      "val_accuracy_std": 0.3040877066461802,
+      "val_f1_macro": 0.022056502884089092,
+      "val_f1_macro_std": 0.03625469510677096,
+      "val_f1_weighted": 0.15432117103841242,
+      "val_f1_weighted_std": 0.307227751934827,
+      "test_accuracy": 0.15866666666666668,
+      "test_accuracy_std": 0.3040877066461802,
+      "test_f1_macro": 0.022056502884089092,
+      "test_f1_macro_std": 0.03625469510677096,
+      "test_f1_weighted": 0.15432117103841242,
+      "test_f1_weighted_std": 0.307227751934827,
+      "time_seconds": 0.094,
+      "time_seconds_std": 0.008000000000000002
+    }
+  }
+}

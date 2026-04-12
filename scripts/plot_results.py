@@ -7,7 +7,7 @@ Reads all *_link_pred_results.json files from results/metrics/ and produces:
   - Cross-dataset comparison heatmap
   - Optional: side-by-side val vs test MRR comparison
 
-Results JSON format (from evaluate_tgl.py / evaluate_tgl_tgb.py):
+Results JSON format (from ``scripts/evaluate.py`` link-pred):
   {
     "method_name": {
       "val_mrr": ..., "test_mrr": ...,
@@ -98,10 +98,26 @@ METRIC_CONFIG = [
 # Data loading
 # ---------------------------------------------------------------------------
 
-def load_all_results(results_dir: Path, dataset_filter=None, method_filter=None):
-    """Load all *_link_pred_results.json files. Returns dict[dataset -> dict[method -> metrics]]."""
+def _result_json_files(results_path: Path) -> list[Path]:
+    """Paths to result JSONs: either a single ``*_link_pred_results.json`` file or all such files in a directory."""
+    if results_path.is_file():
+        name = results_path.name
+        if name.endswith("_link_pred_results.json"):
+            return [results_path]
+        print(
+            f"ERROR: --results-dir must be a directory or a file named *_link_pred_results.json, "
+            f"got file: {results_path}"
+        )
+        return []
+    if results_path.is_dir():
+        return sorted(results_path.glob("*_link_pred_results.json"))
+    return []
+
+
+def load_all_results(results_path: Path, dataset_filter=None, method_filter=None):
+    """Load *_link_pred_results.json file(s). Returns dict[dataset -> dict[method -> metrics]]."""
     all_data: dict[str, dict] = {}
-    for f in sorted(results_dir.glob("*_link_pred_results.json")):
+    for f in _result_json_files(results_path):
         ds_name = f.stem.replace("_link_pred_results", "")
         if dataset_filter and ds_name not in dataset_filter:
             continue
@@ -395,7 +411,7 @@ def main(args):
     out_dir.mkdir(parents=True, exist_ok=True)
 
     if not results_dir.exists():
-        print(f"ERROR: results directory not found: {results_dir}")
+        print(f"ERROR: results path not found: {results_dir}")
         sys.exit(1)
 
     dataset_filter = set(args.datasets) if args.datasets else None
@@ -404,13 +420,17 @@ def main(args):
     all_data = load_all_results(results_dir, dataset_filter, method_filter)
 
     if not all_data:
-        print("No result files found. Run evaluate_tgl.py or evaluate_tgl_tgb.py first.")
+        print(
+            "No result files found. Expected a directory containing *_link_pred_results.json "
+            "(default: results/metrics/) or pass one such file. "
+            "Generate them with: python scripts/evaluate.py link-pred ..."
+        )
         sys.exit(1)
 
     print(f"Loaded results for datasets: {list(all_data.keys())}")
     print_table(all_data)
 
-    print(f"\nGenerating figures (format={args.format}) → {out_dir}")
+    print(f"\nGenerating figures (format={args.format}) -> {out_dir}")
 
     plot_summary_grid(all_data, out_dir, args.format)
     plot_per_dataset(all_data, out_dir, args.format)
@@ -430,7 +450,8 @@ if __name__ == "__main__":
     parser.add_argument(
         "--results-dir", type=str,
         default=str(PROJECT_ROOT / "results" / "metrics"),
-        help="Directory containing *_link_pred_results.json files",
+        metavar="PATH",
+        help="Directory with *_link_pred_results.json files, or a single *_link_pred_results.json file",
     )
     parser.add_argument(
         "--out-dir", type=str,

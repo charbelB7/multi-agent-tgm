@@ -1,0 +1,59 @@
+{
+  "label_type": "activity",
+  "class_names": [
+    "low",
+    "mid",
+    "high"
+  ],
+  "num_classes": 3,
+  "results": {
+    "gcn": {
+      "val_accuracy": 0.33333333333333337,
+      "val_accuracy_std": 0.004216370213557849,
+      "val_f1_macro": 0.16666166654166353,
+      "val_f1_macro_std": 0.0015811902183364042,
+      "val_f1_weighted": 0.16668166704167606,
+      "val_f1_weighted_std": 0.003689251092047592,
+      "test_accuracy": 0.33333333333333337,
+      "test_accuracy_std": 0.004216370213557849,
+      "test_f1_macro": 0.16666166654166353,
+      "test_f1_macro_std": 0.0015811902183364042,
+      "test_f1_weighted": 0.16668166704167606,
+      "test_f1_weighted_std": 0.003689251092047592,
+      "time_seconds": 0.2,
+      "time_seconds_std": 0.1203328716519306
+    },
+    "sage": {
+      "val_accuracy": 0.3666666666666667,
+      "val_accuracy_std": 0.05181162460726787,
+      "val_f1_macro": 0.2545970831411394,
+      "val_f1_macro_std": 0.11001249936391472,
+      "val_f1_weighted": 0.25398493881094586,
+      "val_f1_weighted_std": 0.10993034174045622,
+      "test_accuracy": 0.3666666666666667,
+      "test_accuracy_std": 0.05181162460726787,
+      "test_f1_macro": 0.2545970831411394,
+      "test_f1_macro_std": 0.11001249936391472,
+      "test_f1_weighted": 0.25398493881094586,
+      "test_f1_weighted_std": 0.10993034174045622,
+      "time_seconds": 0.13,
+      "time_seconds_std": 0.008944271909999166
+    },
+    "mlp": {
+      "val_accuracy": 0.34800000000000003,
+      "val_accuracy_std": 0.028095076674273977,
+      "val_f1_macro": 0.22617947683691852,
+      "val_f1_macro_std": 0.044333191539721394,
+      "val_f1_weighted": 0.22500187816115508,
+      "val_f1_weighted_std": 0.044358769187595314,
+      "test_accuracy": 0.34800000000000003,
+      "test_accuracy_std": 0.028095076674273977,
+      "test_f1_macro": 0.22617947683691852,
+      "test_f1_macro_std": 0.044333191539721394,
+      "test_f1_weighted": 0.22500187816115508,
+      "test_f1_weighted_std": 0.044358769187595314,
+      "time_seconds": 0.11599999999999999,
+      "time_seconds_std": 0.03006659275674582
+    }
+  }
+}

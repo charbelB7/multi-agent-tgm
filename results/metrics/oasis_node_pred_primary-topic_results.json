@@ -1,0 +1,62 @@
+{
+  "label_type": "primary_topic",
+  "class_names": [
+    "Economics",
+    "Culture & Society",
+    "Information Technology",
+    "Business",
+    "General News",
+    "Fun"
+  ],
+  "num_classes": 6,
+  "results": {
+    "gcn": {
+      "val_accuracy": 0.006666666666666666,
+      "val_accuracy_std": 8.673617379884035e-19,
+      "val_f1_macro": 0.00222544534355218,
+      "val_f1_macro_std": 2.398746489648979e-05,
+      "val_f1_weighted": 8.90178137420872e-05,
+      "val_f1_weighted_std": 9.594985958595908e-07,
+      "test_accuracy": 0.006666666666666666,
+      "test_accuracy_std": 8.673617379884035e-19,
+      "test_f1_macro": 0.00222544534355218,
+      "test_f1_macro_std": 2.398746489648979e-05,
+      "test_f1_weighted": 8.90178137420872e-05,
+      "test_f1_weighted_std": 9.594985958595908e-07,
+      "time_seconds": 0.20600000000000002,
+      "time_seconds_std": 0.14732277488562315
+    },
+    "sage": {
+      "val_accuracy": 0.04133333333333333,
+      "val_accuracy_std": 0.03222145592958552,
+      "val_f1_macro": 0.03900470249404728,
+      "val_f1_macro_std": 0.04258569140926476,
+      "val_f1_weighted": 0.021136667453741244,
+      "val_f1_weighted_std": 0.02870583494718503,
+      "test_accuracy": 0.04133333333333333,
+      "test_accuracy_std": 0.03222145592958552,
+      "test_f1_macro": 0.03900470249404728,
+      "test_f1_macro_std": 0.04258569140926476,
+      "test_f1_weighted": 0.021136667453741244,
+      "test_f1_weighted_std": 0.02870583494718503,
+      "time_seconds": 0.122,
+      "time_seconds_std": 0.01939071942966532
+    },
+    "mlp": {
+      "val_accuracy": 0.21200000000000002,
+      "val_accuracy_std": 0.3263644860853855,
+      "val_f1_macro": 0.06881101744259639,
+      "val_f1_macro_std": 0.06558859151683744,
+      "val_f1_weighted": 0.16870673248778514,
+      "val_f1_weighted_std": 0.3191627088695371,
+      "test_accuracy": 0.21200000000000002,
+      "test_accuracy_std": 0.3263644860853855,
+      "test_f1_macro": 0.06881101744259639,
+      "test_f1_macro_std": 0.06558859151683744,
+      "test_f1_weighted": 0.16870673248778514,
+      "test_f1_weighted_std": 0.3191627088695371,
+      "time_seconds": 0.08800000000000001,
+      "time_seconds_std": 0.007483314773547884
+    }
+  }
+}

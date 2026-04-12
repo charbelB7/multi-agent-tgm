@@ -1,0 +1,13 @@
+{
+  "tgat": {
+    "val_mrr": 0.6771759390830994,
+    "val_hits@1": 0.5508,
+    "val_hits@3": 0.803,
+    "val_hits@10": 0.8293,
+    "test_mrr": 0.5325467586517334,
+    "test_hits@1": 0.4165,
+    "test_hits@3": 0.6387,
+    "test_hits@10": 0.6667,
+    "time_seconds": 412.04
+  }
+}

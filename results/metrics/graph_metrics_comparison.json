@@ -1,0 +1,42 @@
+{
+  "OASIS": {
+    "name": "OASIS",
+    "num_nodes": 150,
+    "num_edges": 7028,
+    "unique_node_pairs": 4425,
+    "avg_events_per_pair": 1.5882485875706214,
+    "time_span": 1897174.0,
+    "reciprocity": 0.20225988700564973,
+    "edge_repetition_rate": 0.3751412429378531,
+    "mean_degree": 93.70666666666666,
+    "max_degree": 333,
+    "min_degree": 33,
+    "gini_degree": 0.31968886359324605,
+    "power_law_exponent": 2.8228093662919944,
+    "mean_inter_event_time": 269.98349224420093,
+    "median_inter_event_time": 71.0,
+    "std_inter_event_time": 5568.315788773765,
+    "burstiness": 0.9075129659344472,
+    "temporal_locality_k10": 0.001707455890722823
+  },
+  "tgbl-subreddit": {
+    "name": "tgbl-subreddit",
+    "num_nodes": 13289,
+    "num_edges": 27174118,
+    "unique_node_pairs": 516669,
+    "avg_events_per_pair": 52.59482957173742,
+    "time_span": 94694393.0,
+    "reciprocity": 0.0,
+    "edge_repetition_rate": 0.8010060599726324,
+    "mean_degree": 4619.091959884413,
+    "max_degree": 4144511,
+    "min_degree": 1,
+    "gini_degree": 0.6644189901687174,
+    "power_law_exponent": 2.4947623318579732,
+    "mean_inter_event_time": 3.4847275074292203,
+    "median_inter_event_time": 2.0,
+    "std_inter_event_time": 13.228099322492621,
+    "burstiness": 0.5829876605685483,
+    "temporal_locality_k10": 0.000341611823426983
+  }
+}
