@@ -40,6 +40,29 @@ MBTI_TYPES = [
 ]
 MBTI_TO_IDX = {m: i for i, m in enumerate(MBTI_TYPES)}
 
+# MBTI encoded as 4 independent binary axes (each letter is dim 0 vs 1)
+#   E=1/I=0,  S=1/N=0,  T=1/F=0,  J=1/P=0
+def mbti_to_dims(mbti: str) -> list[float]:
+    if len(mbti) != 4:
+        return [0.0, 0.0, 0.0, 0.0]
+    return [
+        1.0 if mbti[0] == "E" else 0.0,
+        1.0 if mbti[1] == "S" else 0.0,
+        1.0 if mbti[2] == "T" else 0.0,
+        1.0 if mbti[3] == "J" else 0.0,
+    ]
+
+TOPIC_CATEGORIES = [
+    "Economics", "Business", "Information Technology",
+    "Culture & Society", "Politics", "Fun", "General News",
+]
+
+# Feature layout (14 dims):
+#   age, gender, E/I, S/N, T/F, J/P, country_hash,
+#   topic_Economics, topic_Business, topic_IT,
+#   topic_Culture&Society, topic_Politics, topic_Fun, topic_GeneralNews
+NODE_FEAT_DIM = 7 + len(TOPIC_CATEGORIES)  # 14
+
 
 def load_oasis_db(db_path: str) -> dict:
     """Extract all relevant tables from the OASIS SQLite database."""
@@ -159,8 +182,16 @@ def remap_node_ids(edge_df: pd.DataFrame) -> tuple:
 
 def load_static_features(profile_path: str, node_map: dict) -> torch.Tensor | None:
     """
-    Load user profiles from JSON and create simple static node features.
-    Uses a basic bag-of-attributes encoding (age, gender, mbti index, country hash).
+    Load user profiles from JSON and build static node feature vectors.
+
+    Feature layout (NODE_FEAT_DIM = 14):
+      [age, gender, E/I, S/N, T/F, J/P, country_hash,
+       topic_Economics, topic_Business, topic_IT,
+       topic_Culture&Society, topic_Politics, topic_Fun, topic_GeneralNews]
+
+    MBTI is encoded as 4 independent binary axes rather than a single scalar
+    index, which preserves the semantic distance between personality types.
+    All 7 topic categories are included as separate binary features.
     """
     if not Path(profile_path).exists():
         return None
@@ -168,11 +199,7 @@ def load_static_features(profile_path: str, node_map: dict) -> torch.Tensor | No
     with open(profile_path, "r", encoding="utf-8") as f:
         profiles = json.load(f)
 
-    num_nodes = len(node_map)
-    feat_dim = 8
-    features = torch.zeros(num_nodes, feat_dim)
-
-    mbti_to_idx = MBTI_TO_IDX
+    features = torch.zeros(len(node_map), NODE_FEAT_DIM)
 
     for i, profile in enumerate(profiles):
         oasis_id = i + 1  # OASIS user IDs are 1-indexed
@@ -182,18 +209,14 @@ def load_static_features(profile_path: str, node_map: dict) -> torch.Tensor | No
 
         age = profile.get("age", 25) / 100.0
         gender = 1.0 if profile.get("gender", "").lower() == "female" else 0.0
-        mbti_idx = mbti_to_idx.get(profile.get("mbti", "ISTJ"), 0) / 16.0
+        mbti_dims = mbti_to_dims(profile.get("mbti", ""))
         country_hash = hash(profile.get("country", "")) % 100 / 100.0
 
-        topics = profile.get("interested_topics", [])
-        topic_categories = [
-            "Economics", "Business", "Information Technology",
-            "Culture & Society", "Politics", "Fun", "General News",
-        ]
-        topic_vec = [1.0 if t in topics else 0.0 for t in topic_categories[:4]]
+        topics = set(profile.get("interested_topics", []))
+        topic_vec = [1.0 if t in topics else 0.0 for t in TOPIC_CATEGORIES]
 
         features[node_idx] = torch.tensor(
-            [age, gender, mbti_idx, country_hash] + topic_vec,
+            [age, gender] + mbti_dims + [country_hash] + topic_vec,
             dtype=torch.float32,
         )
 
@@ -343,7 +366,7 @@ def main(args):
     edge_df, node_map = remap_node_ids(edge_df)
     print(f"  Num nodes: {len(node_map)}")
 
-    profile_path = str(PROJECT_ROOT / "data" / "reddit" / "user_data_36.json")
+    profile_path = args.profile_path or str(PROJECT_ROOT / "data" / "reddit" / "user_data_36.json")
     print(f"\nLoading static node features from: {profile_path}")
     static_node_x = load_static_features(profile_path, node_map)
     if static_node_x is not None:
@@ -387,6 +410,10 @@ if __name__ == "__main__":
     parser.add_argument(
         "--output", type=str, default="data/processed/oasis_tgm.pt",
         help="Output path for TGM data",
+    )
+    parser.add_argument(
+        "--profile-path", type=str, default=None,
+        help="Path to user profile JSON (default: data/reddit/user_data_36.json)",
     )
     args = parser.parse_args()
     main(args)

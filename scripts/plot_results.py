@@ -68,7 +68,7 @@ PALETTE = sns.color_palette("muted")
 
 # Display names for datasets
 DATASET_LABELS = {
-    "oasis": "OASIS (ours)",
+    "oasis": "OASIS",
     "tgbl-wiki": "tgbl-wiki",
     "tgbl-subreddit": "tgbl-subreddit",
     "tgbl-comment": "tgbl-comment",

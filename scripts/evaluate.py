@@ -1342,8 +1342,13 @@ def _save_link_pred_results(all_results: dict, dataset_name: str, args) -> None:
     results_dir = PROJECT_ROOT / "results" / "metrics"
     results_dir.mkdir(parents=True, exist_ok=True)
     out_path = results_dir / f"{dataset_name}_link_pred_results.json"
+    existing = {}
+    if out_path.exists():
+        with open(str(out_path)) as f:
+            existing = json.load(f)
+    existing.update(all_results)
     with open(str(out_path), "w") as f:
-        json.dump(all_results, f, indent=2)
+        json.dump(existing, f, indent=2)
     print(f"\nResults saved to: {out_path}")
 
 
